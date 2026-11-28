@@ -19,6 +19,9 @@ In the Images panel: **Recipes → Sources → Add**, then paste one of these.
 
 The plugin refreshes a source weekly; **Refresh** in the Sources sheet pulls it now.
 
+> Both sources live under the `CocoJiao` account and are rebuilt from upstream every **Monday 05:17
+> (UTC+8)** by GitHub Actions. **Run workflow** on the Actions tab rebuilds it on demand.
+
 > Both URLs serve one file — use whichever is reachable. `raw.githubusercontent.com` can be slow
 > from mainland China; jsDelivr usually is not.
 
