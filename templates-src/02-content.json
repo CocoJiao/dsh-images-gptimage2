@@ -1,0 +1,451 @@
+{
+  "note": "信息传达类：信息图与知识图谱、数据看板、UI 界面截图、出版物版式。都按「结构先定、文字必须清晰」写，换主题即可复用。",
+  "recipes": [
+    {
+      "id": "tpl-infographic-modules",
+      "title": {
+        "zh": "模块化信息图",
+        "en": "Modular Explainer Infographic"
+      },
+      "summary": {
+        "zh": "定主题、观众和 3-5 个模块，出一张层级清楚的知识图。",
+        "en": "Set a topic, an audience and three to five modules to get one clean explainer graphic."
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "explainer",
+        "layout",
+        "modules",
+        "education"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "topic",
+          "label": {
+            "zh": "主题",
+            "en": "Topic"
+          },
+          "default": "how a city cools itself on a hot day"
+        },
+        {
+          "name": "audience",
+          "label": {
+            "zh": "目标读者",
+            "en": "Audience"
+          },
+          "default": "curious general readers with no science background"
+        },
+        {
+          "name": "modules",
+          "label": {
+            "zh": "模块与关系",
+            "en": "Modules and flow"
+          },
+          "default": "4 modules as a left-to-right flow: tree shade, water surfaces, pale roofs, night-time ventilation"
+        },
+        {
+          "name": "style",
+          "label": {
+            "zh": "风格配色",
+            "en": "Style and palette"
+          },
+          "default": "scientific atlas, precise line work, flat fills; cool teal, warm sand, off-white ground, one coral accent"
+        }
+      ],
+      "prompt": "{\n  \"type\": \"Explainer Infographic\",\n  \"topic\": \"{{topic}}\",\n  \"audience\": \"{{audience}}\",\n  \"structure\": {\n    \"layout\": \"Title band at the top, then the modules arranged as a single clear flow, subtitle under the title\",\n    \"modules\": \"{{modules}}\",\n    \"per_module\": \"one simple line icon, a short title of one to three words, and one to two short sentences of explanation\"\n  },\n  \"flow\": \"Arrows, connecting rules or consistent colour coding must show how the modules relate; every connector must point somewhere meaningful, never decorate\",\n  \"style\": \"{{style}}\",\n  \"typography\": \"One clear sans-serif family, three sizes only: title, module title, body. All text crisp, correctly spelled, horizontal and readable\",\n  \"constraints\": \"No gibberish characters, no lorem ipsum, no repeated placeholder words, no dense paragraphs, no decorative clutter, no photographic collage, no clip-art feeling. Short labels only: the image is a diagram, not a book page.\"\n}\n\nRender this as one finished infographic with a strong visual hierarchy: the title is the largest element, the modules sit on a clear grid, whitespace separates groups, and the whole sheet reads in one glance from top to bottom.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-scale-zoom-infographic",
+      "title": {
+        "zh": "尺度缩放科学信息图",
+        "en": "Scale-Zoom Science Infographic"
+      },
+      "summary": {
+        "zh": "从微观到宏观排一圈尺度框，每格配细节渲染与倍率标注。",
+        "en": "Frames ordered micro to macro, each with a rendered detail and its magnification."
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "science",
+        "scale",
+        "diagram",
+        "editorial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "topic",
+          "label": {
+            "zh": "主题",
+            "en": "Topic"
+          },
+          "default": "the structure of a single snowflake"
+        },
+        {
+          "name": "scales",
+          "label": {
+            "zh": "各层级尺度",
+            "en": "Scale levels"
+          },
+          "default": "7 levels, whole crystal, branch arm, needle cluster, surface facet, ice lattice, molecule, atom"
+        },
+        {
+          "name": "frame_shape",
+          "label": {
+            "zh": "框形",
+            "en": "Frame shape"
+          },
+          "default": "hexagonal frames"
+        },
+        {
+          "name": "title_line",
+          "label": {
+            "zh": "标题行",
+            "en": "Title line"
+          },
+          "default": "SNOWFLAKE: AT EVERY SCALE"
+        }
+      ],
+      "prompt": "Create a scientific scale-zoom infographic about {{topic}}.\n\nComposition: {{scales}}, drawn as {{frame_shape}} arranged in a clear progression from the smallest scale to the largest, connected by thin hairlines so the reader follows one path, not a scattered grid. No repeated levels: each frame must be a genuinely different scale, and frame size must encode scale.\n\nEach frame contains, in this order and without crowding:\n- the scale name, short, set as a small heading\n- a three to five word insight, no full sentences\n- its measurement or magnification, for example a length unit or an \"x\" factor\n- a high-detail rendered image of that scale, lit with precise macro light so structure is legible\n\nHeadline: \"{{title_line}}\", spelled exactly, large, at the top, with one supporting line of small type beneath it.\n\nStyle: scientific editorial infographic, accurate micro lighting, crisp hierarchy, short readable labels, restrained palette on a light neutral ground, generous margins.\n\nConstraints: no generic magnifying-glass icon, do not draw every frame at the same size, no long body copy inside frames, no gibberish text, no decorative flourishes, no photographic backgrounds.\n\nOutput: one finished vertical infographic where scale, structure and label legibility all survive at thumbnail size.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-knowledge-graph",
+      "title": {
+        "zh": "知识关系图谱",
+        "en": "Knowledge Relationship Graph"
+      },
+      "summary": {
+        "zh": "中心主题加分支概念，生成带标注的放射状关系图。",
+        "en": "A centre topic plus branch concepts become a labelled radial relationship graph."
+      },
+      "category": "infographic",
+      "tags": [
+        "knowledge-graph",
+        "diagram",
+        "network",
+        "mapping",
+        "editorial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "center_topic",
+          "label": {
+            "zh": "中心主题",
+            "en": "Centre topic"
+          },
+          "default": "how fermentation changes food"
+        },
+        {
+          "name": "branches",
+          "label": {
+            "zh": "分支概念",
+            "en": "Branches"
+          },
+          "default": "microbes, salt, temperature, time, acidity, texture"
+        },
+        {
+          "name": "relation_words",
+          "label": {
+            "zh": "关系词",
+            "en": "Relation labels"
+          },
+          "default": "drives, slows, feeds, breaks down, balances"
+        },
+        {
+          "name": "depth",
+          "label": {
+            "zh": "层级深度",
+            "en": "Depth"
+          },
+          "default": "two levels of sub-nodes"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "ink black nodes, muted indigo links, warm paper ground, single ochre highlight"
+        }
+      ],
+      "prompt": "Design one knowledge relationship graph about {{center_topic}}.\n\nStructure:\n- a single central node holding the topic, set in large clear type\n- {{branches}} arranged as first-level branches on a balanced radial layout\n- {{depth}}: each branch may hold a few short sub-nodes, but never more than the layout can hold legibly\n- links between nodes labelled with a relation word drawn from {{relation_words}}\n- one small legend explaining what the line weights and node sizes mean\n\nLayout rules: even spacing around the centre, no crossing connectors where a longer arc would avoid it, node sizes that encode importance (the centre largest, sub-nodes smallest), consistent corner radii, comfortable gaps for labels so no text sits on a line.\n\nTypographic rules: every label must be short, correctly spelled, horizontal and readable; hierarchy through three sizes only; nothing below the smallest legible size.\n\nStyle: {{palette}}. Editorial diagram feel, as if drawn by a careful information designer: thin strokes, flat fills, no drop shadows, no glow.\n\nConstraints: no gibberish or placeholder text, no tangled spaghetti of connectors, no 3D shading, no icons that contradict their label, no decorative background pattern, and nothing cropped at the frame edge.\n\nOutput: one finished, print-clean graph that still reads correctly when shrunk.",
+      "params": {
+        "size": "1536x1024"
+      }
+    },
+    {
+      "id": "tpl-dataviz-dashboard",
+      "title": {
+        "zh": "数据看板与图表组",
+        "en": "Data Dashboard Chart Set"
+      },
+      "summary": {
+        "zh": "指定指标和图表类型，出一页编辑级数据看板。",
+        "en": "Name the metrics and chart types to get one editorial-grade data dashboard page."
+      },
+      "category": "infographic",
+      "tags": [
+        "dataviz",
+        "dashboard",
+        "charts",
+        "editorial",
+        "analytics"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "zh": "数据主题",
+            "en": "Data subject"
+          },
+          "default": "monthly rainfall in a coastal city over one year"
+        },
+        {
+          "name": "metrics",
+          "label": {
+            "zh": "关键指标",
+            "en": "Key metrics"
+          },
+          "default": "annual total, wettest month, dry spell length, trend versus last year"
+        },
+        {
+          "name": "chart_types",
+          "label": {
+            "zh": "图表类型",
+            "en": "Chart types"
+          },
+          "default": "one large line chart, one column chart, one small stacked bar strip"
+        },
+        {
+          "name": "insight",
+          "label": {
+            "zh": "核心结论",
+            "en": "Key insight"
+          },
+          "default": "rainfall is arriving later and in shorter, heavier bursts"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "deep slate ground, off-white type, one cyan series colour, one amber accent"
+        }
+      ],
+      "prompt": "Design one editorial data page about {{subject}}.\n\nLayout: a wide dashboard with a clear grid. Top: one short headline stating the finding, plus one line of context. Left: the primary chart at the largest size. Right: two smaller supporting charts stacked. Bottom: a single row of three to four compact figures.\n\nCharts: {{chart_types}}. Each chart needs a title, axis labels, unit labels and a light baseline grid; series must be distinguishable by colour and by line style, not by colour alone.\n\nData storytelling: the page must make one point obvious at a glance, namely that {{insight}}. Annotate exactly one data point where it matters, with a short callout and a thin leader line.\n\nMetrics to feature: {{metrics}}.\n\nValues and text: use plausible, internally consistent numbers (the axis ticks and the plotted values must agree), spell every label correctly, keep all type horizontal and legible, and never invent gibberish digits or broken glyphs.\n\nStyle: {{palette}}. Flat and precise, thin rules, no gradients, no glow, no 3D pie charts, no drop shadows, no decorative illustration competing with the data.\n\nConstraints: no pie chart of more than three slices, no truncated y axis without a break mark, no chartjunk, no clutter in the margins, no watermark.\n\nOutput: one finished high-resolution page suitable for a report or a presentation deck.",
+      "params": {
+        "size": "1536x1024"
+      }
+    },
+    {
+      "id": "tpl-ui-app-screen",
+      "title": {
+        "zh": "移动应用界面高保真图",
+        "en": "High-Fidelity App Screen"
+      },
+      "summary": {
+        "zh": "给产品类型与功能点，出一张可直接放进提案的手机界面图。",
+        "en": "Give a product type and its features to get a phone screen ready for a pitch deck."
+      },
+      "category": "editorial",
+      "tags": [
+        "ui",
+        "app",
+        "interface",
+        "mobile",
+        "mockup"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "product",
+          "label": {
+            "zh": "产品类型",
+            "en": "Product"
+          },
+          "default": "a daily stretching coach for desk workers"
+        },
+        {
+          "name": "features",
+          "label": {
+            "zh": "核心功能",
+            "en": "Core features"
+          },
+          "default": "today routine, streak, guided timer"
+        },
+        {
+          "name": "layout",
+          "label": {
+            "zh": "布局",
+            "en": "Layout"
+          },
+          "default": "card feed with a bottom tab bar"
+        },
+        {
+          "name": "theme",
+          "label": {
+            "zh": "主题与主色",
+            "en": "Theme and colour"
+          },
+          "default": "dark mode with soft mint green as the primary colour"
+        },
+        {
+          "name": "copy",
+          "label": {
+            "zh": "界面文案",
+            "en": "Screen copy"
+          },
+          "default": "TODAY: 12 MIN, Streak 8 days, Start"
+        }
+      ],
+      "prompt": "{\n  \"type\": \"Mobile App Screen\",\n  \"product\": \"{{product}}\",\n  \"platform\": \"modern gesture-based phone interface, standard status bar and safe areas, no hardware frame\",\n  \"layout\": \"{{layout}}\",\n  \"style\": {\n    \"theme\": \"{{theme}}\",\n    \"typography\": \"one clean sans-serif with two weights, consistent tracking, no decorative faces\"\n  },\n  \"content\": {\n    \"header\": \"{{copy}}\",\n    \"blocks\": \"{{features}}, each as a card with an icon, a short title and one line of supporting data\",\n    \"states\": \"one primary button in the first card, one inactive secondary control, one progress indicator\"\n  },\n  \"constraints\": \"High fidelity product design, every label crisp and spelled correctly, consistent 8-point spacing rhythm, realistic icon set at one stroke weight, 9:16 portrait, no gibberish text, no lorem ipsum, no watermark, no phone bezel, no hands\"\n}\n\nRender it as one flat, straight-on screenshot of a single screen. All interface text must be readable and correctly spelled; buttons must look tappable and aligned; nothing should overlap or overflow the safe area.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-social-post-screenshot",
+      "title": {
+        "zh": "社交动态截图",
+        "en": "Social Feed Post Screenshot"
+      },
+      "summary": {
+        "zh": "定账号、正文与互动数，生成一张可信的社媒动态截图。",
+        "en": "Set the account, the caption and the engagement numbers for a believable feed screenshot."
+      },
+      "category": "photo",
+      "tags": [
+        "screenshot",
+        "social",
+        "feed",
+        "mobile",
+        "ui"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "account",
+          "label": {
+            "zh": "账号信息",
+            "en": "Account"
+          },
+          "default": "a small ceramics studio account, simple round avatar of a glazed bowl, no verification badge"
+        },
+        {
+          "name": "caption",
+          "label": {
+            "zh": "正文",
+            "en": "Caption"
+          },
+          "default": "First firing of the season. Three glazes, one kiln, a lot of waiting."
+        },
+        {
+          "name": "media",
+          "label": {
+            "zh": "配图",
+            "en": "Photo"
+          },
+          "default": "a square photo of three mugs cooling on a workshop bench"
+        },
+        {
+          "name": "engagement",
+          "label": {
+            "zh": "互动数据",
+            "en": "Engagement"
+          },
+          "default": "2,481 likes, 96 comments, 143 saves"
+        },
+        {
+          "name": "mode",
+          "label": {
+            "zh": "明暗模式",
+            "en": "Mode"
+          },
+          "default": "light mode"
+        }
+      ],
+      "prompt": "Generate one screenshot of a social feed post, {{mode}}.\n\nAspect ratio 9:16, portrait phone screenshot, straight-on, no phone frame, no hands, no desk scene.\n\nCore content:\n- account row: {{account}}\n- media: {{media}}, one clean square image inside the post, natural light, believable material detail\n- caption: \"{{caption}}\" set in the post's body type, spelled exactly as written, wrapping across two to four lines\n- engagement row: {{engagement}}\n\nInterface elements:\n- top: system status bar with time, signal and battery, then a minimal navigation bar with a back chevron and a menu dot\n- bottom: action row of like, comment, share and save icons at one stroke weight, plus the caption block above it\n- no extra overlays, no floating banners, no ads\n\nConstraints: all text must be accurate, correctly spelled and readable; no gibberish, no overlapping elements, no clipped lines, no placeholder blocks. Interface chrome must stay quiet enough that the photo remains the hero.\n\nAvoid: invented platform logos, watermarks, real brand marks, notification pop-ups, and any element that reads as a different app than a generic photo-sharing feed.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-editorial-spread",
+      "title": {
+        "zh": "杂志跨页版式",
+        "en": "Magazine Double-Page Spread"
+      },
+      "summary": {
+        "zh": "一页整幅大图加一页标题与引文，标准的杂志跨页结构。",
+        "en": "Full-bleed image on one page, headline and pull quote on the other, on a fixed grid."
+      },
+      "category": "editorial",
+      "tags": [
+        "editorial",
+        "layout",
+        "magazine",
+        "spread",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "document",
+          "label": {
+            "zh": "刊物类型",
+            "en": "Publication"
+          },
+          "default": "a design culture magazine double-page spread"
+        },
+        {
+          "name": "headline",
+          "label": {
+            "zh": "大标题",
+            "en": "Headline"
+          },
+          "default": "THE QUIET REVOLUTION"
+        },
+        {
+          "name": "lead_photo",
+          "label": {
+            "zh": "整幅照片",
+            "en": "Lead photo"
+          },
+          "default": "a single craftsperson at a workbench in a bare concrete studio, side light"
+        },
+        {
+          "name": "pull_quote",
+          "label": {
+            "zh": "引文",
+            "en": "Pull quote"
+          },
+          "default": "Craft is just patience made visible."
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "monochrome with one deep vermilion accent"
+        }
+      ],
+      "prompt": "{\n  \"type\": \"Editorial Spread\",\n  \"document\": \"{{document}}\",\n  \"grid\": \"three-column grid with wide outer margins and a clear gutter across the fold\",\n  \"content\": {\n    \"left_page\": \"{{lead_photo}}, full bleed, no caption overlay on the image\",\n    \"right_page\": {\n      \"deck\": \"one short deck line in small caps above the headline\",\n      \"headline\": \"{{headline}}\",\n      \"body\": \"two or three columns of simulated text blocks with realistic line length and paragraph rhythm, not readable sentences\",\n      \"pull_quote\": \"\\\"{{pull_quote}}\\\" set large in the outer margin\",\n      \"folio\": \"page number and section name in small type at the foot\"\n    }\n  },\n  \"typography\": \"one elegant display face for the headline, one neutral text face for body and captions, three sizes only, all aligned to the baseline grid\",\n  \"palette\": \"{{palette}}\",\n  \"constraints\": \"Print-quality layout, consistent margins, no text crossing the fold on a line, no overlapping elements, no gibberish glyphs, no lorem ipsum visible as literal words, no watermark, no mockup shadow or angled paper photo\"\n}\n\nRender the spread flat and straight-on, as a designer would export it: both pages visible, symmetric margins, the headline spelled exactly and clearly dominant, the body columns even in height.",
+      "params": {
+        "size": "1536x1024"
+      }
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "note": "视觉呈现类：海报排版、字体与签名设计、品牌视觉板、插画。每条都是换主题仍可用的结构，空位填内容即可出图。",
+  "recipes": [
+    {
+      "id": "tpl-poster-hero",
+      "title": {
+        "zh": "通用商业海报主视觉",
+        "en": "One-Shot Commercial Poster Hero"
+      },
+      "summary": {
+        "zh": "填主题、主视觉与文案，直接出一张层级清楚的成稿海报。",
+        "en": "Fill in theme, hero visual and copy, and get one finished commercial poster."
+      },
+      "category": "editorial",
+      "tags": [
+        "poster",
+        "layout",
+        "typography",
+        "campaign",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "poster_theme",
+          "label": {
+            "zh": "海报主题",
+            "en": "Poster theme"
+          },
+          "default": "a night-time city marathon weekend"
+        },
+        {
+          "name": "hero_visual",
+          "label": {
+            "zh": "主视觉",
+            "en": "Hero visual"
+          },
+          "default": "one runner mid-stride, backlit by a low sun, fine dust hanging in the air"
+        },
+        {
+          "name": "headline",
+          "label": {
+            "zh": "主标题",
+            "en": "Headline"
+          },
+          "default": "RUN THE NIGHT"
+        },
+        {
+          "name": "subheadline",
+          "label": {
+            "zh": "副标题",
+            "en": "Subheadline"
+          },
+          "default": "42 KM THROUGH THE CITY"
+        },
+        {
+          "name": "art_direction",
+          "label": {
+            "zh": "版式配色情绪",
+            "en": "Layout, palette and mood"
+          },
+          "default": "centred hero with the copy block in the lower third; deep indigo, warm amber and bone white; focused, quietly heroic"
+        }
+      ],
+      "prompt": "Design ONE finished poster for {{poster_theme}}.\n\nHero visual: {{hero_visual}}.\nThe hero must be the single strongest focal point: large scale, clean silhouette, believable material detail, one clear light source. Keep the space around it empty of clutter; no collage, no scrapbook layering.\n\nCopy: the main headline \"{{headline}}\" set large and spelled exactly as written; the supporting line \"{{subheadline}}\" in much smaller type. All lettering must be crisp, correctly spelled, straight and readable, with no gibberish, no repeated words and no stray characters. Do not add any other readable text.\n\nArt direction: {{art_direction}}. Keep the palette tight, one dominant field plus one accent plus one neutral, and give the layout generous margins, one clear reading order, deliberate negative space and a clean boundary between the image area and the copy block.\n\nCraft: print-quality composition, sharp crop, even edge quality, subtle paper grain, realistic ink behaviour, no lens flare gimmicks.\n\nDo not turn it into a mockup: no frame, no wall, no angled photo of a poster, no presentation board, no grid of variants, no watermark, no logo, no signature.\n\nOutput: one high-resolution poster a designer could publish as it is.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-typo-concept-poster",
+      "title": {
+        "zh": "概念字体海报",
+        "en": "Concept Typography Poster"
+      },
+      "summary": {
+        "zh": "给一个词，出一张让字形本身当主视觉的高级编辑海报。",
+        "en": "Give one word and get a premium editorial poster whose lettering carries the whole image."
+      },
+      "category": "editorial",
+      "tags": [
+        "typography",
+        "poster",
+        "editorial",
+        "lettering",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "title_text",
+          "label": {
+            "zh": "标题词",
+            "en": "Title word"
+          },
+          "default": "SILENCE"
+        },
+        {
+          "name": "visual_metaphor",
+          "label": {
+            "zh": "视觉隐喻",
+            "en": "Visual metaphor"
+          },
+          "default": "an empty chair alone in a vast concrete hall"
+        },
+        {
+          "name": "figure",
+          "label": {
+            "zh": "人物",
+            "en": "Figure"
+          },
+          "default": "one seated silhouette seen from behind"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "bone white background, charcoal lettering, one deep rust accent, muted sand support tone"
+        }
+      ],
+      "prompt": "Create ONE finished premium conceptual typography poster for the exact title:\n\n\"{{title_text}}\"\n\nSingle poster only. No moodboard, no grid of variants, no presentation board, no mockup, no captions, no process sheet, no sample labels.\n\nThe title must be the dominant visual structure of the poster: huge, readable, powerful, spelled exactly. Do not translate it, shorten it, replace it or misspell it. Do not add other large readable text.\n\nSilently interpret the title's meaning, mood, cultural aura and psychological tension, then turn that reading into one strong visual metaphor built around {{visual_metaphor}}.\n\nTypography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality and ink texture express the temperament of the title. The type must look intentionally designed, never like a default typeface.\n\nIf a human presence strengthens the concept, let one figure ({{figure}}) take 40% to 70% of the composition and interact with the lettering: overlapping the letters, emerging from them, framed by them, casting shadows on them, breaking through them, or partly hidden behind them. The figure must deepen the concept, not decorate it.\n\nUse a restrained four to six colour system: {{palette}}. Colour must be matched to the theme, never decorative.\n\nComposition: high-end editorial poster, museum-grade graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat colour areas, sharp cropping, silkscreen and lithograph grain, paper fibres, subtle ink imperfections, refined visual tension.\n\nAvoid: generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, heavy grunge, tourist clichés, official logos, borrowed slogans, unrelated text, misspelled typography.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-signature-style-grid",
+      "title": {
+        "zh": "六款签名风格选择海报",
+        "en": "Six-Style Signature Selection Sheet"
+      },
+      "summary": {
+        "zh": "输入姓名，得到一张 2×3 网格的六种笔势签名方案海报。",
+        "en": "Type a name and get six signature directions laid out on one clean two-by-three poster."
+      },
+      "category": "editorial",
+      "tags": [
+        "signature",
+        "typography",
+        "grid",
+        "handwriting",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "name_text",
+          "label": {
+            "zh": "姓名",
+            "en": "Name"
+          },
+          "default": "Shen Yizhou"
+        },
+        {
+          "name": "temperament",
+          "label": {
+            "zh": "气质",
+            "en": "Temperament"
+          },
+          "default": "restrained, precise, a little cold"
+        },
+        {
+          "name": "paper",
+          "label": {
+            "zh": "纸张质感",
+            "en": "Paper surface"
+          },
+          "default": "warm off-white cotton paper with a faint fibre texture"
+        },
+        {
+          "name": "accent_color",
+          "label": {
+            "zh": "点缀色",
+            "en": "Accent colour"
+          },
+          "default": "a single muted terracotta accent"
+        }
+      ],
+      "prompt": "You are a high-end signature design system plus a style-personality visual system.\n\nInput name: {{name_text}}\n\nTask: build ONE vertical poster, titled with the name, that translates the name into SIX signature proposals, each with its own gesture, temperament and force.\n\nDo the analysis silently first: read the name's letterforms for density, horizontal to vertical proportion, centre of gravity, and the space available for linking and cursive flow; infer a temperament from {{temperament}}; decide each signature's writing behaviour before drawing it, meaning entry stroke, linking, rhythm, structural deformation and exit stroke.\n\nLayout:\n- near-white or very pale grey gradient ground, at least 40% of the sheet left empty\n- top: the name, large, spelled exactly, followed by a short label about signature styles\n- below it: one small subtitle line about different gestures, different presence\n- middle: a 2 column by 3 row grid of equal cards with equal gaps, all aligned to one baseline\n- bottom: one small line of type inviting the viewer to pick one\n\nCard rules: identical size, softly rounded 8 to 16 px corners, hairline border or no border, very light shadow, {{paper}} as the surface, magazine-grade typography rather than app UI.\n\nThe six cards, in this order:\n1. MINIMAL - close to a brandmark, few strokes, wide breathing room\n2. BOLD - strong linking, fast speed, stretched final stroke\n3. RELAXED - obvious handwriting, open and easy\n4. CURSIVE - flying-white ink texture, rising and falling rhythm\n5. ANGULAR - geometric cuts, broken joins, cool control\n6. EXPERIMENTAL - partly unreadable, restructured, avant-garde\n\nEvery card carries: a small number, a style word, a large signature of the name, one short line of temperament copy, and {{accent_color}} used only as a tiny detail.\n\nLight and texture: high-end studio light, soft ambient falloff, fine shadows, clean air. Overall near-monochrome with one restrained accent.\n\nAvoid: font collage, ordinary brush-calligraphy clichés, many colours at once, signatures drawn too small, loose spacing, signatures without gesture, template-assembly feel, and any readable text beyond the name, the style words and the short lines.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-signature-practice-sheet",
+      "title": {
+        "zh": "签名练习拆解图",
+        "en": "Signature Practice Breakdown Sheet"
+      },
+      "summary": {
+        "zh": "把一个签名拆成编号笔画与练习要点，照着练就能写出来。",
+        "en": "Breaks one signature into numbered strokes and practice notes so a beginner can copy it."
+      },
+      "category": "infographic",
+      "tags": [
+        "signature",
+        "tutorial",
+        "worksheet",
+        "handwriting",
+        "diagram"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "name_text",
+          "label": {
+            "zh": "姓名",
+            "en": "Name"
+          },
+          "default": "Shen Yizhou"
+        },
+        {
+          "name": "stroke_character",
+          "label": {
+            "zh": "笔势特征",
+            "en": "Stroke character"
+          },
+          "default": "a fast diagonal rise out of the first letter and a long trailing exit stroke"
+        },
+        {
+          "name": "step_count",
+          "label": {
+            "zh": "拆解步数",
+            "en": "Steps"
+          },
+          "default": "10"
+        },
+        {
+          "name": "paper",
+          "label": {
+            "zh": "纸张",
+            "en": "Paper"
+          },
+          "default": "plain white practice paper with a faint dot grid"
+        },
+        {
+          "name": "accent_color",
+          "label": {
+            "zh": "教学色",
+            "en": "Teaching colour"
+          },
+          "default": "crimson red arrows with blue step numbers"
+        }
+      ],
+      "prompt": "Create a vertical signature practice breakdown sheet for the name {{name_text}}.\n\nGoal: teach a beginner to write this one signature with a black pen on paper by breaking down stroke path, order, pressure and rhythm.\n\nSignature character: {{stroke_character}}. Keep that same gesture in every step; never invent a different signature halfway through.\n\nCanvas: a tall two-by-three portrait sheet on {{paper}}, calm margins, nothing decorative in the frame.\n\nStructure:\n- top: the finished signature as a clean sample, modest size, black ink, generous air around it\n- middle: {{step_count}} numbered steps that break the signature into key strokes; each step shows only the stroke being learned, with a motion arrow, a start dot, a hold point and an end point\n- bottom: the full continuous path in one line, then three to five short practice tips in small clean type\n\nBreakdown rules:\n- every step must correspond to a real stroke of the finished signature\n- mark fast strokes, slow strokes, heavy pressure, light lift, turns, hooks and dry-brush tails\n- show the progression from bare skeleton to the complete signature\n- explain where the letters connect and how the centre of gravity shifts across the word\n\nStyle: {{accent_color}} used for teaching arrows and numbers, black ink for every signature stroke, thin ruled guides, workbook texture, crisp small labels, high legibility.\n\nAvoid: only a finished picture, skipped strokes, steps turned into random scribbles, a generic calligraphy copybook page, decorative backgrounds, extra slogans.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-brand-touchpoint-board",
+      "title": {
+        "zh": "品牌触点系统视觉板",
+        "en": "Brand Touchpoint System Board"
+      },
+      "summary": {
+        "zh": "一次生成整套品牌物料：主视觉、包装、标签与场景。",
+        "en": "Generates a whole brand touchpoint set in one board: hero shot, packaging, labels and one lifestyle moment."
+      },
+      "category": "editorial",
+      "tags": [
+        "branding",
+        "packaging",
+        "identity",
+        "board",
+        "mockup"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "brand_name",
+          "label": {
+            "zh": "品牌名",
+            "en": "Brand name"
+          },
+          "default": "Northwind Roastery"
+        },
+        {
+          "name": "industry",
+          "label": {
+            "zh": "行业定位",
+            "en": "Category"
+          },
+          "default": "specialty coffee, small-batch roasting"
+        },
+        {
+          "name": "keywords",
+          "label": {
+            "zh": "气质关键词",
+            "en": "Keywords"
+          },
+          "default": "warm, precise, unhurried"
+        },
+        {
+          "name": "hero_subject",
+          "label": {
+            "zh": "主视觉主体",
+            "en": "Hero subject"
+          },
+          "default": "a matte ceramic pour-over dripper with a folded paper filter"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "warm sand, deep espresso brown, soft off-white"
+        }
+      ],
+      "prompt": "Produce one premium brand touchpoint system board for {{brand_name}}, a {{industry}} label. This is not a single poster: it is a presentation of one coherent visual system applied across materials.\n\nCore temperament: {{keywords}}.\n\nHero scene: {{hero_subject}}, photographed on a plausible surface with real contact shadow, in soft directional light, close enough that material and edge detail are visible.\n\nThe board must contain, clearly separated and never collaged into a pile:\n- one hero shot of the main product\n- packaging: box, bag, cup, label, sticker and seal\n- one small printed piece such as a card or price sheet\n- one lifestyle moment showing the product in use\n- a short colour and type specimen strip showing how the system stays consistent\n\nDesign language: quiet restrained minimalism, generous white space, thin rules, one bold display face against one neutral text face; small type must stay crisp and readable.\n\nColour: {{palette}}.\n\nComposition: like a top studio proposal page. Everything aligned to a subtle grid, the hero shot clearly dominant, supporting pieces at a smaller scale with clean hierarchy, generous margins, real shadow and depth.\n\nText rules: the brand name {{brand_name}} must be spelled exactly wherever it appears; other labels stay short and legible; no gibberish strings, no nonsense characters, no invented scripts.\n\nAvoid: only a logo on white, all materials crammed into a messy flat lay, random placeholder text, and packaging that looks like a different brand from the cards and labels.",
+      "params": {
+        "size": "1536x1024"
+      }
+    },
+    {
+      "id": "tpl-ink-double-exposure-poster",
+      "title": {
+        "zh": "水墨双重曝光人物海报",
+        "en": "Ink Double-Exposure Portrait Poster"
+      },
+      "summary": {
+        "zh": "上半剪影内嵌叙事场景，下半人物承接视线的一张竖版海报。",
+        "en": "An enlarged silhouette holds a scene inside it while the full figure below anchors the frame."
+      },
+      "category": "editorial",
+      "tags": [
+        "poster",
+        "ink",
+        "portrait",
+        "cinematic",
+        "double-exposure"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "figure",
+          "label": {
+            "zh": "人物",
+            "en": "Figure"
+          },
+          "default": "a young archer in layered linen robes with a leather bracer"
+        },
+        {
+          "name": "pose",
+          "label": {
+            "zh": "姿态",
+            "en": "Pose"
+          },
+          "default": "standing still, looking just past the camera"
+        },
+        {
+          "name": "inner_scene",
+          "label": {
+            "zh": "剪影内场景",
+            "en": "Inner scene"
+          },
+          "default": "a mountain ridge wrapped in low cloud with a single dead pine"
+        },
+        {
+          "name": "symbols",
+          "label": {
+            "zh": "象征物",
+            "en": "Symbols"
+          },
+          "default": "one crane feather and drifting mist"
+        },
+        {
+          "name": "caption",
+          "label": {
+            "zh": "题签文字",
+            "en": "Caption"
+          },
+          "default": "STILL WATER"
+        }
+      ],
+      "prompt": "Create a vertical ink double-exposure portrait poster of {{figure}}.\n\nFrame: 9:16 vertical, high-end cinematic poster composition.\n\nStructure:\n- upper zone: an enlarged head, facial contour or half-body silhouette of the same figure, forming the strongest point of recognition\n- lower zone: the full or half figure of the same person, {{pose}}, anchoring the bottom of the frame\n- inside the upper silhouette: fuse {{inner_scene}} together with {{symbols}} so the interior reads as a second exposure, not a cut-out collage\n\nVisual connection: cloud, ink diffusion, dry-brush edges, negative space and soft tonal transitions must lead the eye from the top silhouette, through the interior imagery, down to the figure below, in one continuous line of movement.\n\nStyle: East Asian ink aesthetic combined with realistic cinematic light. Restrained, premium, plenty of breathing room, layered but never busy.\n\nText: only a small amount of type is allowed, the words \"{{caption}}\", set like a poster colophon; it must be spelled exactly, small, and clearly readable.\n\nConstraints: no hard-edged collage, do not fill the background edge to edge, no cheap action-film glow, do not copy an existing poster layout, and never let the silhouette and the figure fight for the same focal point.\n\nOutput: a poster-grade finished image with a crisp subject, natural ink edges, and narrative elements that clearly belong to this character.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-illustration-scene",
+      "title": {
+        "zh": "奇幻叙事插画",
+        "en": "Narrative Fantasy Illustration"
+      },
+      "summary": {
+        "zh": "一句场景设定加风格与配色，出可做封面的宽幅插画。",
+        "en": "One scene idea plus style and palette gives a wide illustration fit for a cover."
+      },
+      "category": "illustration",
+      "tags": [
+        "illustration",
+        "scene",
+        "fantasy",
+        "cover",
+        "painterly"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "zh": "主体",
+            "en": "Subject"
+          },
+          "default": "a huge gentle whale drifting above a cliffside village"
+        },
+        {
+          "name": "scene_detail",
+          "label": {
+            "zh": "场景细节",
+            "en": "Scene detail"
+          },
+          "default": "windmills turning, tiny figures leaning over the edge, layered clouds catching the light"
+        },
+        {
+          "name": "art_style",
+          "label": {
+            "zh": "画风技法",
+            "en": "Style and technique"
+          },
+          "default": "hand-painted animated film look, painted backgrounds, gouache and cel hybrid with visible brush texture, soft edges, no hard outlines"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "sky blue, moss green, dusty peach, warm cream highlights"
+        },
+        {
+          "name": "mood",
+          "label": {
+            "zh": "情绪",
+            "en": "Mood"
+          },
+          "default": "whimsical, nostalgic, quietly adventurous"
+        }
+      ],
+      "prompt": "Create a narrative illustration of {{subject}}.\n\nScene: {{scene_detail}}. Build depth in clear layers, foreground, middle ground and far distance, so the eye can travel through the image.\n\nArt direction: {{art_style}}. Keep one consistent light direction across every element and let a gentle rim light separate the subject from the sky.\n\nPalette: {{palette}}. Keep it limited and harmonious; let one warm accent carry the light.\n\nMood: {{mood}}.\n\nComposition: wide cinematic framing, the subject placed off centre on a strong diagonal, a clear focal point, deliberate negative space for a possible headline, no clutter at the edges.\n\nCraft: believable scale relationships, painterly texture that stays crisp at full resolution, clean silhouette readability when the image is shrunk to a thumbnail.\n\nAvoid: plastic 3D rendering, generic airbrushed gradients, over-detailed clutter, mixed lighting directions, text of any kind, watermarks, signatures, borders.",
+      "params": {
+        "size": "1536x1024"
+      }
+    }
+  ]
+}

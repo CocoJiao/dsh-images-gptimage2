@@ -1,0 +1,1027 @@
+{
+  "at": "2026-11-28T12:59:23.305Z",
+  "upstream": {
+    "repo": "freestylefly/awesome-gpt-image-2",
+    "commit": "0999cbf",
+    "cases": 546,
+    "fetchedAt": "2026-11-28T12:59:23.297Z",
+    "skipped": 69
+  },
+  "index": {
+    "recipes": 477,
+    "normalized": 477,
+    "bytes": 1008870,
+    "mb": 0.96,
+    "withCover": 477,
+    "withInputs": 60,
+    "withSlots": 170,
+    "categories": {
+      "3d": 44,
+      "photo": 74,
+      "infographic": 42,
+      "product": 65,
+      "editorial": 154,
+      "illustration": 77,
+      "comic": 21
+    },
+    "duplicatePrompts": 0
+  },
+  "templates": {
+    "recipes": 20,
+    "normalized": 20,
+    "bytes": 52715,
+    "mb": 0.05,
+    "withCover": 0,
+    "withInputs": 1,
+    "withSlots": 20,
+    "categories": {
+      "editorial": 7,
+      "infographic": 5,
+      "illustration": 2,
+      "photo": 4,
+      "product": 1,
+      "3d": 1
+    },
+    "duplicatePrompts": 0
+  },
+  "skipped": [
+    {
+      "id": 522,
+      "title": "儿童故事书手绘头像",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"gta\")"
+    },
+    {
+      "id": 515,
+      "title": "Guadalajara 复古电影旅行海报",
+      "reason": "the prompt has a broken brace placeholder"
+    },
+    {
+      "id": 493,
+      "title": "东京旅行 13 格视频封面",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"Gundam\")"
+    },
+    {
+      "id": 469,
+      "title": "导览式科普绘本",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 459,
+      "title": "品牌奶茶 KV 概念海报",
+      "reason": "the prompt has a broken brace placeholder"
+    },
+    {
+      "id": 457,
+      "title": "运动轨迹舞者光绘海报",
+      "reason": "the prompt is code, not a description"
+    },
+    {
+      "id": 449,
+      "title": "奢华机械腕表技术图鉴",
+      "reason": "the prompt is code, not a description"
+    },
+    {
+      "id": 415,
+      "title": "东方神话人物志百科海报",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"孙悟空\")"
+    },
+    {
+      "id": 400,
+      "title": "多风格签名选择海报",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"你的名字\")"
+    },
+    {
+      "id": 391,
+      "title": "四国文化锚点服装设计宫格",
+      "reason": "the prompt is code, not a description"
+    },
+    {
+      "id": 385,
+      "title": "青岛啤酒灵感女装系列",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"gta\")"
+    },
+    {
+      "id": 373,
+      "title": "高端肉类海鲜品牌英雄图",
+      "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 12"
+    },
+    {
+      "id": 354,
+      "title": "Logo 与品牌身份系统提示词合集",
+      "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 33"
+    },
+    {
+      "id": 353,
+      "title": "品牌口红推荐报告信息图",
+      "reason": "the prompt has a broken brace placeholder"
+    },
+    {
+      "id": 339,
+      "title": "consumer-tech 风格自然科普海报",
+      "reason": "the prompt has a broken brace placeholder"
+    },
+    {
+      "id": 336,
+      "reason": "mapping failed: the text is a case description, not a prompt"
+    },
+    {
+      "id": 335,
+      "reason": "mapping failed: the text is a case description, not a prompt"
+    },
+    {
+      "id": 334,
+      "title": "RAG 技术详解图",
+      "reason": "prompt too short after cleaning"
+    },
+    {
+      "id": 332,
+      "title": "茶π产品宣传海报",
+      "reason": "prompt too short after cleaning"
+    },
+    {
+      "id": 308,
+      "title": "short-video platform 画面",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 289,
+      "title": "直播界面设计图",
+      "reason": "person-real: 在世真实公众人物 (\"Trump\")"
+    },
+    {
+      "id": 287,
+      "title": "不知火舞的小红书主页",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"不知火舞\")"
+    },
+    {
+      "id": 262,
+      "title": "苹果园远观库克发布新机",
+      "reason": "person-real: 在世真实公众人物 (\"库克\")"
+    },
+    {
+      "id": 251,
+      "title": "言叶之庭春雨绿意单日历",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"言叶之庭\")"
+    },
+    {
+      "id": 250,
+      "title": "小王子与星舰的浪漫联名",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"小王子与\")"
+    },
+    {
+      "id": 245,
+      "title": "马斯克专属篆刻印章设计",
+      "reason": "person-real: 在世真实公众人物 (\"马斯克\")"
+    },
+    {
+      "id": 241,
+      "title": "关键人物关系图谱",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 239,
+      "title": "刘亦菲抖音直播畅聊中",
+      "reason": "person-real: 在世真实公众人物 (\"刘亦菲\")"
+    },
+    {
+      "id": 225,
+      "title": "大师级真迹复刻",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 214,
+      "title": "绘制金瓶梅知识图谱",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"金瓶梅\")"
+    },
+    {
+      "id": 213,
+      "title": "金瓶梅古风开放世界游戏截图",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"金瓶梅\")"
+    },
+    {
+      "id": 209,
+      "title": "神话三国枪战世界",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"Valorant\")"
+    },
+    {
+      "id": 207,
+      "title": "黑神话潘金莲绝美游戏封面",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"黑神话\")"
+    },
+    {
+      "id": 197,
+      "title": "英雄联盟特朗普中路对决哈梅内伊",
+      "reason": "person-real: 在世真实公众人物 (\"特朗普\")"
+    },
+    {
+      "id": 177,
+      "title": "吉利银河暗黑中控界面",
+      "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"吉利\")"
+    },
+    {
+      "id": 166,
+      "title": "十二黄金圣斗士卡牌合集",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"圣斗士\")"
+    },
+    {
+      "id": 164,
+      "title": "特朗普太空直播间破千万",
+      "reason": "person-real: 在世真实公众人物 (\"特朗普\")"
+    },
+    {
+      "id": 152,
+      "title": "直播界面设计图",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"奥特曼\")"
+    },
+    {
+      "id": 149,
+      "title": "直播界面设计图",
+      "reason": "person-real: 在世真实公众人物 (\"Elon Musk\")"
+    },
+    {
+      "id": 147,
+      "reason": "same prompt as case 148"
+    },
+    {
+      "id": 146,
+      "reason": "same prompt as case 148"
+    },
+    {
+      "id": 145,
+      "reason": "same prompt as case 148"
+    },
+    {
+      "id": 114,
+      "title": "插画艺术创作图",
+      "reason": "person-real: 在世真实公众人物 (\"SAM ALTMAN\")"
+    },
+    {
+      "id": 108,
+      "reason": "same prompt as case 109"
+    },
+    {
+      "id": 89,
+      "reason": "same prompt as case 90"
+    },
+    {
+      "id": 88,
+      "reason": "same prompt as case 90"
+    },
+    {
+      "id": 86,
+      "reason": "same prompt as case 87"
+    },
+    {
+      "id": 85,
+      "reason": "same prompt as case 87"
+    },
+    {
+      "id": 84,
+      "reason": "same prompt as case 87"
+    },
+    {
+      "id": 80,
+      "title": "图像生成案例图",
+      "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 9"
+    },
+    {
+      "id": 79,
+      "title": "图像生成案例图",
+      "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 9"
+    },
+    {
+      "id": 78,
+      "title": "图像生成案例图",
+      "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 9"
+    },
+    {
+      "id": 76,
+      "reason": "same prompt as case 77"
+    },
+    {
+      "id": 75,
+      "reason": "same prompt as case 77"
+    },
+    {
+      "id": 74,
+      "reason": "same prompt as case 77"
+    },
+    {
+      "id": 68,
+      "reason": "same prompt as case 69"
+    },
+    {
+      "id": 48,
+      "reason": "same prompt as case 49"
+    },
+    {
+      "id": 39,
+      "reason": "same prompt as case 40"
+    },
+    {
+      "id": 38,
+      "reason": "same prompt as case 40"
+    },
+    {
+      "id": 37,
+      "reason": "same prompt as case 40"
+    },
+    {
+      "id": 29,
+      "title": "电影感叙事场景图",
+      "reason": "person-real: 在世真实公众人物 (\"modi\")"
+    },
+    {
+      "id": 24,
+      "title": "漫画分镜叙事设计",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"Genshin\")"
+    },
+    {
+      "id": 21,
+      "title": "直播界面设计图",
+      "reason": "person-real: 在世真实公众人物 (\"马斯克\")"
+    },
+    {
+      "id": 19,
+      "reason": "same prompt as case 20"
+    },
+    {
+      "id": 16,
+      "title": "主题海报版式设计",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 10,
+      "title": "主题海报版式设计",
+      "reason": "person-real: 在世真实公众人物 (\"Sam Altman\")"
+    },
+    {
+      "id": 5,
+      "title": "主题海报版式设计",
+      "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 4,
+      "title": "老干妈风味",
+      "reason": "person-real: 在世真实公众人物 (\"特朗普\")"
+    },
+    {
+      "id": 3,
+      "title": "足球主题电影海报",
+      "reason": "person-real: 在世真实公众人物 (\"巴斯托尼\")"
+    }
+  ],
+  "templateSkipped": [],
+  "notes": {
+    "gi2-540": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-535": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-532": [
+      "prompt truncated to the plugin limit"
+    ],
+    "gi2-524": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-512": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-499": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-498": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-497": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-491": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-489": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-487": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-481": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-477": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-474": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-461": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-455": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-454": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-453": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-445": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-442": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-440": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-439": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-437": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-436": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-434": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-433": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-429": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-428": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-427": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-426": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-425": [
+      "unwrapped a JSON prompt"
+    ],
+    "gi2-424": [
+      "removed a link",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-421": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-419": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-408": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-403": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-402": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-388": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-387": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-384": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-383": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-382": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-378": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-371": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-367": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-366": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-364": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-329": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-328": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-327": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-326": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-325": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-324": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-323": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-322": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-321": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-320": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-319": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-318": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-317": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-316": [
+      "kept the Chinese half of a bilingual prompt",
+      "unwrapped a JSON prompt"
+    ],
+    "gi2-315": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-314": [
+      "kept the Chinese half of a bilingual prompt",
+      "unwrapped a JSON prompt"
+    ],
+    "gi2-313": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-312": [
+      "kept the Chinese half of a bilingual prompt",
+      "unwrapped a JSON prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-311": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-310": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-309": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-307": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-306": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-305": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-304": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-303": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-302": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-301": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-300": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-299": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-298": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-297": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-296": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-295": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-294": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-293": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-292": [
+      "kept the Chinese half of a bilingual prompt",
+      "removed a link"
+    ],
+    "gi2-291": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-290": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-288": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-286": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-285": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-284": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-283": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-282": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-281": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-280": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-279": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-278": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-277": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-276": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-275": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-274": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-273": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-271": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-270": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-269": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-268": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-267": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-266": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-265": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-264": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-263": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-261": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-260": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-259": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-258": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-257": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-256": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-255": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-254": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-253": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-252": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-249": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-248": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-247": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-246": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-244": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-243": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-242": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-240": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-238": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-237": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-236": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-235": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-234": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-233": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-232": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-231": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-230": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-229": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-228": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-227": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-226": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-224": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-223": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-222": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-221": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-220": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-219": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-218": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-217": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-216": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-215": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-212": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-211": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-210": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-208": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-206": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-205": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-204": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-203": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-202": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-201": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-200": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-199": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-198": [
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-196": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-195": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-194": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-193": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-192": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-190": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-189": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-188": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-187": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-186": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-185": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-184": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-182": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-181": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-180": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-179": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-178": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-176": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-175": [
+      "kept the Chinese half of a bilingual prompt",
+      "removed a link",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-174": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-173": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-172": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-171": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-168": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
+    ],
+    "gi2-167": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-165": [
+      "kept the Chinese half of a bilingual prompt"
+    ],
+    "gi2-163": [
+      "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-131": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-111": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-110": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-107": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-106": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-104": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-101": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-99": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-92": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-55": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-49": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-41": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-25": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-2": [
+      "brand names became neutral descriptions"
+    ]
+  }
+}

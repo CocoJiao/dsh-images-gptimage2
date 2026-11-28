@@ -1,0 +1,1437 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "GPT-Image 2 模板玩法",
+    "en": "GPT-Image 2 template recipes"
+  },
+  "upstream": {
+    "repo": "freestylefly/awesome-gpt-image-2",
+    "commit": "0999cbf",
+    "cases": 546,
+    "fetchedAt": "2026-11-28T12:59:23.297Z",
+    "skipped": 69
+  },
+  "updatedAt": "2026-11-28T12:59:23.297Z",
+  "recipes": [
+    {
+      "id": "tpl-poster-hero",
+      "title": {
+        "zh": "通用商业海报主视觉",
+        "en": "One-Shot Commercial Poster Hero"
+      },
+      "summary": {
+        "zh": "填主题、主视觉与文案，直接出一张层级清楚的成稿海报。",
+        "en": "Fill in theme, hero visual and copy, and get one finished commercial poster."
+      },
+      "category": "editorial",
+      "tags": [
+        "poster",
+        "layout",
+        "typography",
+        "campaign",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "poster_theme",
+          "label": {
+            "zh": "海报主题",
+            "en": "Poster theme"
+          },
+          "default": "a night-time city marathon weekend"
+        },
+        {
+          "name": "hero_visual",
+          "label": {
+            "zh": "主视觉",
+            "en": "Hero visual"
+          },
+          "default": "one runner mid-stride, backlit by a low sun, fine dust hanging in the air"
+        },
+        {
+          "name": "headline",
+          "label": {
+            "zh": "主标题",
+            "en": "Headline"
+          },
+          "default": "RUN THE NIGHT"
+        },
+        {
+          "name": "subheadline",
+          "label": {
+            "zh": "副标题",
+            "en": "Subheadline"
+          },
+          "default": "42 KM THROUGH THE CITY"
+        },
+        {
+          "name": "art_direction",
+          "label": {
+            "zh": "版式配色情绪",
+            "en": "Layout, palette and mood"
+          },
+          "default": "centred hero with the copy block in the lower third; deep indigo, warm amber and bone white; focused, quietly heroic"
+        }
+      ],
+      "prompt": "Design ONE finished poster for {{poster_theme}}.\n\nHero visual: {{hero_visual}}.\nThe hero must be the single strongest focal point: large scale, clean silhouette, believable material detail, one clear light source. Keep the space around it empty of clutter; no collage, no scrapbook layering.\n\nCopy: the main headline \"{{headline}}\" set large and spelled exactly as written; the supporting line \"{{subheadline}}\" in much smaller type. All lettering must be crisp, correctly spelled, straight and readable, with no gibberish, no repeated words and no stray characters. Do not add any other readable text.\n\nArt direction: {{art_direction}}. Keep the palette tight, one dominant field plus one accent plus one neutral, and give the layout generous margins, one clear reading order, deliberate negative space and a clean boundary between the image area and the copy block.\n\nCraft: print-quality composition, sharp crop, even edge quality, subtle paper grain, realistic ink behaviour, no lens flare gimmicks.\n\nDo not turn it into a mockup: no frame, no wall, no angled photo of a poster, no presentation board, no grid of variants, no watermark, no logo, no signature.\n\nOutput: one high-resolution poster a designer could publish as it is.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-typo-concept-poster",
+      "title": {
+        "zh": "概念字体海报",
+        "en": "Concept Typography Poster"
+      },
+      "summary": {
+        "zh": "给一个词，出一张让字形本身当主视觉的高级编辑海报。",
+        "en": "Give one word and get a premium editorial poster whose lettering carries the whole image."
+      },
+      "category": "editorial",
+      "tags": [
+        "typography",
+        "poster",
+        "editorial",
+        "lettering",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "title_text",
+          "label": {
+            "zh": "标题词",
+            "en": "Title word"
+          },
+          "default": "SILENCE"
+        },
+        {
+          "name": "visual_metaphor",
+          "label": {
+            "zh": "视觉隐喻",
+            "en": "Visual metaphor"
+          },
+          "default": "an empty chair alone in a vast concrete hall"
+        },
+        {
+          "name": "figure",
+          "label": {
+            "zh": "人物",
+            "en": "Figure"
+          },
+          "default": "one seated silhouette seen from behind"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "bone white background, charcoal lettering, one deep rust accent, muted sand support tone"
+        }
+      ],
+      "prompt": "Create ONE finished premium conceptual typography poster for the exact title:\n\n\"{{title_text}}\"\n\nSingle poster only. No moodboard, no grid of variants, no presentation board, no mockup, no captions, no process sheet, no sample labels.\n\nThe title must be the dominant visual structure of the poster: huge, readable, powerful, spelled exactly. Do not translate it, shorten it, replace it or misspell it. Do not add other large readable text.\n\nSilently interpret the title's meaning, mood, cultural aura and psychological tension, then turn that reading into one strong visual metaphor built around {{visual_metaphor}}.\n\nTypography is the hero. Design custom-looking letterforms whose weight, width, contrast, spacing, rhythm, distortion, negative space, edge quality and ink texture express the temperament of the title. The type must look intentionally designed, never like a default typeface.\n\nIf a human presence strengthens the concept, let one figure ({{figure}}) take 40% to 70% of the composition and interact with the lettering: overlapping the letters, emerging from them, framed by them, casting shadows on them, breaking through them, or partly hidden behind them. The figure must deepen the concept, not decorate it.\n\nUse a restrained four to six colour system: {{palette}}. Colour must be matched to the theme, never decorative.\n\nComposition: high-end editorial poster, museum-grade graphic design, dramatic scale, strong hierarchy, few elements, intelligent whitespace, bold flat colour areas, sharp cropping, silkscreen and lithograph grain, paper fibres, subtle ink imperfections, refined visual tension.\n\nAvoid: generic word art, glossy 3D lettering, random icons, stock-photo realism, cluttered collage, heavy grunge, tourist clichés, official logos, borrowed slogans, unrelated text, misspelled typography.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-signature-style-grid",
+      "title": {
+        "zh": "六款签名风格选择海报",
+        "en": "Six-Style Signature Selection Sheet"
+      },
+      "summary": {
+        "zh": "输入姓名，得到一张 2×3 网格的六种笔势签名方案海报。",
+        "en": "Type a name and get six signature directions laid out on one clean two-by-three poster."
+      },
+      "category": "editorial",
+      "tags": [
+        "signature",
+        "typography",
+        "grid",
+        "handwriting",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "name_text",
+          "label": {
+            "zh": "姓名",
+            "en": "Name"
+          },
+          "default": "Shen Yizhou"
+        },
+        {
+          "name": "temperament",
+          "label": {
+            "zh": "气质",
+            "en": "Temperament"
+          },
+          "default": "restrained, precise, a little cold"
+        },
+        {
+          "name": "paper",
+          "label": {
+            "zh": "纸张质感",
+            "en": "Paper surface"
+          },
+          "default": "warm off-white cotton paper with a faint fibre texture"
+        },
+        {
+          "name": "accent_color",
+          "label": {
+            "zh": "点缀色",
+            "en": "Accent colour"
+          },
+          "default": "a single muted terracotta accent"
+        }
+      ],
+      "prompt": "You are a high-end signature design system plus a style-personality visual system.\n\nInput name: {{name_text}}\n\nTask: build ONE vertical poster, titled with the name, that translates the name into SIX signature proposals, each with its own gesture, temperament and force.\n\nDo the analysis silently first: read the name's letterforms for density, horizontal to vertical proportion, centre of gravity, and the space available for linking and cursive flow; infer a temperament from {{temperament}}; decide each signature's writing behaviour before drawing it, meaning entry stroke, linking, rhythm, structural deformation and exit stroke.\n\nLayout:\n- near-white or very pale grey gradient ground, at least 40% of the sheet left empty\n- top: the name, large, spelled exactly, followed by a short label about signature styles\n- below it: one small subtitle line about different gestures, different presence\n- middle: a 2 column by 3 row grid of equal cards with equal gaps, all aligned to one baseline\n- bottom: one small line of type inviting the viewer to pick one\n\nCard rules: identical size, softly rounded 8 to 16 px corners, hairline border or no border, very light shadow, {{paper}} as the surface, magazine-grade typography rather than app UI.\n\nThe six cards, in this order:\n1. MINIMAL - close to a brandmark, few strokes, wide breathing room\n2. BOLD - strong linking, fast speed, stretched final stroke\n3. RELAXED - obvious handwriting, open and easy\n4. CURSIVE - flying-white ink texture, rising and falling rhythm\n5. ANGULAR - geometric cuts, broken joins, cool control\n6. EXPERIMENTAL - partly unreadable, restructured, avant-garde\n\nEvery card carries: a small number, a style word, a large signature of the name, one short line of temperament copy, and {{accent_color}} used only as a tiny detail.\n\nLight and texture: high-end studio light, soft ambient falloff, fine shadows, clean air. Overall near-monochrome with one restrained accent.\n\nAvoid: font collage, ordinary brush-calligraphy clichés, many colours at once, signatures drawn too small, loose spacing, signatures without gesture, template-assembly feel, and any readable text beyond the name, the style words and the short lines.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-signature-practice-sheet",
+      "title": {
+        "zh": "签名练习拆解图",
+        "en": "Signature Practice Breakdown Sheet"
+      },
+      "summary": {
+        "zh": "把一个签名拆成编号笔画与练习要点，照着练就能写出来。",
+        "en": "Breaks one signature into numbered strokes and practice notes so a beginner can copy it."
+      },
+      "category": "infographic",
+      "tags": [
+        "signature",
+        "tutorial",
+        "worksheet",
+        "handwriting",
+        "diagram"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "name_text",
+          "label": {
+            "zh": "姓名",
+            "en": "Name"
+          },
+          "default": "Shen Yizhou"
+        },
+        {
+          "name": "stroke_character",
+          "label": {
+            "zh": "笔势特征",
+            "en": "Stroke character"
+          },
+          "default": "a fast diagonal rise out of the first letter and a long trailing exit stroke"
+        },
+        {
+          "name": "paper",
+          "label": {
+            "zh": "纸张",
+            "en": "Paper"
+          },
+          "default": "plain white practice paper with a faint dot grid"
+        },
+        {
+          "name": "step_count",
+          "label": {
+            "zh": "拆解步数",
+            "en": "Steps"
+          },
+          "default": "10"
+        },
+        {
+          "name": "accent_color",
+          "label": {
+            "zh": "教学色",
+            "en": "Teaching colour"
+          },
+          "default": "crimson red arrows with blue step numbers"
+        }
+      ],
+      "prompt": "Create a vertical signature practice breakdown sheet for the name {{name_text}}.\n\nGoal: teach a beginner to write this one signature with a black pen on paper by breaking down stroke path, order, pressure and rhythm.\n\nSignature character: {{stroke_character}}. Keep that same gesture in every step; never invent a different signature halfway through.\n\nCanvas: a tall two-by-three portrait sheet on {{paper}}, calm margins, nothing decorative in the frame.\n\nStructure:\n- top: the finished signature as a clean sample, modest size, black ink, generous air around it\n- middle: {{step_count}} numbered steps that break the signature into key strokes; each step shows only the stroke being learned, with a motion arrow, a start dot, a hold point and an end point\n- bottom: the full continuous path in one line, then three to five short practice tips in small clean type\n\nBreakdown rules:\n- every step must correspond to a real stroke of the finished signature\n- mark fast strokes, slow strokes, heavy pressure, light lift, turns, hooks and dry-brush tails\n- show the progression from bare skeleton to the complete signature\n- explain where the letters connect and how the centre of gravity shifts across the word\n\nStyle: {{accent_color}} used for teaching arrows and numbers, black ink for every signature stroke, thin ruled guides, workbook texture, crisp small labels, high legibility.\n\nAvoid: only a finished picture, skipped strokes, steps turned into random scribbles, a generic calligraphy copybook page, decorative backgrounds, extra slogans.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-brand-touchpoint-board",
+      "title": {
+        "zh": "品牌触点系统视觉板",
+        "en": "Brand Touchpoint System Board"
+      },
+      "summary": {
+        "zh": "一次生成整套品牌物料：主视觉、包装、标签与场景。",
+        "en": "Generates a whole brand touchpoint set in one board: hero shot, packaging, labels and one lifestyle moment."
+      },
+      "category": "editorial",
+      "tags": [
+        "branding",
+        "packaging",
+        "identity",
+        "board",
+        "mockup"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "brand_name",
+          "label": {
+            "zh": "品牌名",
+            "en": "Brand name"
+          },
+          "default": "Northwind Roastery"
+        },
+        {
+          "name": "industry",
+          "label": {
+            "zh": "行业定位",
+            "en": "Category"
+          },
+          "default": "specialty coffee, small-batch roasting"
+        },
+        {
+          "name": "keywords",
+          "label": {
+            "zh": "气质关键词",
+            "en": "Keywords"
+          },
+          "default": "warm, precise, unhurried"
+        },
+        {
+          "name": "hero_subject",
+          "label": {
+            "zh": "主视觉主体",
+            "en": "Hero subject"
+          },
+          "default": "a matte ceramic pour-over dripper with a folded paper filter"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "warm sand, deep espresso brown, soft off-white"
+        }
+      ],
+      "prompt": "Produce one premium brand touchpoint system board for {{brand_name}}, a {{industry}} label. This is not a single poster: it is a presentation of one coherent visual system applied across materials.\n\nCore temperament: {{keywords}}.\n\nHero scene: {{hero_subject}}, photographed on a plausible surface with real contact shadow, in soft directional light, close enough that material and edge detail are visible.\n\nThe board must contain, clearly separated and never collaged into a pile:\n- one hero shot of the main product\n- packaging: box, bag, cup, label, sticker and seal\n- one small printed piece such as a card or price sheet\n- one lifestyle moment showing the product in use\n- a short colour and type specimen strip showing how the system stays consistent\n\nDesign language: quiet restrained minimalism, generous white space, thin rules, one bold display face against one neutral text face; small type must stay crisp and readable.\n\nColour: {{palette}}.\n\nComposition: like a top studio proposal page. Everything aligned to a subtle grid, the hero shot clearly dominant, supporting pieces at a smaller scale with clean hierarchy, generous margins, real shadow and depth.\n\nText rules: the brand name {{brand_name}} must be spelled exactly wherever it appears; other labels stay short and legible; no gibberish strings, no nonsense characters, no invented scripts.\n\nAvoid: only a logo on white, all materials crammed into a messy flat lay, random placeholder text, and packaging that looks like a different brand from the cards and labels.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-ink-double-exposure-poster",
+      "title": {
+        "zh": "水墨双重曝光人物海报",
+        "en": "Ink Double-Exposure Portrait Poster"
+      },
+      "summary": {
+        "zh": "上半剪影内嵌叙事场景，下半人物承接视线的一张竖版海报。",
+        "en": "An enlarged silhouette holds a scene inside it while the full figure below anchors the frame."
+      },
+      "category": "editorial",
+      "tags": [
+        "poster",
+        "ink",
+        "portrait",
+        "cinematic",
+        "double-exposure"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "figure",
+          "label": {
+            "zh": "人物",
+            "en": "Figure"
+          },
+          "default": "a young archer in layered linen robes with a leather bracer"
+        },
+        {
+          "name": "pose",
+          "label": {
+            "zh": "姿态",
+            "en": "Pose"
+          },
+          "default": "standing still, looking just past the camera"
+        },
+        {
+          "name": "inner_scene",
+          "label": {
+            "zh": "剪影内场景",
+            "en": "Inner scene"
+          },
+          "default": "a mountain ridge wrapped in low cloud with a single dead pine"
+        },
+        {
+          "name": "symbols",
+          "label": {
+            "zh": "象征物",
+            "en": "Symbols"
+          },
+          "default": "one crane feather and drifting mist"
+        },
+        {
+          "name": "caption",
+          "label": {
+            "zh": "题签文字",
+            "en": "Caption"
+          },
+          "default": "STILL WATER"
+        }
+      ],
+      "prompt": "Create a vertical ink double-exposure portrait poster of {{figure}}.\n\nFrame: 9:16 vertical, high-end cinematic poster composition.\n\nStructure:\n- upper zone: an enlarged head, facial contour or half-body silhouette of the same figure, forming the strongest point of recognition\n- lower zone: the full or half figure of the same person, {{pose}}, anchoring the bottom of the frame\n- inside the upper silhouette: fuse {{inner_scene}} together with {{symbols}} so the interior reads as a second exposure, not a cut-out collage\n\nVisual connection: cloud, ink diffusion, dry-brush edges, negative space and soft tonal transitions must lead the eye from the top silhouette, through the interior imagery, down to the figure below, in one continuous line of movement.\n\nStyle: East Asian ink aesthetic combined with realistic cinematic light. Restrained, premium, plenty of breathing room, layered but never busy.\n\nText: only a small amount of type is allowed, the words \"{{caption}}\", set like a poster colophon; it must be spelled exactly, small, and clearly readable.\n\nConstraints: no hard-edged collage, do not fill the background edge to edge, no cheap action-film glow, do not copy an existing poster layout, and never let the silhouette and the figure fight for the same focal point.\n\nOutput: a poster-grade finished image with a crisp subject, natural ink edges, and narrative elements that clearly belong to this character.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-illustration-scene",
+      "title": {
+        "zh": "奇幻叙事插画",
+        "en": "Narrative Fantasy Illustration"
+      },
+      "summary": {
+        "zh": "一句场景设定加风格与配色，出可做封面的宽幅插画。",
+        "en": "One scene idea plus style and palette gives a wide illustration fit for a cover."
+      },
+      "category": "illustration",
+      "tags": [
+        "illustration",
+        "scene",
+        "fantasy",
+        "cover",
+        "painterly"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "zh": "主体",
+            "en": "Subject"
+          },
+          "default": "a huge gentle whale drifting above a cliffside village"
+        },
+        {
+          "name": "scene_detail",
+          "label": {
+            "zh": "场景细节",
+            "en": "Scene detail"
+          },
+          "default": "windmills turning, tiny figures leaning over the edge, layered clouds catching the light"
+        },
+        {
+          "name": "art_style",
+          "label": {
+            "zh": "画风技法",
+            "en": "Style and technique"
+          },
+          "default": "hand-painted animated film look, painted backgrounds, gouache and cel hybrid with visible brush texture, soft edges, no hard outlines"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "sky blue, moss green, dusty peach, warm cream highlights"
+        },
+        {
+          "name": "mood",
+          "label": {
+            "zh": "情绪",
+            "en": "Mood"
+          },
+          "default": "whimsical, nostalgic, quietly adventurous"
+        }
+      ],
+      "prompt": "Create a narrative illustration of {{subject}}.\n\nScene: {{scene_detail}}. Build depth in clear layers, foreground, middle ground and far distance, so the eye can travel through the image.\n\nArt direction: {{art_style}}. Keep one consistent light direction across every element and let a gentle rim light separate the subject from the sky.\n\nPalette: {{palette}}. Keep it limited and harmonious; let one warm accent carry the light.\n\nMood: {{mood}}.\n\nComposition: wide cinematic framing, the subject placed off centre on a strong diagonal, a clear focal point, deliberate negative space for a possible headline, no clutter at the edges.\n\nCraft: believable scale relationships, painterly texture that stays crisp at full resolution, clean silhouette readability when the image is shrunk to a thumbnail.\n\nAvoid: plastic 3D rendering, generic airbrushed gradients, over-detailed clutter, mixed lighting directions, text of any kind, watermarks, signatures, borders.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-infographic-modules",
+      "title": {
+        "zh": "模块化信息图",
+        "en": "Modular Explainer Infographic"
+      },
+      "summary": {
+        "zh": "定主题、观众和 3-5 个模块，出一张层级清楚的知识图。",
+        "en": "Set a topic, an audience and three to five modules to get one clean explainer graphic."
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "explainer",
+        "layout",
+        "modules",
+        "education"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "topic",
+          "label": {
+            "zh": "主题",
+            "en": "Topic"
+          },
+          "default": "how a city cools itself on a hot day"
+        },
+        {
+          "name": "audience",
+          "label": {
+            "zh": "目标读者",
+            "en": "Audience"
+          },
+          "default": "curious general readers with no science background"
+        },
+        {
+          "name": "modules",
+          "label": {
+            "zh": "模块与关系",
+            "en": "Modules and flow"
+          },
+          "default": "4 modules as a left-to-right flow: tree shade, water surfaces, pale roofs, night-time ventilation"
+        },
+        {
+          "name": "style",
+          "label": {
+            "zh": "风格配色",
+            "en": "Style and palette"
+          },
+          "default": "scientific atlas, precise line work, flat fills; cool teal, warm sand, off-white ground, one coral accent"
+        }
+      ],
+      "prompt": "{\n \"type\": \"Explainer Infographic\",\n \"topic\": \"{{topic}}\",\n \"audience\": \"{{audience}}\",\n \"structure\": {\n \"layout\": \"Title band at the top, then the modules arranged as a single clear flow, subtitle under the title\",\n \"modules\": \"{{modules}}\",\n \"per_module\": \"one simple line icon, a short title of one to three words, and one to two short sentences of explanation\"\n },\n \"flow\": \"Arrows, connecting rules or consistent colour coding must show how the modules relate; every connector must point somewhere meaningful, never decorate\",\n \"style\": \"{{style}}\",\n \"typography\": \"One clear sans-serif family, three sizes only: title, module title, body. All text crisp, correctly spelled, horizontal and readable\",\n \"constraints\": \"No gibberish characters, no lorem ipsum, no repeated placeholder words, no dense paragraphs, no decorative clutter, no photographic collage, no clip-art feeling. Short labels only: the image is a diagram, not a book page.\"\n}\n\nRender this as one finished infographic with a strong visual hierarchy: the title is the largest element, the modules sit on a clear grid, whitespace separates groups, and the whole sheet reads in one glance from top to bottom.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-scale-zoom-infographic",
+      "title": {
+        "zh": "尺度缩放科学信息图",
+        "en": "Scale-Zoom Science Infographic"
+      },
+      "summary": {
+        "zh": "从微观到宏观排一圈尺度框，每格配细节渲染与倍率标注。",
+        "en": "Frames ordered micro to macro, each with a rendered detail and its magnification."
+      },
+      "category": "infographic",
+      "tags": [
+        "infographic",
+        "science",
+        "scale",
+        "diagram",
+        "editorial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "topic",
+          "label": {
+            "zh": "主题",
+            "en": "Topic"
+          },
+          "default": "the structure of a single snowflake"
+        },
+        {
+          "name": "scales",
+          "label": {
+            "zh": "各层级尺度",
+            "en": "Scale levels"
+          },
+          "default": "7 levels, whole crystal, branch arm, needle cluster, surface facet, ice lattice, molecule, atom"
+        },
+        {
+          "name": "frame_shape",
+          "label": {
+            "zh": "框形",
+            "en": "Frame shape"
+          },
+          "default": "hexagonal frames"
+        },
+        {
+          "name": "title_line",
+          "label": {
+            "zh": "标题行",
+            "en": "Title line"
+          },
+          "default": "SNOWFLAKE: AT EVERY SCALE"
+        }
+      ],
+      "prompt": "Create a scientific scale-zoom infographic about {{topic}}.\n\nComposition: {{scales}}, drawn as {{frame_shape}} arranged in a clear progression from the smallest scale to the largest, connected by thin hairlines so the reader follows one path, not a scattered grid. No repeated levels: each frame must be a genuinely different scale, and frame size must encode scale.\n\nEach frame contains, in this order and without crowding:\n- the scale name, short, set as a small heading\n- a three to five word insight, no full sentences\n- its measurement or magnification, for example a length unit or an \"x\" factor\n- a high-detail rendered image of that scale, lit with precise macro light so structure is legible\n\nHeadline: \"{{title_line}}\", spelled exactly, large, at the top, with one supporting line of small type beneath it.\n\nStyle: scientific editorial infographic, accurate micro lighting, crisp hierarchy, short readable labels, restrained palette on a light neutral ground, generous margins.\n\nConstraints: no generic magnifying-glass icon, do not draw every frame at the same size, no long body copy inside frames, no gibberish text, no decorative flourishes, no photographic backgrounds.\n\nOutput: one finished vertical infographic where scale, structure and label legibility all survive at thumbnail size.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-knowledge-graph",
+      "title": {
+        "zh": "知识关系图谱",
+        "en": "Knowledge Relationship Graph"
+      },
+      "summary": {
+        "zh": "中心主题加分支概念，生成带标注的放射状关系图。",
+        "en": "A centre topic plus branch concepts become a labelled radial relationship graph."
+      },
+      "category": "infographic",
+      "tags": [
+        "knowledge-graph",
+        "diagram",
+        "network",
+        "mapping",
+        "editorial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "center_topic",
+          "label": {
+            "zh": "中心主题",
+            "en": "Centre topic"
+          },
+          "default": "how fermentation changes food"
+        },
+        {
+          "name": "branches",
+          "label": {
+            "zh": "分支概念",
+            "en": "Branches"
+          },
+          "default": "microbes, salt, temperature, time, acidity, texture"
+        },
+        {
+          "name": "depth",
+          "label": {
+            "zh": "层级深度",
+            "en": "Depth"
+          },
+          "default": "two levels of sub-nodes"
+        },
+        {
+          "name": "relation_words",
+          "label": {
+            "zh": "关系词",
+            "en": "Relation labels"
+          },
+          "default": "drives, slows, feeds, breaks down, balances"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "ink black nodes, muted indigo links, warm paper ground, single ochre highlight"
+        }
+      ],
+      "prompt": "Design one knowledge relationship graph about {{center_topic}}.\n\nStructure:\n- a single central node holding the topic, set in large clear type\n- {{branches}} arranged as first-level branches on a balanced radial layout\n- {{depth}}: each branch may hold a few short sub-nodes, but never more than the layout can hold legibly\n- links between nodes labelled with a relation word drawn from {{relation_words}}\n- one small legend explaining what the line weights and node sizes mean\n\nLayout rules: even spacing around the centre, no crossing connectors where a longer arc would avoid it, node sizes that encode importance (the centre largest, sub-nodes smallest), consistent corner radii, comfortable gaps for labels so no text sits on a line.\n\nTypographic rules: every label must be short, correctly spelled, horizontal and readable; hierarchy through three sizes only; nothing below the smallest legible size.\n\nStyle: {{palette}}. Editorial diagram feel, as if drawn by a careful information designer: thin strokes, flat fills, no drop shadows, no glow.\n\nConstraints: no gibberish or placeholder text, no tangled spaghetti of connectors, no 3D shading, no icons that contradict their label, no decorative background pattern, and nothing cropped at the frame edge.\n\nOutput: one finished, print-clean graph that still reads correctly when shrunk.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-dataviz-dashboard",
+      "title": {
+        "zh": "数据看板与图表组",
+        "en": "Data Dashboard Chart Set"
+      },
+      "summary": {
+        "zh": "指定指标和图表类型，出一页编辑级数据看板。",
+        "en": "Name the metrics and chart types to get one editorial-grade data dashboard page."
+      },
+      "category": "infographic",
+      "tags": [
+        "dataviz",
+        "dashboard",
+        "charts",
+        "editorial",
+        "analytics"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "zh": "数据主题",
+            "en": "Data subject"
+          },
+          "default": "monthly rainfall in a coastal city over one year"
+        },
+        {
+          "name": "chart_types",
+          "label": {
+            "zh": "图表类型",
+            "en": "Chart types"
+          },
+          "default": "one large line chart, one column chart, one small stacked bar strip"
+        },
+        {
+          "name": "insight",
+          "label": {
+            "zh": "核心结论",
+            "en": "Key insight"
+          },
+          "default": "rainfall is arriving later and in shorter, heavier bursts"
+        },
+        {
+          "name": "metrics",
+          "label": {
+            "zh": "关键指标",
+            "en": "Key metrics"
+          },
+          "default": "annual total, wettest month, dry spell length, trend versus last year"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "deep slate ground, off-white type, one cyan series colour, one amber accent"
+        }
+      ],
+      "prompt": "Design one editorial data page about {{subject}}.\n\nLayout: a wide dashboard with a clear grid. Top: one short headline stating the finding, plus one line of context. Left: the primary chart at the largest size. Right: two smaller supporting charts stacked. Bottom: a single row of three to four compact figures.\n\nCharts: {{chart_types}}. Each chart needs a title, axis labels, unit labels and a light baseline grid; series must be distinguishable by colour and by line style, not by colour alone.\n\nData storytelling: the page must make one point obvious at a glance, namely that {{insight}}. Annotate exactly one data point where it matters, with a short callout and a thin leader line.\n\nMetrics to feature: {{metrics}}.\n\nValues and text: use plausible, internally consistent numbers (the axis ticks and the plotted values must agree), spell every label correctly, keep all type horizontal and legible, and never invent gibberish digits or broken glyphs.\n\nStyle: {{palette}}. Flat and precise, thin rules, no gradients, no glow, no 3D pie charts, no drop shadows, no decorative illustration competing with the data.\n\nConstraints: no pie chart of more than three slices, no truncated y axis without a break mark, no chartjunk, no clutter in the margins, no watermark.\n\nOutput: one finished high-resolution page suitable for a report or a presentation deck.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-ui-app-screen",
+      "title": {
+        "zh": "移动应用界面高保真图",
+        "en": "High-Fidelity App Screen"
+      },
+      "summary": {
+        "zh": "给产品类型与功能点，出一张可直接放进提案的手机界面图。",
+        "en": "Give a product type and its features to get a phone screen ready for a pitch deck."
+      },
+      "category": "editorial",
+      "tags": [
+        "ui",
+        "app",
+        "interface",
+        "mobile",
+        "mockup"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "product",
+          "label": {
+            "zh": "产品类型",
+            "en": "Product"
+          },
+          "default": "a daily stretching coach for desk workers"
+        },
+        {
+          "name": "layout",
+          "label": {
+            "zh": "布局",
+            "en": "Layout"
+          },
+          "default": "card feed with a bottom tab bar"
+        },
+        {
+          "name": "theme",
+          "label": {
+            "zh": "主题与主色",
+            "en": "Theme and colour"
+          },
+          "default": "dark mode with soft mint green as the primary colour"
+        },
+        {
+          "name": "copy",
+          "label": {
+            "zh": "界面文案",
+            "en": "Screen copy"
+          },
+          "default": "TODAY: 12 MIN, Streak 8 days, Start"
+        },
+        {
+          "name": "features",
+          "label": {
+            "zh": "核心功能",
+            "en": "Core features"
+          },
+          "default": "today routine, streak, guided timer"
+        }
+      ],
+      "prompt": "{\n \"type\": \"Mobile App Screen\",\n \"product\": \"{{product}}\",\n \"platform\": \"modern gesture-based phone interface, standard status bar and safe areas, no hardware frame\",\n \"layout\": \"{{layout}}\",\n \"style\": {\n \"theme\": \"{{theme}}\",\n \"typography\": \"one clean sans-serif with two weights, consistent tracking, no decorative faces\"\n },\n \"content\": {\n \"header\": \"{{copy}}\",\n \"blocks\": \"{{features}}, each as a card with an icon, a short title and one line of supporting data\",\n \"states\": \"one primary button in the first card, one inactive secondary control, one progress indicator\"\n },\n \"constraints\": \"High fidelity product design, every label crisp and spelled correctly, consistent 8-point spacing rhythm, realistic icon set at one stroke weight, 9:16 portrait, no gibberish text, no lorem ipsum, no watermark, no phone bezel, no hands\"\n}\n\nRender it as one flat, straight-on screenshot of a single screen. All interface text must be readable and correctly spelled; buttons must look tappable and aligned; nothing should overlap or overflow the safe area.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-social-post-screenshot",
+      "title": {
+        "zh": "社交动态截图",
+        "en": "Social Feed Post Screenshot"
+      },
+      "summary": {
+        "zh": "定账号、正文与互动数，生成一张可信的社媒动态截图。",
+        "en": "Set the account, the caption and the engagement numbers for a believable feed screenshot."
+      },
+      "category": "photo",
+      "tags": [
+        "screenshot",
+        "social",
+        "feed",
+        "mobile",
+        "ui"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "mode",
+          "label": {
+            "zh": "明暗模式",
+            "en": "Mode"
+          },
+          "default": "light mode"
+        },
+        {
+          "name": "account",
+          "label": {
+            "zh": "账号信息",
+            "en": "Account"
+          },
+          "default": "a small ceramics studio account, simple round avatar of a glazed bowl, no verification badge"
+        },
+        {
+          "name": "media",
+          "label": {
+            "zh": "配图",
+            "en": "Photo"
+          },
+          "default": "a square photo of three mugs cooling on a workshop bench"
+        },
+        {
+          "name": "caption",
+          "label": {
+            "zh": "正文",
+            "en": "Caption"
+          },
+          "default": "First firing of the season. Three glazes, one kiln, a lot of waiting."
+        },
+        {
+          "name": "engagement",
+          "label": {
+            "zh": "互动数据",
+            "en": "Engagement"
+          },
+          "default": "2,481 likes, 96 comments, 143 saves"
+        }
+      ],
+      "prompt": "Generate one screenshot of a social feed post, {{mode}}.\n\nAspect ratio 9:16, portrait phone screenshot, straight-on, no phone frame, no hands, no desk scene.\n\nCore content:\n- account row: {{account}}\n- media: {{media}}, one clean square image inside the post, natural light, believable material detail\n- caption: \"{{caption}}\" set in the post's body type, spelled exactly as written, wrapping across two to four lines\n- engagement row: {{engagement}}\n\nInterface elements:\n- top: system status bar with time, signal and battery, then a minimal navigation bar with a back chevron and a menu dot\n- bottom: action row of like, comment, share and save icons at one stroke weight, plus the caption block above it\n- no extra overlays, no floating banners, no ads\n\nConstraints: all text must be accurate, correctly spelled and readable; no gibberish, no overlapping elements, no clipped lines, no placeholder blocks. Interface chrome must stay quiet enough that the photo remains the hero.\n\nAvoid: invented platform logos, watermarks, real brand marks, notification pop-ups, and any element that reads as a different app than a generic photo-sharing feed.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-editorial-spread",
+      "title": {
+        "zh": "杂志跨页版式",
+        "en": "Magazine Double-Page Spread"
+      },
+      "summary": {
+        "zh": "一页整幅大图加一页标题与引文，标准的杂志跨页结构。",
+        "en": "Full-bleed image on one page, headline and pull quote on the other, on a fixed grid."
+      },
+      "category": "editorial",
+      "tags": [
+        "editorial",
+        "layout",
+        "magazine",
+        "spread",
+        "print"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "document",
+          "label": {
+            "zh": "刊物类型",
+            "en": "Publication"
+          },
+          "default": "a design culture magazine double-page spread"
+        },
+        {
+          "name": "lead_photo",
+          "label": {
+            "zh": "整幅照片",
+            "en": "Lead photo"
+          },
+          "default": "a single craftsperson at a workbench in a bare concrete studio, side light"
+        },
+        {
+          "name": "headline",
+          "label": {
+            "zh": "大标题",
+            "en": "Headline"
+          },
+          "default": "THE QUIET REVOLUTION"
+        },
+        {
+          "name": "pull_quote",
+          "label": {
+            "zh": "引文",
+            "en": "Pull quote"
+          },
+          "default": "Craft is just patience made visible."
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "monochrome with one deep vermilion accent"
+        }
+      ],
+      "prompt": "{\n \"type\": \"Editorial Spread\",\n \"document\": \"{{document}}\",\n \"grid\": \"three-column grid with wide outer margins and a clear gutter across the fold\",\n \"content\": {\n \"left_page\": \"{{lead_photo}}, full bleed, no caption overlay on the image\",\n \"right_page\": {\n \"deck\": \"one short deck line in small caps above the headline\",\n \"headline\": \"{{headline}}\",\n \"body\": \"two or three columns of simulated text blocks with realistic line length and paragraph rhythm, not readable sentences\",\n \"pull_quote\": \"\\\"{{pull_quote}}\\\" set large in the outer margin\",\n \"folio\": \"page number and section name in small type at the foot\"\n }\n },\n \"typography\": \"one elegant display face for the headline, one neutral text face for body and captions, three sizes only, all aligned to the baseline grid\",\n \"palette\": \"{{palette}}\",\n \"constraints\": \"Print-quality layout, consistent margins, no text crossing the fold on a line, no overlapping elements, no gibberish glyphs, no lorem ipsum visible as literal words, no watermark, no mockup shadow or angled paper photo\"\n}\n\nRender the spread flat and straight-on, as a designer would export it: both pages visible, symmetric margins, the headline spelled exactly and clearly dominant, the body columns even in height.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-product-hero-shot",
+      "title": {
+        "zh": "电商产品主图",
+        "en": "E-commerce Product Hero Image"
+      },
+      "summary": {
+        "zh": "锁材质、角度与光影，出一张能直接上架的商品主图。",
+        "en": "Lock material, angle and lighting to get a listing-ready product hero shot."
+      },
+      "category": "product",
+      "tags": [
+        "product",
+        "studio",
+        "commercial",
+        "lighting",
+        "ecommerce"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "product_name",
+          "label": {
+            "zh": "商品",
+            "en": "Product"
+          },
+          "default": "a matte black over-ear headphone"
+        },
+        {
+          "name": "material",
+          "label": {
+            "zh": "材质细节",
+            "en": "Material"
+          },
+          "default": "soft-touch matte shell, brushed metal sliders, fine perforated mesh on the earcups"
+        },
+        {
+          "name": "angle",
+          "label": {
+            "zh": "视角",
+            "en": "Angle"
+          },
+          "default": "three-quarter profile, floating slightly above the surface"
+        },
+        {
+          "name": "lighting_scene",
+          "label": {
+            "zh": "背景与灯光",
+            "en": "Background and lighting"
+          },
+          "default": "seamless warm grey gradient backdrop; large softbox overhead plus a crisp rim light along both edges"
+        },
+        {
+          "name": "slogan",
+          "label": {
+            "zh": "文案",
+            "en": "Slogan"
+          },
+          "default": "HEAR THE ROOM"
+        }
+      ],
+      "prompt": "{\n \"type\": \"E-commerce Hero Image\",\n \"product\": {\n \"name\": \"{{product_name}}\",\n \"material\": \"{{material}}\",\n \"angle\": \"{{angle}}\"\n },\n \"setting\": {\n \"background_and_lighting\": \"{{lighting_scene}}\"\n },\n \"copy\": {\n \"slogan\": \"{{slogan}}\",\n \"rule\": \"one short slogan only, placed in a clear empty area, spelled exactly, never across the product\"\n },\n \"constraints\": \"Commercial photography quality, hyper-realistic material response, accurate reflections and contact shadow, no packaging clutter, no price tags, no invented logos, no watermark, no text other than the slogan\"\n}\n\nRender one studio product photograph. Surface detail must be physically believable: every highlight, micro-scratch and seam should read as the stated material. Keep the product fully inside the frame with comfortable margin, sharp focus across the whole body, and a clean shadow that grounds it without a distraction.\n\nDo not add people, hands, props or a busy lifestyle set. Do not let the object look plastic, melted or asymmetrically warped.",
+      "params": {
+        "size": "1024x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-collectible-figure",
+      "title": {
+        "zh": "参考图转 3D 收藏玩具",
+        "en": "Photo to Collectible Figure"
+      },
+      "summary": {
+        "zh": "把人像或角色照片转成哑光树脂收藏玩具渲染图。",
+        "en": "Turns a portrait or character reference into a matte resin collectible figure render."
+      },
+      "category": "3d",
+      "tags": [
+        "3d",
+        "collectible",
+        "designer-toy",
+        "render",
+        "character"
+      ],
+      "inputs": [
+        {
+          "name": "reference",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": "identity_anchors",
+          "label": {
+            "zh": "身份识别点",
+            "en": "Identity anchors"
+          },
+          "default": "round face, blunt fringe, thick brows and a worn canvas jacket"
+        },
+        {
+          "name": "outfit_prop",
+          "label": {
+            "zh": "服装与配件",
+            "en": "Outfit and prop"
+          },
+          "default": "canvas work jacket, straight trousers, laced boots, a small worn leather satchel held in one hand"
+        },
+        {
+          "name": "expression",
+          "label": {
+            "zh": "表情",
+            "en": "Expression"
+          },
+          "default": "calm half-smile, looking slightly off camera"
+        },
+        {
+          "name": "backdrop_color",
+          "label": {
+            "zh": "背景色",
+            "en": "Backdrop"
+          },
+          "default": "deep charcoal grey"
+        }
+      ],
+      "prompt": "Convert the reference photo into a high-end 3D collectible figure.\n\nIdentity keeping: preserve the face identity, main hairstyle, expression quality and clothing recognition points: {{identity_anchors}}. Outfit and prop: {{outfit_prop}}. Expression: {{expression}}.\n\nProportions: enlarged head, mildly exaggerated features, toy-scaled body, while the whole thing still reads as a premium designed object rather than a caricature. The figure must stand or rest convincingly on its base, no floating parts.\n\nMaterial and finish: matte vinyl and resin collectible finish, subtle subsurface warmth in the skin, fine fabric weave on the clothes, tiny mould seams that read as intentional design, soft specular response.\n\nLighting and background: soft studio light, clean seamless {{backdrop_color}} backdrop, subject centred, crisp silhouette, gentle contact shadow, no props on the set.\n\nQuality: ultra-sharp render, believable material reflection, fine surface imperfection, premium designer-toy aesthetic, as if photographed for a product page.\n\nConstraints: do not change the identity, no cheap glossy plastic, no second character, no complex background, no text, no watermark, no price tag, no packaging.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-architecture-interior",
+      "title": {
+        "zh": "建筑空间效果图",
+        "en": "Architectural Interior Visualisation"
+      },
+      "summary": {
+        "zh": "定空间、材质与光线时间，出人眼视角的写实空间渲染。",
+        "en": "Set space, materials and time of day for a realistic eye-level interior render."
+      },
+      "category": "photo",
+      "tags": [
+        "architecture",
+        "interior",
+        "render",
+        "lighting",
+        "spatial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "space_type",
+          "label": {
+            "zh": "空间类型",
+            "en": "Space"
+          },
+          "default": "a compact hillside cabin living room"
+        },
+        {
+          "name": "function",
+          "label": {
+            "zh": "用途",
+            "en": "Function"
+          },
+          "default": "a quiet reading and resting space for two people"
+        },
+        {
+          "name": "materials",
+          "label": {
+            "zh": "材质",
+            "en": "Materials"
+          },
+          "default": "board-formed concrete, wide oak floorboards, blackened steel window frames, wool upholstery"
+        },
+        {
+          "name": "environment",
+          "label": {
+            "zh": "外部环境",
+            "en": "Environment"
+          },
+          "default": "a dense snowy pine forest visible through the full-height glass"
+        },
+        {
+          "name": "lighting",
+          "label": {
+            "zh": "光线时间",
+            "en": "Light and time"
+          },
+          "default": "blue hour, warm interior lamps on, cool ambient light outside"
+        }
+      ],
+      "prompt": "{\n \"type\": \"Architectural Visualisation\",\n \"space\": {\n \"type\": \"{{space_type}}\",\n \"function\": \"{{function}}\",\n \"materials\": \"{{materials}}\",\n \"layout\": \"open plan with one low bench dividing the main zone from the entry\"\n },\n \"environment\": \"{{environment}}\",\n \"camera\": {\n \"angle\": \"eye-level one-point perspective, wide-angle lens held perfectly vertical so verticals stay straight, no fisheye distortion\",\n \"lighting\": \"{{lighting}}\"\n },\n \"render_quality\": \"high-end architectural visualisation, physically based materials, accurate global illumination, ray-traced reflections, 8k detail\",\n \"constraints\": \"No people, no clutter, no warped geometry, no duplicated furniture, no impossible joins, no text, no watermark. Every material must respond to light believably, and the horizon must stay level.\"\n}\n\nCompose with a clear foreground, middle ground and view out through the glazing. Use the warm-cool split between interior light and exterior light to build depth. Keep the frame calm: one dominant architectural gesture, supporting detail at a smaller scale.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-street-candid-photo",
+      "title": {
+        "zh": "街头纪实手机随手拍",
+        "en": "Street Candid Phone Snapshot"
+      },
+      "summary": {
+        "zh": "写清现场痕迹与光线方向，出可信的日常纪实照片。",
+        "en": "Describe the trace and the light direction for a believable everyday documentary photo."
+      },
+      "category": "photo",
+      "tags": [
+        "photo",
+        "street",
+        "candid",
+        "documentary",
+        "realism"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "moment",
+          "label": {
+            "zh": "瞬间",
+            "en": "Moment"
+          },
+          "default": "a paper cup of coffee knocked over on a wet pavement"
+        },
+        {
+          "name": "trace_detail",
+          "label": {
+            "zh": "现场痕迹",
+            "en": "Trace detail"
+          },
+          "default": "coffee spreading into the wet stone joints, a crushed napkin, scattered ice cubes"
+        },
+        {
+          "name": "surroundings",
+          "label": {
+            "zh": "周边环境",
+            "en": "Surroundings"
+          },
+          "default": "chipped brick wall, painted kerb, a folding crate left at the doorway of a narrow side street beside a market entrance"
+        },
+        {
+          "name": "light",
+          "label": {
+            "zh": "光线",
+            "en": "Light"
+          },
+          "default": "overcast midday light, soft shadows falling slightly left"
+        }
+      ],
+      "prompt": "Generate one vertical documentary photograph: {{moment}} in the setting described below.\n\nSubject: the trace itself, described precisely as {{trace_detail}}. Every element must show its real material state, wetness where it should be wet, dry dust where it should be dry, weight where it should have weight; nothing floats.\n\nEnvironment: {{surroundings}}, with natural untidiness and signs of use left in place.\n\nLight: {{light}}. Shadows must fall in one consistent direction and match the softness of that light source; include the shadow of something just outside the frame to anchor the scene.\n\nCamera: handheld phone viewpoint, slightly high or low angle, imperfect but readable framing, natural wide-angle perspective, everything within the depth of field that matters.\n\nLook: raw unedited photo, natural colour, true texture, fine sensor noise, high detail, no stylisation.\n\nNegative constraints: no illustration, no anime, no CGI look, no studio lighting, no over-clean surfaces, no contrived composition, no fake liquid, no floating objects, no readable brand text, no watermark, no poster design elements.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-portrait-film-look",
+      "title": {
+        "zh": "胶片质感人物肖像",
+        "en": "Film-Look Character Portrait"
+      },
+      "summary": {
+        "zh": "拆解五官、肤质与镜头参数，出有颗粒感的写实肖像。",
+        "en": "Break down features, skin and lens settings for a grainy realistic portrait."
+      },
+      "category": "photo",
+      "tags": [
+        "portrait",
+        "photo",
+        "film",
+        "lighting",
+        "realism"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject_description",
+          "label": {
+            "zh": "人物",
+            "en": "Subject"
+          },
+          "default": "a woman in her early thirties, short dark hair tucked behind one ear, a linen shirt with rolled sleeves"
+        },
+        {
+          "name": "features",
+          "label": {
+            "zh": "五官细节",
+            "en": "Features"
+          },
+          "default": "narrow almond eyes, straight nose with a slight bridge, faint freckles across the cheeks"
+        },
+        {
+          "name": "setting",
+          "label": {
+            "zh": "场景",
+            "en": "Setting"
+          },
+          "default": "a dim room with a rain-streaked window behind her, one lamp off to the side"
+        },
+        {
+          "name": "camera_light",
+          "label": {
+            "zh": "镜头与光线",
+            "en": "Lens and lighting"
+          },
+          "default": "50mm lens at f/1.4; single soft window light from the left, cool ambient fill, warm practical lamp on the right"
+        },
+        {
+          "name": "film_look",
+          "label": {
+            "zh": "胶片调性",
+            "en": "Film look"
+          },
+          "default": "medium-speed colour negative film emulation, gentle grain, slightly lifted shadows"
+        }
+      ],
+      "prompt": "Create one hyper-realistic portrait photograph.\n\nSubject: {{subject_description}}.\nFeatures: {{features}}. Skin must show real texture: pores, fine lines, uneven tone, a faint sheen where light hits. Do not smooth or beautify the face.\n\nSetting: {{setting}}, rendered with believable depth of field so the background falls away without becoming a blur smear.\n\nCamera and optics: {{camera_light}}. Shallow depth of field with the eyes sharpest, natural perspective distortion, no wide-angle face stretching. Every highlight must come from a plausible source, with soft falloff across the cheek and a clean catchlight in the eye.\n\nFinish: {{film_look}}, subtle highlight bloom, true colour, no HDR look, no over-sharpening halo.\n\nConstraints: no plastic skin, no symmetrical airbrushed face, no extra fingers or malformed hands, no copied celebrity likeness, no text, no watermark, no logo on clothing, and no duplicated facial features.\n\nOutput: one finished editorial portrait, chest-up framing, eye-level camera.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    },
+    {
+      "id": "tpl-character-sheet",
+      "title": {
+        "zh": "角色三视图设定表",
+        "en": "Character Turnaround Sheet"
+      },
+      "summary": {
+        "zh": "一次出正面、侧面、背面与表情，附配色与材质说明。",
+        "en": "Front, side and back views plus expressions, with palette and material notes."
+      },
+      "category": "illustration",
+      "tags": [
+        "character",
+        "concept-art",
+        "sheet",
+        "turnaround",
+        "design"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "identity",
+          "label": {
+            "zh": "角色身份",
+            "en": "Identity"
+          },
+          "default": "a field cartographer who maps coastal caves"
+        },
+        {
+          "name": "appearance",
+          "label": {
+            "zh": "外观",
+            "en": "Appearance"
+          },
+          "default": "lean build, close-cropped hair, a scar through one eyebrow, weathered skin"
+        },
+        {
+          "name": "attire_props",
+          "label": {
+            "zh": "服装与道具",
+            "en": "Attire and props"
+          },
+          "default": "waxed canvas coat, rope belt, layered linen shirt, knee-high boots, a brass survey compass and a rolled chart tube"
+        },
+        {
+          "name": "world",
+          "label": {
+            "zh": "世界观",
+            "en": "World"
+          },
+          "default": "a damp coastal region with tidal caves and wooden signal towers"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "muted slate blue, wet sand, oxidised brass, deep umber"
+        }
+      ],
+      "prompt": "Design a character sheet for {{identity}}.\n\nAppearance: {{appearance}}. Attire and props: {{attire_props}}. World: {{world}}. Palette: {{palette}}, kept to five values so the sheet reads as one design.\n\nSheet layout: one landscape page on a plain neutral ground, divided into even panels with thin rules and small labels:\n- front view, full body, neutral standing pose\n- three-quarter view, same pose\n- side view, same pose\n- back view, same pose\n- one row of four small head studies showing different expressions and one detail close-up of a prop\n\nConsistency: all views must show the same character, same face, same proportions, same outfit construction and same prop placement. Height and body landmarks must line up across the full-body panels.\n\nCraft: clean concept-art rendering, readable silhouette, believable fabric and leather texture, controlled linework, flat tonal fills plus one soft light pass, no dramatic background.\n\nLabels: short names only, correctly spelled and legible, no paragraph text.\n\nConstraints: do not invent a second character, do not change the costume between views, no busy environment, no colour noise, no watermark, no signature, no sheet turned into a poster.",
+      "params": {
+        "size": "1536x1024"
+      },
+      "source": {
+        "repo": "freestylefly/awesome-gpt-image-2",
+        "url": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/templates.md",
+        "license": "MIT",
+        "author": "awesome-gpt-image-2"
+      },
+      "author": "dsh-images-gptimage2"
+    }
+  ]
+}

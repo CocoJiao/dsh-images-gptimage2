@@ -1,0 +1,233 @@
+{
+  "version": 2,
+  "note": "合规门禁表。顺序：先按 links 去链接 → 再按 t2 把品牌作形容词/平台的说法换成中性表述 → 再按 t3 摘掉否定语境 → 最后按 t1 判断是否整条丢弃。match 是正则源码字符串（不带斜杠），对「标题 + 提示词」一起匹配。",
+  "t1": {
+    "note": "只拦真正会被画进画面的东西：在世真人、受版权保护的角色/系列、被点名的工作室或在世艺术家、被要求画出品牌/平台界面的。历史人物（苏轼、李白、秦始皇等）不在此列，它们不是「在世公众人物」。",
+    "rules": [
+      {
+        "id": "person-real",
+        "why": "在世真实公众人物",
+        "match": "特朗普|川普|Trump|马斯克|Elon\\s+Musk|拜登|Joe\\s+Biden|奥巴马|Barack\\s+Obama|普京|Vladimir\\s+Putin|习近平|泽连斯基|Zelensky|莫迪|Modi|哈梅内伊|Khamenei|泰勒[·・]?斯威夫特|Taylor\\s+Swift|梅西|Messi|C罗|Cristiano\\s+Ronaldo|巴斯托尼|姚明|刘亦菲|易烊千玺|王一博|肖战|雷军|库克|Tim\\s+Cook|马斯克|贝索斯|Bezos|扎克伯格|Zuckerberg|黄仁勋|Jensen\\s+Huang|Sam\\s+Altman|萨姆[·・]?奥特曼|吴京|成龙|周杰伦|王菲|邓紫棋|张艺兴|蔡徐坤|迪丽热巴|杨幂|赵丽颖"
+      },
+      {
+        "id": "character-copyright",
+        "why": "受版权保护的角色或系列",
+        "match": "米老鼠|Mickey\\s+Mouse|唐老鸭|迪士尼公主|迪士尼|Disney|哈利[·・]?波特|Harry\\s+Potter|皮卡丘|Pikachu|宝可梦|Pok[eé]mon|火影忍者|漩涡鸣人|海贼王|路飞|One\\s+Piece|七龙珠|龙珠|孙悟空|齐天大圣|孙行者|Dragon\\s+Ball|原神|\\bGenshin\\b|崩坏|星穹铁道|塞尔达|Zelda|马力欧|马里奥|Mario|索尼克|\\bSonic the Hedgehog\\b|奥特曼|Ultraman|高达战士|高达机体|高达模型|高达机器人|高达RX|Gundam|Evangelion|新世纪福音战士|进击的巨人|鬼灭之刃|咒术回战|蜘蛛侠|Spider-?Man|钢铁侠|Iron\\s+Man|蝙蝠侠|Batman|Superman|复仇者联盟|Avengers|漫威|Marvel|DC\\s+Comics|星球大战|Star\\s+Wars|绝地武士|Jedi|指环王|魔戒|Lord\\s+of\\s+the\\s+Rings|权力的游戏|Game\\s+of\\s+Thrones|小王子与|圣斗士|变形金刚|Transformers|哆啦A梦|Doraemon|Hello\\s+Kitty|蜡笔小新|辛普森一家|海绵宝宝|英雄联盟|League\\s+of\\s+Legends|无畏契约|Valorant|黑神话|言叶之庭|你的名字|秒速五厘米|天气之子|铃芽之旅|明日方舟|阴阳师|王者荣耀|和平精英|反恐精英|CSGO|我的世界|Minecraft|泰拉瑞亚|动物森友会|星露谷|赛博朋克2077|Cyberpunk\\s*2077|荒野大镖客|Red\\s+Dead|GTA|侠盗猎车|艾尔登法环|Elden\\s+Ring|\\b只狼\\b|黑暗之魂|最终幻想|Final\\s+Fantasy|勇者斗恶龙|怪物猎人|生化危机|Resident\\s+Evil|寂静岭|死亡搁浅|最后生还者|\\bGod\\s+of\\s+War\\b|神秘海域|刺客信条|Assassin|波斯王子|古墓丽影|Tomb\\s+Raider|使命召唤|Call\\s+of\\s+Duty|战地|\\bBattlefield\\b|星际争霸|魔兽世界|World\\s+of\\s+Warcraft|暗黑破坏神|Diablo|炉石传说|守望先锋|Overwatch|堡垒之夜|Fortnite|罗小黑|大鱼海棠|哪吒之魔童|斗罗大陆|斗破苍穹|庆余年|琅琊榜|甄嬛传|\\b三体\\b|流浪地球|\\b战狼\\b|金瓶梅|不知火舞|春丽|蒂法|\\bTifa Lockhart\\b|\\b2B \\(NieR\\)|尼尔机械纪元"
+      },
+      {
+        "id": "brand-in-scene",
+        "why": "品牌或平台被要求出现在画面/界面里",
+        "match": "老干妈|特斯拉|\\bTesla\\b|\\bSpaceX\\b|星巴克|\\bStarbucks\\b|可口可乐|Coca-?Cola|百事可乐|\\bPepsi\\b|麦当劳|McDonald|肯德基|\\bKFC\\b|汉堡王|Burger\\s+King|耐克|\\bNike\\b|阿迪达斯|\\bAdidas\\b|彪马|\\bPuma\\b|古驰|\\bGucci\\b|香奈儿|\\bChanel\\b|迪奥|(?<![a-z])Dior(?![a-z])|普拉达|\\bPrada\\b|路易威登|LV包|劳力士|\\bRolex\\b|爱马仕|\\bHermes\\b|巴黎世家|\\bBalenciaga\\b|iPhone|iPad|MacBook|AirPods|华为|Huawei|小米手机|三星手机|淘宝|天猫|京东|拼多多|美团|饿了么|抖音|TikTok|快手|小红书|微信|微博|哔哩哔哩|B站|知乎|Netflix|YouTube|Spotify|Facebook|WhatsApp|Telegram|\\bUber\\b|\\bAirbnb\\b|\\bFigma\\b|\\bNotion\\b|\\bSlack\\b|OpenAI|ChatGPT|Midjourney|PlayStation|Xbox|任天堂|Nintendo|索尼|\\bSony\\b|徕卡|\\bLeica\\b|佳能|\\bCanon\\b|尼康|\\bNikon\\b|法拉利|\\bFerrari\\b|保时捷|\\bPorsche\\b|兰博基尼|\\bLamborghini\\b|宝马|\\bBMW\\b|奔驰|\\bMercedes\\b|奥迪|\\bAudi\\b|宜家|\\bIKEA\\b|无印良品|\\bMUJI\\b|优衣库|\\bUniqlo\\b|\\bZara\\b|\\bH&M\\b|福布斯|\\bForbes\\b|吉利|比亚迪|蔚来|小鹏|理想汽车|问界|丰田|Toyota|本田|Honda|日产|Nissan|大众汽车|Volkswagen"
+      }
+    ]
+  },
+  "t2": {
+    "note": "品牌只作为风格形容词、平台氛围或器材泛指时，替换成中性描述，保留可生成性——这一步在 t1 之前跑，所以「Instagram 风海报」会被救回来，「特朗普穿 Nike」仍然会被 t1 拦掉。",
+    "map": [
+      {
+        "match": "\\bLlama\\b(?!\\s+(wool|fleece|fur))",
+        "to": "an open model"
+      },
+      {
+        "match": "\\bGemini\\b|\\bCopilot\\b|\\bGrok\\b|\\bPerplexity\\b|\\bCursor\\b|\\bSora\\b",
+        "to": "an AI assistant"
+      },
+      {
+        "match": "\\bClaude\\b|Anthropic",
+        "to": "Pellucid"
+      },
+      {
+        "match": "抖音(?:[\\u4e00-\\u9fff]{0,4})?|Douyin",
+        "to": "short-video platform"
+      },
+      {
+        "match": "小红书(?:[\\u4e00-\\u9fff]{0,4})?|Xiaohongshu",
+        "to": "lifestyle community"
+      },
+      {
+        "match": "微信(?:[\\u4e00-\\u9fff]{0,2})?|WeChat",
+        "to": "messaging app"
+      },
+      {
+        "match": "微博(?:[\\u4e00-\\u9fff]{0,2})?|Weibo",
+        "to": "public discussion platform"
+      },
+      {
+        "match": "快手|Kuaishou",
+        "to": "short-video platform"
+      },
+      {
+        "match": "哔哩哔哩|B站|Bilibili",
+        "to": "video community"
+      },
+      {
+        "match": "知乎(?:[\\u4e00-\\u9fff]{0,4})?|Zhihu",
+        "to": "Q&A community"
+      },
+      {
+        "match": "淘宝(?:[\\u4e00-\\u9fff]{0,4})?|Taobao",
+        "to": "online marketplace"
+      },
+      {
+        "match": "京东(?:[\\u4e00-\\u9fff]{0,4})?|JD\\.com",
+        "to": "online marketplace"
+      },
+      {
+        "match": "美团(?:[\\u4e00-\\u9fff]{0,2})?|Meituan",
+        "to": "local-services app"
+      },
+      {
+        "match": "皮克斯|Pixar(?:[\\u4e00-\\u9fff]{0,2})?",
+        "to": "high-end 3D animation film"
+      },
+      {
+        "match": "吉卜力|Ghibli|宫崎骏|Miyazaki(?:[\\u4e00-\\u9fff]{0,2})?",
+        "to": "hand-painted animated film"
+      },
+      {
+        "match": "迪士尼(?:风格|画风|动画风格|式)",
+        "to": "classic animation"
+      },
+      {
+        "match": "\\bSony\\b|\\bCanon\\b|\\bNikon\\b|\\bFujifilm\\b|徕卡|Leica|佳能|尼康|索尼(?:[\\u4e00-\\u9fff]{0,2})?",
+        "to": "camera"
+      },
+      {
+        "match": "\\bLEGO\\b|乐高(?:[\\u4e00-\\u9fff]{0,2})?",
+        "to": "building-brick toy"
+      },
+      {
+        "match": "Pinterest[- ]?\\w*",
+        "to": "social-media"
+      },
+      {
+        "match": "Instagram[- ]?\\w*",
+        "to": "social-media"
+      },
+      {
+        "match": "Vogue[- ]?\\w*",
+        "to": "high-fashion editorial"
+      },
+      {
+        "match": "Hypebeast[- ]?\\w*",
+        "to": "streetwear editorial"
+      },
+      {
+        "match": "iPhone[- ]?\\w*",
+        "to": "phone-camera"
+      },
+      {
+        "match": "MacBook[- ]?\\w*",
+        "to": "laptop"
+      },
+      {
+        "match": "Netflix[- ]?\\w*",
+        "to": "streaming-service"
+      },
+      {
+        "match": "Spotify[- ]?\\w*",
+        "to": "music-streaming"
+      },
+      {
+        "match": "YouTube[- ]?\\w*",
+        "to": "video-platform"
+      },
+      {
+        "match": "TikTok[- ]?\\w*",
+        "to": "short-video platform"
+      },
+      {
+        "match": "Photoshop|PS\\s?风格(?:[\\u4e00-\\u9fff]{0,2})?",
+        "to": "image-editing software"
+      },
+      {
+        "match": "Figma(?:界面|设计)?",
+        "to": "design-tool"
+      },
+      {
+        "match": "ChatGPT|OpenAI",
+        "to": "AI assistant"
+      },
+      {
+        "match": "\\bNike\\b(?!\\s*(?:海报|广告|联名))",
+        "to": "athletic-wear"
+      },
+      {
+        "match": "\\bAirbnb\\b",
+        "to": "home-sharing"
+      },
+      {
+        "match": "\\bDior\\b|\\bChanel\\b|\\bGucci\\b|\\bPrada\\b",
+        "to": "luxury-fashion"
+      },
+      {
+        "match": "\\bApple\\b(?!\\s*(?:园|公司|发布会))",
+        "to": "consumer-tech"
+      },
+      {
+        "match": "\\bUber\\b",
+        "to": "ride-hailing"
+      },
+      {
+        "match": "\\bFigma\\b",
+        "to": "design tool"
+      },
+      {
+        "match": "\\bNotion\\b",
+        "to": "note-taking app"
+      },
+      {
+        "match": "\\bSlack\\b",
+        "to": "team chat"
+      },
+      {
+        "match": "La Roche[- ]?Posay|理肤泉",
+        "to": "Cortelle"
+      },
+      {
+        "match": "Chupa[- ]?Chups|珍宝珠",
+        "to": "fruit-lollipop brand"
+      },
+      {
+        "match": "Tom[- ]?Ford",
+        "to": "luxury beauty house"
+      },
+      {
+        "match": "Demon Slayer|鬼灭之刃|Kimetsu",
+        "to": "modern anime series"
+      },
+      {
+        "match": "Minecraft|我的世界",
+        "to": "block-building sandbox game"
+      },
+      {
+        "match": "Game of Thrones|权力的游戏|冰与火之歌",
+        "to": "fantasy drama series"
+      },
+      {
+        "match": "Akira|Ghost in the Shell|攻壳机动队|阿基拉",
+        "to": "classic cyberpunk anime"
+      },
+      {
+        "match": "Amazon A\\+?|亚马逊",
+        "to": "online marketplace"
+      },
+      {
+        "match": "MINECRAFT 2",
+        "to": "block-building game"
+      },
+      {
+        "match": "Anthelios(\\s+UVMune)?(\\s+400)?|UVMune(\\s+400)?|Cicaplast|Effaclar|Toleriane",
+        "to": "Silkveil"
+      }
+    ]
+  },
+  "t3": {
+    "note": "出现在否定语境里（no logos、avoid brand marks、不要出现品牌）时按 T3 放行，不做 t1 判定。",
+    "negation": "(?i)\\b(?:no|without|avoid|never)\\b[^.\\n]{0,20}\\b(?:logos?|brands?|trademarks?|watermarks?)\\b|不要(?:出现)?(?:任何)?(?:品牌|logo|标志|水印)|禁止(?:品牌|logo)"
+  },
+  "links": {
+    "note": "插件规则禁止提示词里出现链接；整条删掉 URL，保留周围文字。",
+    "match": "https?://\\S+"
+  }
+}

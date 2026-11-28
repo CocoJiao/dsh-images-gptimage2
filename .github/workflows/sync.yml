@@ -1,0 +1,61 @@
+name: sync
+
+# 每周一 05:17（UTC+8）从上游 awesome-gpt-image-2 拉一次 cases.json，
+# 转成 DSH Images 的配方索引。也可以手动触发。
+# 只有校验全过才提交；数据没变就不提交。
+on:
+  schedule:
+    - cron: '17 21 * * 0' # 周日 21:17 UTC = 周一 05:17 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      wait:
+        description: '上游还没更新时也照常构建（默认只在上游有新提交时构建）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 记下上游当前的 commit
+        id: upstream
+        run: |
+          sha=$(git ls-remote https://github.com/freestylefly/awesome-gpt-image-2 HEAD | cut -f1)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "上游 commit: $sha"
+
+      - name: 测试
+        run: node --test test/*.test.mjs
+
+      - name: 构建索引
+        run: node scripts/sync.mjs --commit "${{ steps.upstream.outputs.sha }}"
+
+      - name: 校验成品
+        run: node scripts/validate.mjs
+
+      - name: 提交
+        run: |
+          if git diff --quiet -- index.json templates.json; then
+            echo "索引没有变化"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.json templates.json build-report.json
+          git commit -m "Sync with upstream $(git rev-parse --short ${{ steps.upstream.outputs.sha }})"
+          git push

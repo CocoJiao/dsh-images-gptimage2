@@ -1,0 +1,393 @@
+{
+  "note": "物件与场景类：电商主图、3D 收藏玩具、建筑空间、纪实与肖像摄影、角色设定表。参数与光影都是可替换的具体值。",
+  "recipes": [
+    {
+      "id": "tpl-product-hero-shot",
+      "title": {
+        "zh": "电商产品主图",
+        "en": "E-commerce Product Hero Image"
+      },
+      "summary": {
+        "zh": "锁材质、角度与光影，出一张能直接上架的商品主图。",
+        "en": "Lock material, angle and lighting to get a listing-ready product hero shot."
+      },
+      "category": "product",
+      "tags": [
+        "product",
+        "studio",
+        "commercial",
+        "lighting",
+        "ecommerce"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "product_name",
+          "label": {
+            "zh": "商品",
+            "en": "Product"
+          },
+          "default": "a matte black over-ear headphone"
+        },
+        {
+          "name": "material",
+          "label": {
+            "zh": "材质细节",
+            "en": "Material"
+          },
+          "default": "soft-touch matte shell, brushed metal sliders, fine perforated mesh on the earcups"
+        },
+        {
+          "name": "angle",
+          "label": {
+            "zh": "视角",
+            "en": "Angle"
+          },
+          "default": "three-quarter profile, floating slightly above the surface"
+        },
+        {
+          "name": "lighting_scene",
+          "label": {
+            "zh": "背景与灯光",
+            "en": "Background and lighting"
+          },
+          "default": "seamless warm grey gradient backdrop; large softbox overhead plus a crisp rim light along both edges"
+        },
+        {
+          "name": "slogan",
+          "label": {
+            "zh": "文案",
+            "en": "Slogan"
+          },
+          "default": "HEAR THE ROOM"
+        }
+      ],
+      "prompt": "{\n  \"type\": \"E-commerce Hero Image\",\n  \"product\": {\n    \"name\": \"{{product_name}}\",\n    \"material\": \"{{material}}\",\n    \"angle\": \"{{angle}}\"\n  },\n  \"setting\": {\n    \"background_and_lighting\": \"{{lighting_scene}}\"\n  },\n  \"copy\": {\n    \"slogan\": \"{{slogan}}\",\n    \"rule\": \"one short slogan only, placed in a clear empty area, spelled exactly, never across the product\"\n  },\n  \"constraints\": \"Commercial photography quality, hyper-realistic material response, accurate reflections and contact shadow, no packaging clutter, no price tags, no invented logos, no watermark, no text other than the slogan\"\n}\n\nRender one studio product photograph. Surface detail must be physically believable: every highlight, micro-scratch and seam should read as the stated material. Keep the product fully inside the frame with comfortable margin, sharp focus across the whole body, and a clean shadow that grounds it without a distraction.\n\nDo not add people, hands, props or a busy lifestyle set. Do not let the object look plastic, melted or asymmetrically warped.",
+      "params": {
+        "size": "1024x1024"
+      }
+    },
+    {
+      "id": "tpl-collectible-figure",
+      "title": {
+        "zh": "参考图转 3D 收藏玩具",
+        "en": "Photo to Collectible Figure"
+      },
+      "summary": {
+        "zh": "把人像或角色照片转成哑光树脂收藏玩具渲染图。",
+        "en": "Turns a portrait or character reference into a matte resin collectible figure render."
+      },
+      "category": "3d",
+      "tags": [
+        "3d",
+        "collectible",
+        "designer-toy",
+        "render",
+        "character"
+      ],
+      "inputs": [
+        {
+          "name": "reference",
+          "label": {
+            "zh": "参考图",
+            "en": "Reference image"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "name": "identity_anchors",
+          "label": {
+            "zh": "身份识别点",
+            "en": "Identity anchors"
+          },
+          "default": "round face, blunt fringe, thick brows and a worn canvas jacket"
+        },
+        {
+          "name": "outfit_prop",
+          "label": {
+            "zh": "服装与配件",
+            "en": "Outfit and prop"
+          },
+          "default": "canvas work jacket, straight trousers, laced boots, a small worn leather satchel held in one hand"
+        },
+        {
+          "name": "expression",
+          "label": {
+            "zh": "表情",
+            "en": "Expression"
+          },
+          "default": "calm half-smile, looking slightly off camera"
+        },
+        {
+          "name": "backdrop_color",
+          "label": {
+            "zh": "背景色",
+            "en": "Backdrop"
+          },
+          "default": "deep charcoal grey"
+        }
+      ],
+      "prompt": "Convert the reference photo into a high-end 3D collectible figure.\n\nIdentity keeping: preserve the face identity, main hairstyle, expression quality and clothing recognition points: {{identity_anchors}}. Outfit and prop: {{outfit_prop}}. Expression: {{expression}}.\n\nProportions: enlarged head, mildly exaggerated features, toy-scaled body, while the whole thing still reads as a premium designed object rather than a caricature. The figure must stand or rest convincingly on its base, no floating parts.\n\nMaterial and finish: matte vinyl and resin collectible finish, subtle subsurface warmth in the skin, fine fabric weave on the clothes, tiny mould seams that read as intentional design, soft specular response.\n\nLighting and background: soft studio light, clean seamless {{backdrop_color}} backdrop, subject centred, crisp silhouette, gentle contact shadow, no props on the set.\n\nQuality: ultra-sharp render, believable material reflection, fine surface imperfection, premium designer-toy aesthetic, as if photographed for a product page.\n\nConstraints: do not change the identity, no cheap glossy plastic, no second character, no complex background, no text, no watermark, no price tag, no packaging.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-architecture-interior",
+      "title": {
+        "zh": "建筑空间效果图",
+        "en": "Architectural Interior Visualisation"
+      },
+      "summary": {
+        "zh": "定空间、材质与光线时间，出人眼视角的写实空间渲染。",
+        "en": "Set space, materials and time of day for a realistic eye-level interior render."
+      },
+      "category": "photo",
+      "tags": [
+        "architecture",
+        "interior",
+        "render",
+        "lighting",
+        "spatial"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "space_type",
+          "label": {
+            "zh": "空间类型",
+            "en": "Space"
+          },
+          "default": "a compact hillside cabin living room"
+        },
+        {
+          "name": "function",
+          "label": {
+            "zh": "用途",
+            "en": "Function"
+          },
+          "default": "a quiet reading and resting space for two people"
+        },
+        {
+          "name": "materials",
+          "label": {
+            "zh": "材质",
+            "en": "Materials"
+          },
+          "default": "board-formed concrete, wide oak floorboards, blackened steel window frames, wool upholstery"
+        },
+        {
+          "name": "environment",
+          "label": {
+            "zh": "外部环境",
+            "en": "Environment"
+          },
+          "default": "a dense snowy pine forest visible through the full-height glass"
+        },
+        {
+          "name": "lighting",
+          "label": {
+            "zh": "光线时间",
+            "en": "Light and time"
+          },
+          "default": "blue hour, warm interior lamps on, cool ambient light outside"
+        }
+      ],
+      "prompt": "{\n  \"type\": \"Architectural Visualisation\",\n  \"space\": {\n    \"type\": \"{{space_type}}\",\n    \"function\": \"{{function}}\",\n    \"materials\": \"{{materials}}\",\n    \"layout\": \"open plan with one low bench dividing the main zone from the entry\"\n  },\n  \"environment\": \"{{environment}}\",\n  \"camera\": {\n    \"angle\": \"eye-level one-point perspective, wide-angle lens held perfectly vertical so verticals stay straight, no fisheye distortion\",\n    \"lighting\": \"{{lighting}}\"\n  },\n  \"render_quality\": \"high-end architectural visualisation, physically based materials, accurate global illumination, ray-traced reflections, 8k detail\",\n  \"constraints\": \"No people, no clutter, no warped geometry, no duplicated furniture, no impossible joins, no text, no watermark. Every material must respond to light believably, and the horizon must stay level.\"\n}\n\nCompose with a clear foreground, middle ground and view out through the glazing. Use the warm-cool split between interior light and exterior light to build depth. Keep the frame calm: one dominant architectural gesture, supporting detail at a smaller scale.",
+      "params": {
+        "size": "1536x1024"
+      }
+    },
+    {
+      "id": "tpl-street-candid-photo",
+      "title": {
+        "zh": "街头纪实手机随手拍",
+        "en": "Street Candid Phone Snapshot"
+      },
+      "summary": {
+        "zh": "写清现场痕迹与光线方向，出可信的日常纪实照片。",
+        "en": "Describe the trace and the light direction for a believable everyday documentary photo."
+      },
+      "category": "photo",
+      "tags": [
+        "photo",
+        "street",
+        "candid",
+        "documentary",
+        "realism"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "moment",
+          "label": {
+            "zh": "瞬间",
+            "en": "Moment"
+          },
+          "default": "a paper cup of coffee knocked over on a wet pavement"
+        },
+        {
+          "name": "trace_detail",
+          "label": {
+            "zh": "现场痕迹",
+            "en": "Trace detail"
+          },
+          "default": "coffee spreading into the wet stone joints, a crushed napkin, scattered ice cubes"
+        },
+        {
+          "name": "surroundings",
+          "label": {
+            "zh": "周边环境",
+            "en": "Surroundings"
+          },
+          "default": "chipped brick wall, painted kerb, a folding crate left at the doorway of a narrow side street beside a market entrance"
+        },
+        {
+          "name": "light",
+          "label": {
+            "zh": "光线",
+            "en": "Light"
+          },
+          "default": "overcast midday light, soft shadows falling slightly left"
+        }
+      ],
+      "prompt": "Generate one vertical documentary photograph: {{moment}} in the setting described below.\n\nSubject: the trace itself, described precisely as {{trace_detail}}. Every element must show its real material state, wetness where it should be wet, dry dust where it should be dry, weight where it should have weight; nothing floats.\n\nEnvironment: {{surroundings}}, with natural untidiness and signs of use left in place.\n\nLight: {{light}}. Shadows must fall in one consistent direction and match the softness of that light source; include the shadow of something just outside the frame to anchor the scene.\n\nCamera: handheld phone viewpoint, slightly high or low angle, imperfect but readable framing, natural wide-angle perspective, everything within the depth of field that matters.\n\nLook: raw unedited photo, natural colour, true texture, fine sensor noise, high detail, no stylisation.\n\nNegative constraints: no illustration, no anime, no CGI look, no studio lighting, no over-clean surfaces, no contrived composition, no fake liquid, no floating objects, no readable brand text, no watermark, no poster design elements.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-portrait-film-look",
+      "title": {
+        "zh": "胶片质感人物肖像",
+        "en": "Film-Look Character Portrait"
+      },
+      "summary": {
+        "zh": "拆解五官、肤质与镜头参数，出有颗粒感的写实肖像。",
+        "en": "Break down features, skin and lens settings for a grainy realistic portrait."
+      },
+      "category": "photo",
+      "tags": [
+        "portrait",
+        "photo",
+        "film",
+        "lighting",
+        "realism"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject_description",
+          "label": {
+            "zh": "人物",
+            "en": "Subject"
+          },
+          "default": "a woman in her early thirties, short dark hair tucked behind one ear, a linen shirt with rolled sleeves"
+        },
+        {
+          "name": "features",
+          "label": {
+            "zh": "五官细节",
+            "en": "Features"
+          },
+          "default": "narrow almond eyes, straight nose with a slight bridge, faint freckles across the cheeks"
+        },
+        {
+          "name": "setting",
+          "label": {
+            "zh": "场景",
+            "en": "Setting"
+          },
+          "default": "a dim room with a rain-streaked window behind her, one lamp off to the side"
+        },
+        {
+          "name": "camera_light",
+          "label": {
+            "zh": "镜头与光线",
+            "en": "Lens and lighting"
+          },
+          "default": "50mm lens at f/1.4; single soft window light from the left, cool ambient fill, warm practical lamp on the right"
+        },
+        {
+          "name": "film_look",
+          "label": {
+            "zh": "胶片调性",
+            "en": "Film look"
+          },
+          "default": "medium-speed colour negative film emulation, gentle grain, slightly lifted shadows"
+        }
+      ],
+      "prompt": "Create one hyper-realistic portrait photograph.\n\nSubject: {{subject_description}}.\nFeatures: {{features}}. Skin must show real texture: pores, fine lines, uneven tone, a faint sheen where light hits. Do not smooth or beautify the face.\n\nSetting: {{setting}}, rendered with believable depth of field so the background falls away without becoming a blur smear.\n\nCamera and optics: {{camera_light}}. Shallow depth of field with the eyes sharpest, natural perspective distortion, no wide-angle face stretching. Every highlight must come from a plausible source, with soft falloff across the cheek and a clean catchlight in the eye.\n\nFinish: {{film_look}}, subtle highlight bloom, true colour, no HDR look, no over-sharpening halo.\n\nConstraints: no plastic skin, no symmetrical airbrushed face, no extra fingers or malformed hands, no copied celebrity likeness, no text, no watermark, no logo on clothing, and no duplicated facial features.\n\nOutput: one finished editorial portrait, chest-up framing, eye-level camera.",
+      "params": {
+        "size": "1024x1536"
+      }
+    },
+    {
+      "id": "tpl-character-sheet",
+      "title": {
+        "zh": "角色三视图设定表",
+        "en": "Character Turnaround Sheet"
+      },
+      "summary": {
+        "zh": "一次出正面、侧面、背面与表情，附配色与材质说明。",
+        "en": "Front, side and back views plus expressions, with palette and material notes."
+      },
+      "category": "illustration",
+      "tags": [
+        "character",
+        "concept-art",
+        "sheet",
+        "turnaround",
+        "design"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "identity",
+          "label": {
+            "zh": "角色身份",
+            "en": "Identity"
+          },
+          "default": "a field cartographer who maps coastal caves"
+        },
+        {
+          "name": "appearance",
+          "label": {
+            "zh": "外观",
+            "en": "Appearance"
+          },
+          "default": "lean build, close-cropped hair, a scar through one eyebrow, weathered skin"
+        },
+        {
+          "name": "attire_props",
+          "label": {
+            "zh": "服装与道具",
+            "en": "Attire and props"
+          },
+          "default": "waxed canvas coat, rope belt, layered linen shirt, knee-high boots, a brass survey compass and a rolled chart tube"
+        },
+        {
+          "name": "world",
+          "label": {
+            "zh": "世界观",
+            "en": "World"
+          },
+          "default": "a damp coastal region with tidal caves and wooden signal towers"
+        },
+        {
+          "name": "palette",
+          "label": {
+            "zh": "配色",
+            "en": "Palette"
+          },
+          "default": "muted slate blue, wet sand, oxidised brass, deep umber"
+        }
+      ],
+      "prompt": "Design a character sheet for {{identity}}.\n\nAppearance: {{appearance}}. Attire and props: {{attire_props}}. World: {{world}}. Palette: {{palette}}, kept to five values so the sheet reads as one design.\n\nSheet layout: one landscape page on a plain neutral ground, divided into even panels with thin rules and small labels:\n- front view, full body, neutral standing pose\n- three-quarter view, same pose\n- side view, same pose\n- back view, same pose\n- one row of four small head studies showing different expressions and one detail close-up of a prop\n\nConsistency: all views must show the same character, same face, same proportions, same outfit construction and same prop placement. Height and body landmarks must line up across the full-body panels.\n\nCraft: clean concept-art rendering, readable silhouette, believable fabric and leather texture, controlled linework, flat tonal fills plus one soft light pass, no dramatic background.\n\nLabels: short names only, correctly spelled and legible, no paragraph text.\n\nConstraints: do not invent a second character, do not change the costume between views, no busy environment, no colour noise, no watermark, no signature, no sheet turned into a poster.",
+      "params": {
+        "size": "1536x1024"
+      }
+    }
+  ]
+}
