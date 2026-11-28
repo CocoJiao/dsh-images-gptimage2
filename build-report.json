@@ -1,16 +1,16 @@
 {
-  "at": "2026-11-28T12:59:23.305Z",
+  "at": "2026-11-28T14:05:57.750Z",
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "0999cbf",
+    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
     "cases": 546,
-    "fetchedAt": "2026-11-28T12:59:23.297Z",
+    "fetchedAt": "2026-11-28T14:05:57.729Z",
     "skipped": 69
   },
   "index": {
     "recipes": 477,
     "normalized": 477,
-    "bytes": 1008870,
+    "bytes": 1008903,
     "mb": 0.96,
     "withCover": 477,
     "withInputs": 60,
@@ -29,7 +29,7 @@
   "templates": {
     "recipes": 20,
     "normalized": 20,
-    "bytes": 52715,
+    "bytes": 52748,
     "mb": 0.05,
     "withCover": 0,
     "withInputs": 1,
