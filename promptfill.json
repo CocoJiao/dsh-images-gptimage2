@@ -6,11 +6,11 @@
   },
   "upstream": {
     "repo": "TanShilongMario/PromptFill",
-    "fetchedAt": "2026-12-01T07:15:39.313Z",
+    "fetchedAt": "2026-12-01T08:01:46.183Z",
     "candidates": 244,
     "skipped": 13
   },
-  "updatedAt": "2026-12-01T07:15:39.313Z",
+  "updatedAt": "2026-12-01T08:01:46.183Z",
   "recipes": [
     {
       "id": "pf-3d-furniture-pixar",

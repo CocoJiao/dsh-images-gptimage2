@@ -6,11 +6,11 @@
   },
   "upstream": {
     "repo": "jau123/nanobanana-trending-prompts",
-    "fetchedAt": "2026-12-01T07:15:38.909Z",
+    "fetchedAt": "2026-12-01T08:01:45.217Z",
     "candidates": 1446,
     "skipped": 160
   },
-  "updatedAt": "2026-12-01T07:15:38.909Z",
+  "updatedAt": "2026-12-01T08:01:45.217Z",
   "recipes": [
     {
       "id": "jw-2013268963266904438",
