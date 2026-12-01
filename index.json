@@ -6,12 +6,12 @@
   },
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "0999cbf",
+    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
     "cases": 546,
-    "fetchedAt": "2026-12-01T08:26:19.112Z",
+    "fetchedAt": "2026-12-01T08:29:24.486Z",
     "skipped": 69
   },
-  "updatedAt": "2026-12-01T08:26:19.113Z",
+  "updatedAt": "2026-12-01T08:29:24.486Z",
   "recipes": [
     {
       "id": "gi2-378",

@@ -6,11 +6,11 @@
   },
   "upstream": {
     "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
-    "fetchedAt": "2026-12-01T08:26:20.176Z",
+    "fetchedAt": "2026-12-01T08:29:26.516Z",
     "candidates": 344,
     "skipped": 16
   },
-  "updatedAt": "2026-12-01T08:26:20.176Z",
+  "updatedAt": "2026-12-01T08:29:26.516Z",
   "recipes": [
     {
       "id": "vz-acid-burst-motion-type",
