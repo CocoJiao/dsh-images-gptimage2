@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-01T08:01:46.191Z",
+  "at": "2026-12-01T08:26:21.967Z",
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+    "commit": "0999cbf",
     "cases": 546,
-    "fetchedAt": "2026-12-01T08:01:39.973Z",
+    "fetchedAt": "2026-12-01T08:26:19.112Z",
     "skipped": 69
   },
   "index": {
     "recipes": 477,
     "normalized": 477,
-    "bytes": 1005873,
-    "mb": 0.96,
+    "bytes": 991694,
+    "mb": 0.95,
     "withCover": 477,
     "withInputs": 63,
     "withSlots": 171,
@@ -29,7 +29,7 @@
   "templates": {
     "recipes": 20,
     "normalized": 20,
-    "bytes": 52748,
+    "bytes": 52715,
     "mb": 0.05,
     "withCover": 0,
     "withInputs": 1,
@@ -400,7 +400,13 @@
     "gi2-545": [
       "brand names became neutral descriptions"
     ],
+    "gi2-541": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-540": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-539": [
       "brand names became neutral descriptions"
     ],
     "gi2-538": [
@@ -416,6 +422,9 @@
       "brand names became neutral descriptions"
     ],
     "gi2-534": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-533": [
       "brand names became neutral descriptions"
     ],
     "gi2-532": [
@@ -464,6 +473,9 @@
     "gi2-483": [
       "brand names became neutral descriptions"
     ],
+    "gi2-482": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-481": [
       "brand names became neutral descriptions"
     ],
@@ -480,6 +492,9 @@
       "brand names became neutral descriptions"
     ],
     "gi2-472": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-467": [
       "brand names became neutral descriptions"
     ],
     "gi2-464": [
@@ -504,6 +519,9 @@
       "brand names became neutral descriptions"
     ],
     "gi2-445": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-444": [
       "brand names became neutral descriptions"
     ],
     "gi2-442": [
@@ -645,7 +663,8 @@
       "kept the Chinese half of a bilingual prompt"
     ],
     "gi2-321": [
-      "kept the Chinese half of a bilingual prompt"
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
     ],
     "gi2-320": [
       "kept the Chinese half of a bilingual prompt"
@@ -697,7 +716,8 @@
       "kept the Chinese half of a bilingual prompt"
     ],
     "gi2-304": [
-      "kept the Chinese half of a bilingual prompt"
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
     ],
     "gi2-303": [
       "kept the English half of a bilingual prompt (the Chinese one was a one-liner)"
@@ -1055,7 +1075,8 @@
       "kept the Chinese half of a bilingual prompt"
     ],
     "gi2-173": [
-      "kept the Chinese half of a bilingual prompt"
+      "kept the Chinese half of a bilingual prompt",
+      "brand names became neutral descriptions"
     ],
     "gi2-172": [
       "kept the Chinese half of a bilingual prompt"
@@ -1134,6 +1155,9 @@
     "gi2-91": [
       "brand names became neutral descriptions"
     ],
+    "gi2-65": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-62": [
       "brand names became neutral descriptions"
     ],
@@ -1161,6 +1185,9 @@
     "gi2-45": [
       "brand names became neutral descriptions"
     ],
+    "gi2-43": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-42": [
       "brand names became neutral descriptions"
     ],
@@ -1185,6 +1212,9 @@
     "gi2-17": [
       "brand names became neutral descriptions"
     ],
+    "gi2-13": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-2": [
       "brand names became neutral descriptions"
     ]
@@ -1197,7 +1227,7 @@
       "stats": {
         "recipes": 328,
         "normalized": 328,
-        "bytes": 1931815,
+        "bytes": 1925016,
         "mb": 1.84,
         "withCover": 328,
         "withInputs": 8,
@@ -1301,7 +1331,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-acid-lime-3d-streetwear-type-pos-3r810k": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-acid-parallax": [
           "baked 3 variables so the template fits 8 blanks"
@@ -1369,14 +1400,16 @@
           "baked 4 variables so the template fits 8 blanks"
         ],
         "vz-blue-halftone-ransom-zine-poster-style": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-blue-hud-macro-product-poster": [
           "baked 5 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
         "vz-blue-ink-riso-photo-collage-style": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-blue-lime-kinetic-comic-type-pos-u79xj": [
           "baked 4 variables so the template fits 8 blanks"
@@ -1733,7 +1766,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-electric-blue-arcade-screenprint-3tlw4i": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-electric-blue-cutout-manga-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
@@ -1849,7 +1883,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-ink-orbit-club": [
-          "baked 3 variables so the template fits 8 blanks"
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-jade-glyph-grocer-collage-poster-style": [
           "baked 4 variables so the template fits 8 blanks",
@@ -1883,7 +1918,8 @@
           "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-kinetic-slice": [
-          "baked 3 variables so the template fits 8 blanks"
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-kraft-interior-perspective-type": [
           "baked 3 variables so the template fits 8 blanks"
@@ -1899,7 +1935,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-loose-scribble-riso-print-style": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-loudmouth-gig-ink-h3": [
           "baked 3 variables so the template fits 8 blanks",
@@ -1949,7 +1986,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-monochrome-tech-grid-editorial": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-monochrome-xerox-sports-dossier": [
           "baked 4 variables so the template fits 8 blanks",
@@ -1972,20 +2010,23 @@
           "brand names became neutral descriptions"
         ],
         "vz-mountain-trail-monster-doodle-po-3iuufq": [
-          "baked 2 variables so the template fits 8 blanks"
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-multi-color-beverage-splash-ad-s-1fj6pl": [
           "baked 6 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
         "vz-naive-marker-psa-poster-style": [
-          "baked 2 variables so the template fits 8 blanks"
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-naive-marker-quote-card-style": [
           "baked 4 variables so the template fits 8 blanks"
         ],
         "vz-navy-crimson-halftone-character--1f58zm": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-neon-cutout-type-clash-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
@@ -2021,7 +2062,8 @@
           "baked 4 variables so the template fits 8 blanks"
         ],
         "vz-neon-sky-fisheye-type-poster": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-neon-stadium-3d-hero-type-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
@@ -2057,14 +2099,16 @@
           "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-obsidian-signal-motion": [
-          "baked 3 variables so the template fits 8 blanks"
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-olive-scribble-sports-poster-style": [
           "baked 5 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
         "vz-op-stripe-card-editorial": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-orange-brush-mascot-action-poster-style": [
           "baked 2 variables so the template fits 8 blanks"
@@ -2131,7 +2175,8 @@
           "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-primary-block-isometric-editoria-37piq8": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-prismatic-glass-animal-weekend-editorial": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2180,7 +2225,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-rough-ink-music-doodle-poster-style": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-rough-marker-monster-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
@@ -2196,7 +2242,8 @@
           "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-saturated-diagonal-poster": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-scarlet-block-cutout-doodle-book-270el7": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2218,7 +2265,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-scarlet-outline-monument": [
-          "baked 3 variables so the template fits 8 blanks"
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-scarlet-pixel-megatype-product-p-1r1g8c": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2239,7 +2287,8 @@
           "baked 4 variables so the template fits 8 blanks"
         ],
         "vz-signal-red-contour-poster": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-signal-red-petal-profile-editorial-cover": [
           "prompt truncated to the plugin limit",
@@ -2247,10 +2296,12 @@
           "brand names became neutral descriptions"
         ],
         "vz-sky-blue-home-life-doodle-poster-style": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-sky-blue-lucky-tag-doodle-poster-style": [
-          "baked 3 variables so the template fits 8 blanks"
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-skyborne-woven-megasculpt-playgr-21ec1r": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2276,7 +2327,8 @@
           "brand names became neutral descriptions"
         ],
         "vz-split-ink-monumental-editorial": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-split-scan-editorial": [
           "baked 3 variables so the template fits 8 blanks"
@@ -2322,7 +2374,8 @@
           "baked 2 variables so the template fits 8 blanks"
         ],
         "vz-surreal-megatype-dossier-collage": [
-          "baked 4 variables so the template fits 8 blanks"
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-tangerine-type-helix-fisheye": [
           "baked 3 variables so the template fits 8 blanks"
@@ -2343,7 +2396,8 @@
           "baked 2 variables so the template fits 8 blanks"
         ],
         "vz-turquoise-red-techno-manga-poster-style": [
-          "baked 2 variables so the template fits 8 blanks"
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
         ],
         "vz-urban-photo-ink-beast-collage-style": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2459,17 +2513,17 @@
     "trending": {
       "repo": "jau123/nanobanana-trending-prompts",
       "file": "trending.json",
-      "recipes": 1286,
+      "recipes": 1285,
       "stats": {
-        "recipes": 1286,
-        "normalized": 1286,
-        "bytes": 2738902,
+        "recipes": 1285,
+        "normalized": 1285,
+        "bytes": 2737229,
         "mb": 2.61,
-        "withCover": 1285,
+        "withCover": 1284,
         "withInputs": 219,
         "withSlots": 380,
         "categories": {
-          "editorial": 160,
+          "editorial": 159,
           "illustration": 311,
           "product": 204,
           "photo": 611
@@ -2499,7 +2553,7 @@
         },
         {
           "id": "jw-2045580765136920938",
-          "title": "Lantern & Loom + a warm neutral tone Act as a Senior CGI…",
+          "title": "Lantern & Loom + warm neutral tone Act as a Senior CGI…",
           "reason": "character-copyright: 受版权保护的角色或系列 (\"one piece\")"
         },
         {
@@ -2654,7 +2708,7 @@
         },
         {
           "id": "jw-2038707148981432392",
-          "title": "Lantern & Loom + a warm",
+          "title": "Lantern & Loom + warm neutral",
           "reason": "same prompt as jw-2038319037248114957"
         },
         {
@@ -3123,6 +3177,11 @@
           "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
         },
         {
+          "id": "jw-2048636069349138568",
+          "title": "High-impact e-commerce infographic adve…",
+          "reason": "a rewritten brand name is spliced twice in a row"
+        },
+        {
           "id": "jw-2011438269712507284",
           "title": "Ana de Armas Sydney Sweeney Picture",
           "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
@@ -3500,6 +3559,9 @@
         "jw-2022199501168038032": [
           "brand names became neutral descriptions"
         ],
+        "jw-2011378770494566596": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2009580453083201822": [
           "brand names became neutral descriptions"
         ],
@@ -3594,7 +3656,8 @@
           "brand names became neutral descriptions"
         ],
         "jw-2010210489813680211": [
-          "baked 13 extra blanks so the template fits 8"
+          "baked 13 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
         ],
         "jw-2011108316882014431": [
           "brand names became neutral descriptions"
@@ -3650,7 +3713,13 @@
         "jw-2046717569013293231": [
           "brand names became neutral descriptions"
         ],
+        "jw-2019637570133717072": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2018681442151084258": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011248143925723306": [
           "brand names became neutral descriptions"
         ],
         "jw-2009519057717088345": [
@@ -3692,7 +3761,13 @@
         "jw-2018252656574185981": [
           "brand names became neutral descriptions"
         ],
+        "jw-2016138326571626611": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2019701962959372771": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020791306197561403": [
           "brand names became neutral descriptions"
         ],
         "jw-2011708873418424581": [
@@ -3810,6 +3885,9 @@
           "brand names became neutral descriptions"
         ],
         "jw-2010681413562155183": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008734714769899903": [
           "brand names became neutral descriptions"
         ],
         "jw-2037141030047215944": [
@@ -4043,7 +4121,13 @@
         "jw-2031377580612542472": [
           "brand names became neutral descriptions"
         ],
+        "jw-2031446250214572438": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2018611988553752643": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015689672807297132": [
           "brand names became neutral descriptions"
         ],
         "jw-2045830975318610408": [
@@ -4066,6 +4150,9 @@
           "brand names became neutral descriptions"
         ],
         "jw-2038543008556015633": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029599397483532714": [
           "brand names became neutral descriptions"
         ],
         "jw-2017793115147444527": [
@@ -4254,6 +4341,9 @@
           "brand names became neutral descriptions"
         ],
         "jw-2009891192524419457": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047174895293849972": [
           "brand names became neutral descriptions"
         ],
         "jw-2033403443269030215": [
@@ -4471,7 +4561,13 @@
         "jw-2026649286772179445": [
           "brand names became neutral descriptions"
         ],
+        "jw-2024027461520937070": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2010667809014264132": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009285406303387993": [
           "brand names became neutral descriptions"
         ],
         "jw-2039599784173195358": [
@@ -4560,6 +4656,9 @@
         ],
         "jw-2032985380723527761": [
           "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016414841779704227": [
           "brand names became neutral descriptions"
         ],
         "jw-2012051946979667992": [
@@ -4737,6 +4836,9 @@
         "jw-2027140890247246017": [
           "brand names became neutral descriptions"
         ],
+        "jw-2023624269385855301": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2031462324821741847": [
           "brand names became neutral descriptions"
         ],
@@ -4889,7 +4991,8 @@
           "brand names became neutral descriptions"
         ],
         "jw-2040029384518901953": [
-          "removed a link"
+          "removed a link",
+          "brand names became neutral descriptions"
         ],
         "jw-2017858648693780480": [
           "brand names became neutral descriptions"
@@ -5146,9 +5249,6 @@
         "jw-2017190570922582392": [
           "brand names became neutral descriptions"
         ],
-        "jw-2048636069349138568": [
-          "brand names became neutral descriptions"
-        ],
         "jw-2047654588657156577": [
           "brand names became neutral descriptions"
         ],
@@ -5272,6 +5372,9 @@
         "jw-2009310549994283496": [
           "brand names became neutral descriptions"
         ],
+        "jw-2048983944922882536": [
+          "brand names became neutral descriptions"
+        ],
         "jw-2047729312384901449": [
           "brand names became neutral descriptions"
         ],
@@ -5291,10 +5394,10 @@
       "stats": {
         "recipes": 235,
         "normalized": 235,
-        "bytes": 525820,
+        "bytes": 525892,
         "mb": 0.5,
         "withCover": 234,
-        "withInputs": 39,
+        "withInputs": 41,
         "withSlots": 234,
         "categories": {
           "illustration": 54,
@@ -5428,6 +5531,9 @@
         "pf-awesome-gpt-image-2-279": [
           "brand names became neutral descriptions"
         ],
+        "pf-awesome-gpt-image-2-298": [
+          "brand names became neutral descriptions"
+        ],
         "pf-awesome-gpt-image-2-304": [
           "brand names became neutral descriptions"
         ],
@@ -5441,6 +5547,9 @@
           "brand names became neutral descriptions"
         ],
         "pf-awesome-gpt-image-2-532": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-brand-concept-object": [
           "brand names became neutral descriptions"
         ],
         "pf-character-sheet-art": [

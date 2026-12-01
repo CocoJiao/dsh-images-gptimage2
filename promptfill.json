@@ -6,11 +6,11 @@
   },
   "upstream": {
     "repo": "TanShilongMario/PromptFill",
-    "fetchedAt": "2026-12-01T08:01:46.183Z",
+    "fetchedAt": "2026-12-01T08:26:21.963Z",
     "candidates": 244,
     "skipped": 13
   },
-  "updatedAt": "2026-12-01T08:01:46.183Z",
+  "updatedAt": "2026-12-01T08:26:21.963Z",
   "recipes": [
     {
       "id": "pf-3d-furniture-pixar",
@@ -19,7 +19,7 @@
         "en": "high-end 3D animation film-style 3D Furniture"
       },
       "summary": {
-        "zh": "纯白背景，high-end 3D animation film 卡通渲染风格的欧式古典风格3D家具，沙发、地毯、茶几、电视，正面视角，带有正确的三维透视",
+        "zh": "纯白背景， high-end 3D animation film 卡通渲染风格的欧式古典风格3D家具，沙发、地毯、茶几、电视，正面视角，带有正确的三维透视",
         "en": "Pure White background, European Classical Style style 3D furniture in high-end 3D animation film Cartoon Rendering style, Sofa, rug, coffee table, TV, front view with proper 3D perspective"
       },
       "category": "illustration",
@@ -968,7 +968,7 @@
             "zh": "八仙",
             "en": "the Eight Immortals"
           },
-          "default": "the Eight Immortals"
+          "default": "Eight Immortals"
         },
         {
           "name": "main_text",
@@ -1899,7 +1899,7 @@
           "default": "BOSTON, A CITY OF RIVER, MEMORY, AND INVENTION"
         }
       ],
-      "prompt": "A striking Spring {{year_number}} city poster for Boston with an elegant celebratory mood and a bold contemporary design. On a clean off-white textured background with large areas of negative space, a miniature single sculler rows across the lower right corner of the image on a narrow ribbon of reflective water. The wake from the oar sweeps upward in a dynamic calligraphic curve, gradually transforming into the Charles River and then into a dreamlike hand-painted panorama of Boston. Inside this flowing river-shaped composition are iconic Boston elements: the Back Bay skyline, Beacon Hill brownstones, Acorn Street, Boston Public Garden, Swan Boats, Zakim Bridge, Fenway-inspired details, historic brick architecture, harbor ferries, and the city’s waterfront atmosphere. Soft morning fog, golden spring light, subtle festive accents in crimson and gold, rich detail, layered depth, sophisticated city-poster aesthetics, fresh and refined, visually powerful but not overcrowded. Elegant typography in the lower left reads “SPRING {{year_number}}” with a vertical slogan “{{advert_campaign_tagline}}”, text clear and beautifully composed, premium graphic design, 9:16",
+      "prompt": "A striking Spring {{year_number}} city poster for Boston with an elegant celebratory mood and a bold contemporary design. On a clean fashion house textured background with large areas of negative space, a miniature single sculler rows across the lower right corner of the image on a narrow ribbon of reflective water. The wake from the oar sweeps upward in a dynamic calligraphic curve, gradually transforming into the Charles River and then into a dreamlike hand-painted panorama of Boston. Inside this flowing river-shaped composition are iconic Boston elements: the Back Bay skyline, Beacon Hill brownstones, Acorn Street, Boston Public Garden, Swan Boats, Zakim Bridge, Fenway-inspired details, historic brick architecture, harbor ferries, and the city’s waterfront atmosphere. Soft morning fog, golden spring light, subtle festive accents in crimson and gold, rich detail, layered depth, sophisticated city-poster aesthetics, fresh and refined, visually powerful but not overcrowded. Elegant typography in the lower left reads “SPRING {{year_number}}” with a vertical slogan “{{advert_campaign_tagline}}”, text clear and beautifully composed, premium graphic design, 9:16",
       "params": {
         "size": "1024x1536"
       },
@@ -2610,7 +2610,7 @@
             "zh": "一瓶玻璃瓶装汽水",
             "en": "a glass bottle of soda"
           },
-          "default": "a glass bottle of soda"
+          "default": "glass bottle of soda"
         },
         {
           "name": "aspect_ratio",
@@ -2918,7 +2918,15 @@
         "gpt-image-2",
         "template"
       ],
-      "inputs": [],
+      "inputs": [
+        {
+          "name": "photo",
+          "label": {
+            "zh": "参考照片",
+            "en": "Reference photo"
+          }
+        }
+      ],
       "slots": [
         {
           "name": "perfume_floral_set",
@@ -3350,7 +3358,15 @@
         "gpt-image-2",
         "template"
       ],
-      "inputs": [],
+      "inputs": [
+        {
+          "name": "photo",
+          "label": {
+            "zh": "参考照片",
+            "en": "Reference photo"
+          }
+        }
+      ],
       "slots": [
         {
           "name": "enamel_metal",
@@ -3416,7 +3432,7 @@
             "zh": "一片横切片",
             "en": "a cross-sectional slice"
           },
-          "default": "a cross-sectional slice"
+          "default": "cross-sectional slice"
         }
       ],
       "prompt": "Create a preschool vocabulary card featuring a whole {{fruit}} enlarged on the left and {{fruit_cut}} of that same fruit on the right. Connect them with a curved dotted arrow and a tiny stick figure pointing right. Label the whole fruit at the top and its pictured part beneath the right image using accurate uppercase English nouns derived from the selected fruit and cut. Do not mislabel the part as a different fruit. Combine realistic fruit photography, rounded image panels, simple blue type and minimal playful linework on white and very pale blue. Generous whitespace, soft light, clear hierarchy, no unrelated decoration. Vertical 4:5.",
@@ -3528,7 +3544,7 @@
           "default": "1:1 Square"
         }
       ],
-      "prompt": "### Brand Concept Object\nA high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by {{company}}. **1. The Concept & Object (AI Invention):**\nBased on the design philosophy, heritage, and material vocabulary of {{company}}, reinterpret and design a novel utility product: {{design_item}}. The object should feel sculptural yet functional, and definitely NOT a standard item like clothing or bags usually produced by the brand. **2. Materials & Details (Hyper-Premium):**\nThe object is constructed from ultra-premium, highly tactile materials characteristic of {{company}} (e.g., patinated exotic leather, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts. **3. Photography & Lighting (Cinematic Studio):**\nShot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures. **4. Environment:**\nA seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or off-white), free of shadows. **5. Layout & UI Elements (Strict Placement):**\n- **Bottom Right Corner:** A small, understated, monochrome gray logo of {{company}}.\n- **Bottom Left Corner:** Small, minimalist monochrome gray text. Format: \" CONCEPT STUDY: [Invented Product Name]. MATERIAL: [Main Materials]. SS25.\" Font styled like Manrope Regular with very tight tracking. **Specifications:**\n- **Ratio:** {{ratio}}",
+      "prompt": "### Brand Concept Object\nA high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by {{company}}. **1. The Concept & Object (AI Invention):**\nBased on the design philosophy, heritage, and material vocabulary of {{company}}, reinterpret and design a novel utility product: {{design_item}}. The object should feel sculptural yet functional, and definitely NOT a standard item like clothing or bags usually produced by the brand. **2. Materials & Details (Hyper-Premium):**\nThe object is constructed from ultra-premium, highly tactile materials characteristic of {{company}} (e.g., patinated exotic leather, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts. **3. Photography & Lighting (Cinematic Studio):**\nShot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures. **4. Environment:**\nA seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or a fashion house), free of shadows. **5. Layout & UI Elements (Strict Placement):**\n- **Bottom Right Corner:** A small, understated, monochrome gray logo of {{company}}.\n- **Bottom Left Corner:** Small, minimalist monochrome gray text. Format: \" CONCEPT STUDY: [Invented Product Name]. MATERIAL: [Main Materials]. SS25.\" Font styled like Manrope Regular with very tight tracking. **Specifications:**\n- **Ratio:** {{ratio}}",
       "params": {
         "size": "1024x1024"
       },
@@ -3654,7 +3670,7 @@
           "label": {
             "en": "background scene"
           },
-          "default": "a sunlit studio wall"
+          "default": "sunlit studio wall"
         }
       ],
       "prompt": "### Character Selfie\nHave {{character_companion}} stand next to the man, {{action_pose}}, while making a playful expression at the camera. **Background:** Set against the backdrop of {{background_scene}}. **Requirements:** Maintain the selfie composition, integrating both characters naturally into the frame with unified lighting and natural interaction.",
@@ -3970,7 +3986,7 @@
         "en": "Classic Game Realism"
       },
       "summary": {
-        "zh": "在一个图像中，以摄影方式可视化 Donkey Kong (1981 街机游戏) 的角色、敌人和周围世界的真实模样。使图像尽可能保持与游戏的可识别性。",
+        "zh": "在一个图像中，以摄影方式可视化 a classic arcade game (1981 街机游戏) 的角色、敌人和周围世界的真实模样。使图像尽可能保持与游戏的可识别性。",
         "en": "Photorealistic reimagining of classic game worlds."
       },
       "category": "illustration",
@@ -3994,10 +4010,10 @@
         {
           "name": "classic_game",
           "label": {
-            "zh": "Donkey Kong (1981 街机游戏)",
-            "en": "Donkey Kong (1981 vintage arcade game)"
+            "zh": "classic game",
+            "en": "classic game"
           },
-          "default": "Donkey Kong (1981 vintage arcade game)"
+          "default": "a plain neutral object"
         }
       ],
       "prompt": "### Classic Game Realism Photorealistic reimagining of classic game worlds. In one image, photographically visualize what the characters, enemies, and surrounding world of {{classic_game}} would look like if it was real. Make this image as recognisable to the game as possible. **Visual Requirements**:\n- Photorealistic rendering\n- Realistic interpretation of 8-bit/16-bit game aesthetics\n- Realistic presentation of iconic game elements\n- Reference to original game colors and atmosphere **Quality Standards**:\n- High detail, cinematic lighting\n- Realistic materials and textures\n- Accurate reconstruction of game scenes",
@@ -4382,7 +4398,7 @@
             "zh": "social media",
             "en": "social media"
           },
-          "default": "a social-media feed"
+          "default": "social-media feed"
         },
         {
           "name": "ratio",
@@ -4496,7 +4512,7 @@
             "zh": "人物",
             "en": "Character"
           },
-          "default": "an original character"
+          "default": "original character"
         },
         {
           "name": "clothing",
@@ -5996,7 +6012,7 @@
         "en": "building-brick toy Landmark Street Snap"
       },
       "summary": {
-        "zh": "创作一张极具创意的图片：一张经典建筑的街拍图，模拟行人在街上拍摄的建筑照片，但要具备建筑可视化的构图与美感。形成反差的是，主体建筑由巨大的building-brick toy建而成——就像经典building-brick toy以与真实世界相融的尺度巨兽化存在，凸点与拼缝清晰可读。核心建筑为「伦敦劳埃德大厦（理查·罗杰斯）」。拍摄风格：90年代经典街拍质感，camera 胶片感：细腻颗粒",
+        "zh": "创作一张极具创意的图片：一张经典建筑的街拍图，模拟行人在街上拍摄的建筑照片，但要具备建筑可视化的构图与美感。形成反差的是，主体建筑由巨大的building-brick toy建而成——就像经典building-brick toy以与真实世界相融的尺度巨兽化存在，凸点与拼缝清晰可读。核心建筑为「伦敦劳埃德大厦（理查·罗杰斯）」。拍摄风格：90年代经典街拍质感， camera 胶片感：细腻颗粒",
         "en": "Create a highly creative image: a street photograph of a classic landmark, as if a passerby shot it from the sidewalk, yet keep the disciplined composition and formal beauty"
       },
       "category": "3d",
@@ -7235,7 +7251,7 @@
         "en": "Pop Mart Plush Toys"
       },
       "summary": {
-        "zh": "一张垂直手机壁纸，展示一群可爱的拟人化马毛绒玩具堆叠在中国传统拱门内。Pop Mart 盲盒风格，柔软毛绒质感，C4D 渲染。",
+        "zh": "一张垂直手机壁纸，展示一群可爱的拟人化马毛绒玩具堆叠在中国传统拱门内。Pop Mart 盲盒风格，柔软毛绒质感， C4D 渲染。",
         "en": "A vertical phone wallpaper featuring a crowded group of cute anthropomorphic horse plush toys stacked inside a traditional Chinese archway."
       },
       "category": "illustration",
@@ -7294,7 +7310,7 @@
         "en": "Premium Food Advertising"
       },
       "summary": {
-        "zh": "手工巧克力球，高端食品广告，白色无缝背景，高调摄影棚灯光，悬浮堆叠构图，飘浮的食品块，散落着可可粉和金箔碎屑，干净极简布局，表面清晰柔和阴影，超写实，微距产品摄影，100mm镜头观感，f/8清晰焦点，微妙纹理细节，编辑商业风格，8k分辨率。",
+        "zh": "手工巧克力球，高端食品广告，白色无缝背景，高调摄影棚灯光，悬浮堆叠构图，飘浮的食品块，散落着可可粉和金箔碎屑，干净极简布局，表面清晰柔和阴影，超写实，微距产品摄影，100mm镜头观感， f/8清晰焦点，微妙纹理细节，编辑商业风格，8k分辨率。",
         "en": "handcrafted chocolate truffles, premium food advertising, white seamless background, high key studio lighting, floating stacked composition, levitating pieces, cocoa powder and gold flakes"
       },
       "category": "product",
@@ -7673,7 +7689,7 @@
         "en": "Surveillance Still"
       },
       "summary": {
-        "zh": "平视、略微隐藏的中景镜头。隐藏拍摄视角，具有隐藏相机拍摄风格，Portra 400 胶片质感。",
+        "zh": "平视、略微隐藏的中景镜头。隐藏拍摄视角，具有隐藏相机拍摄风格， Portra 400 胶片质感。",
         "en": "eye-level, slightly hidden intimate medium shot. Hidden perspective with Hidden camera style, Portra 400 film grain aesthetic."
       },
       "category": "photo",
@@ -7697,7 +7713,7 @@
         {
           "name": "lighting",
           "label": {
-            "zh": "隐藏相机拍摄风格，Portra 400 胶片质感",
+            "zh": "隐藏相机拍摄风格， Portra 400 胶片质感",
             "en": "Hidden camera style, Portra 400 film grain aesthetic"
           },
           "default": "Hidden camera style, Portra 400 film grain aesthetic"
@@ -9060,7 +9076,7 @@
             "zh": "日式庭院",
             "en": "a Japanese courtyard"
           },
-          "default": "a Japanese courtyard"
+          "default": "Japanese courtyard"
         }
       ],
       "prompt": "Upload the required reference image(s) first. Create a square 3×3 samurai pose reference featuring one adult character with {{hair_style}}, {{anime_outfit}} and {{fantasy_weapon}} in a consistent {{comic_location}}. Show frontal standing, profile, looking back, sitting, drawing the weapon, raising it, guarding, walking and sheathing. Preserve face and accessories while fabric responds naturally to movement. Fine linework, soft anime shading and consistent panel spacing keep every pose clear.",
@@ -9185,7 +9201,7 @@
             "zh": "高山湖泊",
             "en": "an alpine lake"
           },
-          "default": "an alpine lake"
+          "default": "alpine lake"
         },
         {
           "name": "botanical_accent",
@@ -11227,7 +11243,7 @@
             "zh": "苹果",
             "en": "fruit"
           },
-          "default": "a ripe fig"
+          "default": "ripe fig"
         },
         {
           "name": "digital_items",
@@ -11293,7 +11309,7 @@
             "zh": "小熊",
             "en": "a little bear"
           },
-          "default": "a little bear"
+          "default": "little bear"
         },
         {
           "name": "fur_color",
@@ -11890,7 +11906,7 @@
             "zh": "浅色和服",
             "en": "a pale kimono"
           },
-          "default": "a pale kimono"
+          "default": "pale kimono"
         },
         {
           "name": "hair_style",
@@ -12089,7 +12105,7 @@
             "zh": "日本神社祭典",
             "en": "a Japanese shrine festival"
           },
-          "default": "a Japanese shrine festival"
+          "default": "Japanese shrine festival"
         },
         {
           "name": "creatures",
@@ -12453,7 +12469,7 @@
             "zh": "大学校园",
             "en": "a university campus"
           },
-          "default": "a university campus"
+          "default": "university campus"
         },
         {
           "name": "lighting_time",
@@ -12948,7 +12964,7 @@
         "en": "Premium Wireless Earbud Campaign"
       },
       "summary": {
-        "zh": "高端耳机广告，AURELIA充电盒直立于后侧，两只无线耳机错落放置在前景，硅胶耳塞、声学开孔和盒盖缝隙真实精细。机身主材金属，陈列于光洁的白色台面，采用银灰与电光蓝。柔光箱产生受控高光与干净投影，品牌文字在盒身与耳机保持一致，3:4竖版，避免多余产品。",
+        "zh": "高端耳机广告， AURELIA充电盒直立于后侧，两只无线耳机错落放置在前景，硅胶耳塞、声学开孔和盒盖缝隙真实精细。机身主材金属，陈列于光洁的白色台面，采用银灰与电光蓝。柔光箱产生受控高光与干净投影，品牌文字在盒身与耳机保持一致，3:4竖版，避免多余产品。",
         "en": "Create a premium earbud advertisement for AURELIA. Stand the charging case at the rear and arrange exactly two earbuds in front, with realistic silicone tips, acoustic ports and lid seams."
       },
       "category": "product",
@@ -13859,7 +13875,7 @@
             "zh": "粉色偶像裙",
             "en": "a pink idol dress"
           },
-          "default": "a pink idol dress"
+          "default": "pink idol dress"
         },
         {
           "name": "editorial_palette",

@@ -622,7 +622,7 @@
         "to": "a headphone brand"
       },
       {
-        "match": "(?c)(?:\\bOff[-‑ ]?White\\b|\\bOFF[-‑ ]?WHITE\\b)(?!\\s*(?:or\\b|and\\b|cream|grey|gray|tone|tones|shade|palette|paper|panel|background|border|wall|canvas))",
+        "match": "(?:\\bOff[-‑ ]?White\\b|\\bOFF[-‑ ]?WHITE\\b)(?!\\s*(?:or\\b|and\\b|cream|grey|gray|tone|tones|shade|palette|paper|panel|background|border|wall|canvas|broadsheet|newsprint|page|sheet|stock|board|card|envelope|fabric|linen|silk|cotton|ceramic|marble|porcelain|box|bag))",
         "to": "a fashion house"
       },
       {
@@ -929,6 +929,82 @@
       {
         "match": "(?c)\\bLeBron\\b",
         "to": "a real athlete name"
+      },
+      {
+        "match": "MEAN WELL",
+        "to": "a power-supply brand"
+      },
+      {
+        "match": "SHEIN|SHOPLINE|Blueglass|Instacart|lemon8|CIDER|bellroy",
+        "to": "a generic brand"
+      },
+      {
+        "match": "LONE STAR BBQ",
+        "to": "a roadside barbecue joint"
+      },
+      {
+        "match": "WIT STUDIO",
+        "to": "an animation studio"
+      },
+      {
+        "match": "Jon Snow",
+        "to": "a northern noble in a fur cloak"
+      },
+      {
+        "match": "Daenerys(?: Targaryen)?",
+        "to": "a silver-haired queen"
+      },
+      {
+        "match": "Tyrion(?: Lannister)?",
+        "to": "a witty adviser"
+      },
+      {
+        "match": "(?c)\\bLANEIGE[\\w]*",
+        "to": "lip mask"
+      },
+      {
+        "match": "Twix",
+        "to": "a caramel candy bar"
+      },
+      {
+        "match": "Hershey.?s|HERSHEY.?S",
+        "to": "a chocolate brand"
+      },
+      {
+        "match": "SNICKES",
+        "to": "a chocolate bar"
+      },
+      {
+        "match": "Peaky Blinders",
+        "to": "a 1920s gangster drama"
+      },
+      {
+        "match": "Instax(?: Mini \\d+)?",
+        "to": "a compact instant camera"
+      },
+      {
+        "match": "Donkey Kong",
+        "to": "a classic arcade game"
+      },
+      {
+        "match": "Highsnobiety|Kith",
+        "to": "a streetwear magazine"
+      },
+      {
+        "match": "Diptyque",
+        "to": "a fragrance house"
+      },
+      {
+        "match": "Emirates (?:Airbus )?A380|Airbus A380",
+        "to": "a wide-body airliner"
+      },
+      {
+        "match": "NESCAF[ÉE]?",
+        "to": "an instant coffee brand"
+      },
+      {
+        "match": "laneige_lip_sleeping",
+        "to": "lip_mask"
       }
     ]
   },

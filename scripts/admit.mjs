@@ -10,7 +10,7 @@
 
 import { normalizeRecipe } from './recipe-format.mjs';
 import { cleanText, hasRewriteArtifact, namesBrand, screen } from './guard.mjs';
-import { collapseRepeats, fillDefaults, neutralDefault, summaryOf } from './transform.mjs';
+import { collapseRepeats, fillDefaults, jsonProse, neutralDefault, summaryOf } from './transform.mjs';
 
 /** 上游提示词里出现这些，说明正文是代码而不是画面描述。 */
 const CODE_RE = /\bdef\s+\w+\s*\(|\bself\.\w+\s*=|\bfunction\s*\w+\s*\(|drawx\(|=>\s*\{|:\s*\{\s*$/;
@@ -45,7 +45,8 @@ const CODE_RE = /\bdef\s+\w+\s*\(|\bself\.\w+\s*=|\bfunction\s*\w+\s*\(|drawx\(|
 const META_LEAD =
   /^(?:enter\b|input\b|type\b|insert\b|write\b|provide\b|specify\b|fill\b|add\b|choose\b|select\b|upload\b|create one final image|goal\s*:|instructions?\b|input variable|note\s*:|step\s*\d)/i;
 
-const META_LABEL = /^(?:goal|instructions?|note)\s*[:：]\s*|^input\s+variable\s*[:：]?\s*/i;
+const META_LABEL =
+  /^(?:goal|instructions?|note)\s*[:：]\s*|^input\s+variable\s*[:：]?\s*|^input\s+(?:image|photo|picture)\s*[:：]\s*|^user\s+(?:photo|image|picture)\s+/i;
 
 /**
  * 摘要里的占位符被清掉之后会留下半个句子：「a stylized logo icon of is transformed」、
@@ -78,7 +79,14 @@ function trimMetaLead(text) {
   }
   // 「Enter the brand name here. Goal: Generate …」两句都是领句时上面会停在 Goal 那句上，
   // 这里再把标签剥一遍；剥完只剩标签就没内容了，退回原摘要。
-  const out = raw.replace(META_LABEL, '').trim();
+  // 'INPUT IMAGE: USER PHOTO Use the …' 是两个标签叠在一起，要连着剥。
+  let peeled = raw;
+  for (let i = 0; i < 3; i += 1) {
+    const next = peeled.replace(META_LABEL, '').trim();
+    if (next === peeled) break;
+    peeled = next;
+  }
+  const out = peeled;
   return out.length >= 24 ? out : raw0;
 }
 
@@ -218,16 +226,56 @@ export function createAdmitter(rules, seen = new Map()) {
     );
     // 摘要里有 9 条（trending）与 19 条（案例库）是上游正文的前缀，自带 {{subject}} 这类占位符。
     // 面板上直接显示花括号很怪，所以先按空位默认值把它填上；没有默认值的用中性词。
-    const fillSummary = (text) =>
-      String(text).replace(/\{\{\s*([A-Za-z][A-Za-z0-9_]*)\s*\}\}/g, (m, name) => {
-        const slot = (recipe.slots ?? []).find((s2) => s2.name === name);
-        const value = slot?.default ? String(slot.default).trim() : '';
-        return value !== '' && value !== name ? value : 'a subject';
+    const slotDefault = (name) => {
+      const slot = (recipe.slots ?? []).find((s2) => s2.name === name);
+      const value = slot?.default ? String(slot.default).trim() : '';
+      return value !== '' && value !== name ? value : '';
+    };
+    // 上游三种占位写法各有自己的命名规则（argument 用下划线、方括号按整词拼接），
+    // 拿原文去查空位名查不到，所以两种形态都试一遍。
+    const lookUp = (raw) => {
+      const text = String(raw ?? '').trim();
+      if (text === '') return '';
+      const under = text.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 24);
+      const joined = text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).slice(0, 3).join('_');
+      const direct = text.toLowerCase();
+      for (const key of [direct, under, joined]) if (key) { const hit = slotDefault(key); if (hit) return hit; }
+      return '';
+    };
+    // 摘要直接取自上游原文，三种占位写法都可能原样露出来：
+    //   {{slot}}                         —— 我们自己的空位
+    //   {argument name="k" default="v"}  —— 上游 Gemini 的占位语法（案例库 69 条）
+    //   [CITY NAME] / [エリア]            —— 上游方括号占位（案例库 22 条）
+    // 面板上显示花括号或方括号等于把没做完的模板给用户看，所以三种都要填掉。
+    const fillSummary = (text) => {
+      let out = String(text);
+      // 1) {argument name="k" default="v"}：默认值有内容就用默认值，否则按空位名找默认值。
+      out = out.replace(
+        /\{argument\s+name\s*=\s*"([^"]*)"(?:\s+default\s*=\s*"([^"]*)")?\s*\}/g,
+        (m, name, fallback) => {
+          const seeded = lookUp(name);
+          const own = String(fallback ?? '').trim();
+          return seeded || own || 'a subject';
+        },
+      );
+      // 2) {{slot}}
+      out = out.replace(/\{\{\s*([A-Za-z][A-Za-z0-9_]*)\s*\}\}/g, (m, name) => slotDefault(name) || 'a subject');
+      // 3) 方括号占位：长度与形态跟 templatize 的判据一致，JSON 字面量与比例写法不动。
+      out = out.replace(/\[([^\[\]\n]{1,240})\]/g, (whole, raw) => {
+        const inner = String(raw).trim();
+        if (inner === '' || /^[[{]/.test(inner) || /^\s*"/.test(inner) || /"[^"]*"\s*,/.test(inner)) return whole;
+        if (/^[\d\s.:：x×/]+$/i.test(inner) || /\d+\s*[:：]\s*\d+/.test(inner)) return whole;
+        const seeded = lookUp(inner);
+        return seeded || 'a subject';
       });
+      return out;
+    };
     if (recipe.summary) {
       const nextSummary = {};
       for (const [lang, text] of Object.entries(recipe.summary)) {
-        const source = tidySummary(trimMetaLead(fillSummary(text)));
+        // 上游把整段 JSON 当预览给我们（200 多条），原样当摘要就是
+        // `{ "type": "…", "background": "" }`，读不出画面还带空引号。
+        const source = tidySummary(trimMetaLead(jsonProse(fillSummary(text))));
         const cleaned = cleanText(source, rules);
         if (cleaned.risky) continue; // 点名了不该出现的品牌/IP：整条摘要不展示
         // 摘要原本点名了品牌时，cleanText 会把名字换成中性词，「由 consumer-tech 设计」
@@ -276,7 +324,9 @@ export function createAdmitter(rules, seen = new Map()) {
       if (nextSummary.zh === undefined && nextSummary.en === undefined) {
         // 兜底句取正文首句，而正文是模板（`of a {{subject}} in {{outfit}}`），
         // 直接摘要会在面板上露出花括号 —— 先按空位默认值填一遍。
-        const fallback = summaryOf(fillSummary(String(recipe.prompt)));
+        // 有些条目正文本身就是一整段 JSON（`{ "style": "…", "technique": {…} }`），
+        // 直接截前 200 字会把 `{ "style": "` 这样的开头原样印在卡片上。
+        const fallback = summaryOf(jsonProse(fillSummary(String(recipe.prompt))));
         // 兜底句本身也可能带着替换产物（上游原文里就有 "类似 Apple / Linear / Notion 风格"
         // 这种品牌并列，洗完还剩 consumer-tech）——那就只写题材，不硬凑句子。
         for (const [lang, text] of Object.entries(fallback)) {
@@ -385,7 +435,9 @@ export function createAdmitter(rules, seen = new Map()) {
     recipe.prompt = String(recipe.prompt)
       .replace(/\(\s*\)/g, '')
       .replace(/(?<!\.)\.\.(?!\.)/g, '.')
-      .replace(/\s+([,.;:])/g, '$1');
+      .replace(/\s+([,.;:])/g, '$1')
+      // 'many many small silver fish'：上游默认值里的重复词，同一个词连排只留一个。
+      .replace(/\b([A-Za-z]{3,})\s+\1\b/gi, '$1');
 
     // 有些「提示词」其实是代码或模板骨架：交绘图片模型只会得到废图。
     if (CODE_RE.test(recipe.prompt)) return { reason: 'the prompt is code, not a description' };
@@ -445,7 +497,12 @@ export function createAdmitter(rules, seen = new Map()) {
         // 得到 "a upward reach"（u 开头但读 /ʌ/，是 an）。所以元音判断要把 u 算进来，
         // 再用 uni/use/eu 这类读 /juː/ 的前缀排除。
         const vowelStart = /^[aeiou]/i.test(rest) && !/^(?:one|once|uni|use|usu|eu|uti|ubi|ure)/i.test(rest);
-        slot.default = /^(?:a|an|the)\s/i.test(rest) ? rest : `${vowelStart ? 'an' : 'a'} ${rest}`;
+        // "Make calm an active transformation" 剥掉动词后是 "calm an active transformation"，
+        // 前面再补一个 a 就成了 "a calm an active"（双冠词，且原句本来就自带冠词）。
+        // 所以短语前三个词里已经出现冠词时，不再补。
+        const hasArticleSoon = /^(?:[a-z][a-z'’-]*\s+){0,2}(?:a|an|the)\s/i.test(rest);
+        slot.default =
+          /^(?:a|an|the)\s/i.test(rest) || hasArticleSoon ? rest : `${vowelStart ? 'an' : 'a'} ${rest}`;
       }
     }
     // 模板自带冠词时，默认值不能再带一个：`a {{subject}}` + `a woman in her early thirties`
@@ -453,8 +510,11 @@ export function createAdmitter(rules, seen = new Map()) {
     // 这一步只能在这里做 —— 存盘的 JSON 里两段是分开的，tidy() 看不到拼接结果。
     for (const slot of checked.slots) {
       if (!slot.default) continue;
+      // 冠词和空位之间常隔着一两个形容词（"Set in a cozy {{setting}}"），
+      // 只认紧邻冠词会漏掉，渲染出来就是 "Set in a cozy a sunlit studio"。
+      // 所以往前看最多 2 个修饰词，只要窗口起点是冠词就把默认值的冠词去掉。
       const before = new RegExp(
-        `(^|[\\s\"“(])(a|an|the|A|An|The)\\s+(\\{\\{\\s*${slot.name}\\s*\\}\\})`,
+        `(^|[\\s\"“(])(a|an|the|A|An|The)((?:\\s+[a-zA-Z][a-zA-Z'’-]*){0,2}\\s+)(\\{\\{\\s*${slot.name}\\s*\\}\\})`,
         'i',
       ).exec(checked.prompt);
       if (before) {
@@ -463,12 +523,17 @@ export function createAdmitter(rules, seen = new Map()) {
         // `An {{product}}` 配 "weathered brass key" 渲染出来就是 "An weathered brass key"。
         // 这里按默认值的实际首音把模板的 a/an 一起改掉（只改 a/an，the 不动）。
         const head = String(slot.default).trim().split(/\s+/)[0] ?? '';
+        // 中间隔了形容词时，a/an 由形容词决定而不是默认值首词（"a cozy sunlit studio"），
+        // 这种情况不去动模板冠词。
+        const adjacent = String(before[3] ?? '').trim() === '';
         const wantsAn =
           /^[aeiou]/i.test(head) && !/^(?:one|once|uni|use|usu|eu)/i.test(head);
         const article = before[2];
-        const fixed = wantsAn
-          ? { a: 'an', A: 'An', an: 'an', An: 'An' }[article]
-          : { an: 'a', An: 'A', a: 'a', A: 'A' }[article];
+        const fixed = !adjacent
+          ? null
+          : wantsAn
+            ? { a: 'an', A: 'An', an: 'an', An: 'An' }[article]
+            : { an: 'a', An: 'A', a: 'a', A: 'A' }[article];
         if (fixed && fixed !== article) {
           // 只替换这一处（`before[0]` 是「前导字符 + 冠词 + 空格 + 占位符」），
           // 用 split/join 而不是正则，避免 slot.name 里的字符被当元字符。
@@ -476,6 +541,11 @@ export function createAdmitter(rules, seen = new Map()) {
           const patched = whole.replace(article, fixed);
           checked.prompt = checked.prompt.replace(whole, patched);
         }
+      }
+      // 默认值自己带句点、模板在空位后面又写了一个句点，渲染出来就是 "no logos.. Required…"。
+      // 这种只能在拼接前把默认值尾部的句点去掉（JSON 里两段分开存，tidy 看不到）。
+      if (/\.\s*$/.test(String(slot.default)) && new RegExp(`\\{\\{\\s*${slot.name}\\s*\\}\\}\\s*[.,;:]`).test(checked.prompt)) {
+        slot.default = String(slot.default).replace(/[\s.,;:]+$/, '');
       }
       const after = new RegExp(`\\{\\{\\s*${slot.name}\\s*\\}\\}\\s+(\\w+)`).exec(checked.prompt);
       if (after) {

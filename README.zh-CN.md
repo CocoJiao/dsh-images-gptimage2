@@ -1,4 +1,4 @@
-# 四个 DSH Images 订阅源
+# 五个 DSH Images 订阅源
 
 [English](README.md) | 简体中文
 
@@ -11,7 +11,7 @@
 | 1 | 案例库 | [`freestylefly/awesome-gpt-image-2`](https://github.com/freestylefly/awesome-gpt-image-2)（36k ⭐） | 477 | 一条实测案例，一图一提示词 |
 | 2 | 模板玩法 | 从该库 `docs/templates.md` 策展 | 20 | 可填空的工业模板结构 |
 | 3 | 海报风格手册 | [`VigoZhao/AI-Visual-Prompt-Cookbook`](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook)（927 ⭐，MIT） | 328 | 有名字的海报／编辑风格，带参数 |
-| 4 | 热门提示词榜 | [`jau123/nanobanana-trending-prompts`](https://github.com/jau123/nanobanana-trending-prompts)（760 ⭐，CC BY 4.0） | 1286 | 按点赞数排序的热门提示词 |
+| 4 | 热门提示词榜 | [`jau123/nanobanana-trending-prompts`](https://github.com/jau123/nanobanana-trending-prompts)（760 ⭐，CC BY 4.0） | 1285 | 按点赞数排序的热门提示词 |
 | 5 | 双语参数模板 | [`TanShilongMario/PromptFill`](https://github.com/TanShilongMario/PromptFill)（MIT） | 235 | 中英双语模板，每个空位自带预设值 |
 
 每个源各自一个文件，因为插件对单个源有 5 MB / 3000 条的上限。
@@ -52,7 +52,7 @@
 所以把不重要的变量**烘焙**成它自己的示例值写进正文，只留用户真想改的那几个当空位。
 比例与「不要出现什么」这两类系统变量一律烘焙。封面用各自的 `preview-16x9.jpg`。
 
-**热门提示词榜（trending.json）**：1286 条按原帖点赞数排序 —— 这也是面板的排序依据。
+**热门提示词榜（trending.json）**：1285 条按原帖点赞数排序 —— 这也是面板的排序依据。
 上游这个文件**一条标题都没有**，所以标题从正文里榨：整段 JSON 的提示词先解析再按语义键拼，
 比例与序号前缀剥掉，实在榨不出来就退回「作者 · 类目」。
 

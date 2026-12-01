@@ -36,7 +36,7 @@ export const NEEDS_INPUT = /参考图|参考照片|参考图片|上传的?(照�
  * 这些漏掉的话用户点生成会没有任何图可传，所以单独再扫一遍，两条命中任一即算需要参考图。
  */
 export const NEEDS_INPUT_LOOSE =
-  /\b(?:uploaded|attached|provided)\s+(?:\{\{\s*[A-Za-z0-9_]+\s*\}\}\s+)?(?:selfie|product|logo|bottle|item|face|object|avatar|brand|character|person|figure|design|sketch|drawing|photo|image|picture)\b|\b(?:from|of|in|on|using|use|with)\s+(?:the\s+)?(?:attached|uploaded|provided)\s+(?:image|photo|picture|reference)\b|\buse\s+(?:the\s+)?(?:image|photo|picture)\s+uploaded\b|\bthe person I uploaded\b|"reference_mode"\s*:\s*"strict|\bstrict_identity_match\b|\b(?:user|the)[ _]?(?:uploaded|provided|input)[ _](?:image|photo|picture|selfie|portrait)\b|"source_image"\s*:|"preserve_identity"\s*:\s*true|\b(?:preserve|keep|maintain|retain)\s+(?:the\s+)?(?:face|identity|likeness|facial features)\b[^.]{0,60}\breference\b|\bas\s+in\s+the\s+(?:reference|attached|uploaded|original)\b|\b(?:original|source)\s+(?:photo|image|photograph)\b|(?:上传|参考)(?:产品|商品|物品|图片|照片)|上传的?(?:女性|人物|人|面部|脸|照片|图片)|\binput\s+images?\s*[:\uff1a]|\bimage\s+\d+\s*[:\uff1a]\s*[a-z]+\s+reference\b|\bupload\s+(?:one|a|an|your|the)\s+\w*\s*(?:photo|image|picture)\b|\buse\s+(?:the\s+)?(?:character|person|model|face)\s+in\s+(?:the\s+)?attach(?:ment|ed)\b|\bcharacter\s+in\s+attach(?:ment|ed)\b/i;
+  /\b(?:uploaded|attached|provided)\s+(?:\{\{\s*[A-Za-z0-9_]+\s*\}\}\s+)?(?:selfie|product|logo|bottle|item|face|object|avatar|brand|character|person|figure|design|sketch|drawing|photo|image|picture)\b|\b(?:from|of|in|on|using|use|with)\s+(?:the\s+)?(?:attached|uploaded|provided)\s+(?:image|photo|picture|reference)\b|\buse\s+(?:the\s+)?(?:image|photo|picture)\s+uploaded\b|\bthe person I uploaded\b|"reference_mode"\s*:\s*"strict|\bstrict_identity_match\b|\b(?:user|the)[ _]?(?:uploaded|provided|input)[ _](?:image|photo|picture|selfie|portrait)\b|"source_image"\s*:|"preserve_identity"\s*:\s*true|\b(?:preserve|keep|maintain|retain)\s+(?:the\s+)?(?:face|identity|likeness|facial features)\b[^.]{0,60}\breference\b|\bas\s+in\s+the\s+(?:reference|attached|uploaded|original)\b|\b(?:original|source)\s+(?:photo|image|photograph)\b|(?:上传|参考)(?:产品|商品|物品|图片|照片)|上传的?(?:女性|人物|人|面部|脸|照片|图片)|\binput\s+images?\s*[:\uff1a]|\bimage\s+\d+\s*[:\uff1a]\s*[a-z]+\s+reference\b|\bupload\s+(?:one|a|an|your|the)\s+\w*\s*(?:photo|image|picture)\b|\bupload\s+(?:one|a|an|your|the)\b[^.\n]{0,60}?\b(?:photo|photograph|image|picture|portrait|selfie|original|artwork)\b|\buse\s+(?:the\s+)?(?:character|person|model|face)\s+in\s+(?:the\s+)?attach(?:ment|ed)\b|\bcharacter\s+in\s+attach(?:ment|ed)\b/i;
 
 /**
  * 匹配点前面的这些词说明「别拿参考图做」，不是「要参考图」：
@@ -806,7 +806,9 @@ const EXAMPLES = {
  */
 const SUFFIX_EXAMPLES = [
   [/(?:^|_)(?:ratio|aspect)$|^(?:ratio|format|dimension|output_format)$/, '4:5'],
-  [/(?:^|_)(?:color|colors|colours|colour|palette)$|color$/, 'a warm neutral tone'],
+  // 颜色词常跟在形容词后面（"soft pastel {{fruit_color}} color palette"），
+  // 带冠词就会写出 "pastel a warm neutral tone"，所以这一项故意不带冠词。
+  [/(?:^|_)(?:color|colors|colours|colour|palette)$|color$/, 'warm neutral tone'],
   [/(?:^|_)(?:name|names|title|titles)$/, 'Aster & Elm'],
   [/(?:^|_)(?:text|headline|headline_text|subtitle|caption|caption_text|copy|ad_copy|slogan|tagline|motto)$/, 'MADE SLOWLY'],
   [/(?:^|_)(?:style|styles|aesthetic|look)$/, 'editorial minimal'],
@@ -886,6 +888,110 @@ export function fillDefaults(slots) {
     }
     return { ...s, default: usable === '' || sameAsName || /^(value|the subject)$/i.test(usable) ? fallback : value };
   });
+}
+
+/**
+ * 把上游三种占位写成「人话」，好让摘要读得通：
+ *   {argument name="k" default="v"} → v（没有默认值就用 k 的可读形式）
+ *   {{k}}                            → 交给调用方（那里有 slots 表）
+ *   [SOMETHING]                      → 原样保留，由 admit 侧按 slots 填
+ * 必须在截断之前做 —— 200 字切在占位中间时，`{argument name="background col` 这种
+ * 半截串任何正则都匹配不到，只能原样漏给用户（终审 B1 报了 69 条）。
+ */
+export function unplacehold(text) {
+  return String(text ?? '').replace(
+    // 上游有些条目整段是 JSON 字符串，引号在里面被多转义了一层（`name=\"x\"`），
+    // 所以引号两侧允许出现反斜杠。
+    /\{argument\s+name\s*=\s*\\?"([^"\\]{1,40})\\?"(?:\s*(?:,|\s)\s*default\s*=\s*\\?"([^"\\]{0,300})\\?")?\s*\}/g,
+    (whole, name, fallback) => {
+      const own = String(fallback ?? '').trim();
+      if (own !== '') return own;
+      return String(name).trim().replace(/[_-]+/g, ' ') || 'a subject';
+    },
+  );
+}
+
+/**
+ * 上游的 promptPreview 自己就是截断过的，可能停在占位符中间：
+ * `…reading {argument name="background color" de`。这种半截串任何完整匹配都匹配不到，
+ * 只能按「未闭合就整段切掉」处理（终审 B1 的 69 条里大部分是这个形态）。
+ */
+export function dropBrokenPlaceholders(text) {
+  return String(text ?? '')
+    .replace(/\{argument\s[^{}\n]{0,160}$/g, '')
+    .replace(/\{\{[A-Za-z0-9_]{0,40}$/g, '')
+    .replace(/\[[A-Z][A-Z0-9 _/&-]{0,40}$/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+/**
+ * 上游有 200 多条把整段 JSON 当成「预览」给我们，直接塞进摘要就是
+ * `{ "type": "…", "background": "" }` 这种读不出画面的东西（还带着空引号）。
+ * 这里只挑语义字段的字符串值拼成一句；挑不到就原样返回。
+ */
+export function jsonProse(text) {
+  const source = String(text ?? '').trim();
+  if (!/^[{[]/.test(source)) return source;
+  // 预览串常被上游截断在 JSON 中间（`{ "prompt": "Vertical poster …` 没有闭合引号），
+  // 键值对匹配不到就退一步：把 JSON 外壳（`{`、`"key":`、引号）剥掉，剩下的就是正文。
+  const shell = (value) =>
+    String(value)
+      .replace(/^[{[]+\s*/, '')
+      .replace(/^(?:\\?"[A-Za-z_ \u4e00-\u9fff]{2,24}\\?"\s*:\s*)+/, '')
+      .replace(/^\\?"/, '')
+      .replace(/\\?"\s*[}\]]*$/, '')
+      // 剥完外壳若还夹着 `", "下一段键，取第一段就够（它通常是被截断的那句正文）。
+      .replace(/\\?"\s*,\s*\\?"[A-Za-z_ \u4e00-\u9fff]{2,24}\\?"\s*:.*$/s, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  const wanted = /^(?:title|name|subject|main_subject|object|scene|description|prompt|style|image_style|type|theme|aesthetic|composition|setting)$/i;
+  const found = [];
+  const keys = [];
+  // 上游把 JSON 再转义一层（`\"title\": \"…\"`），引号两侧允许反斜杠。
+  // 值上限给到 320 字：`scene` / `description` 动辄两三百字，卡在 140 会让
+  // 整条只剩一个 `title`，凑不满两段就退回原文（实测 44 条全都卡在这）。
+  const re = /\\?"([A-Za-z_]{2,24})\\?"\s*:\s*\\?"([^"\\]{6,320})\\?"/g;
+  let m;
+  while ((m = re.exec(source)) !== null) {
+    if (!wanted.test(m[1])) continue;
+    const value = m[2].trim();
+    if (value === '' || found.some((v) => v.toLowerCase() === value.toLowerCase())) continue;
+    found.push(value);
+    keys.push(m[1].toLowerCase());
+    if (found.length >= 3) break;
+  }
+  // 语义键一个都没命中（字段名是 `image_type` / `相机参数` 这种）时，
+  // 退一步：不看键名，只挑「读起来像一句话」的值（含空格、20 字以上、不是纯参数）。
+  if (found.length === 0) {
+    // 整段正文当成一个字符串值塞在 `"prompt": "…"` 里时长度可到一两千字，
+    // 这里不设 320 上限（截断留给 summaryOf），否则整条又会退回原文。
+    const any = /\\?"([^"\\]{20,1600})\\?"/g;
+    let q;
+    while ((q = any.exec(source)) !== null) {
+      const value = q[1].trim();
+      if (!/\s/.test(value)) continue;
+      if (/^(?:[\d.]+|[A-Z0-9 _/-]{4,})$/.test(value)) continue;
+      if (/^\s*(?:https?:|\{)/.test(value)) continue;
+      if (found.some((v) => v.toLowerCase() === value.toLowerCase())) continue;
+      found.push(value);
+      if (found.length >= 2) break;
+    }
+    if (found.length === 0) return shell(source) || source;
+    return found.join(' — ');
+  }
+  // 只有一个字段时，`title` 本身就够用（"WHISPERS OF SPRING"），
+  // 但 `type` 这种技术标签读不出画面，宁可原样返回交给后面兜底。
+  // 注意判的是**键名**：`title` 这类键的值本身读得出画面，
+  // `resolution` / `aspect_ratio` 这类键的值（"4K ultra HD"）不是。
+  // 只有一个字段时，只有「这个字段本身就在描述画面」才用它的值：
+  // `style` 的值（"layered paper-cut illustration …"）读得出画面，
+  // `resolution` 的值（"4K ultra HD"）读不出，宁可原样返回交给后面兜底。
+  if (found.length === 1) {
+    const semantic = /^(?:title|name|subject|main_subject|object|scene|description|prompt|style|image_style|theme|aesthetic|composition|setting)$/;
+    return semantic.test(keys[0]) ? found[0] : shell(source) || source;
+  }
+  return found.join(' — ');
 }
 
 /** 一段预览文本按语言归到 {zh} 或 {en}，各截 200 字。 */
@@ -990,7 +1096,7 @@ export function recipeFromCase(kase, options = {}) {
     title: { zh: String(kase.title ?? '').trim() || titleFrom(prompt) || id },
     // summary 按语言归位：中文界面显示 zh，英文界面显示 en；上游预览是英文时不能塞进 zh，
     // 否则中文面板里会冒出一段英文。
-    summary: summaryOf(kase.promptPreview ?? prompt),
+    summary: summaryOf(jsonProse(dropBrokenPlaceholders(unplacehold(kase.promptPreview ?? prompt)))),
     category: CATEGORY_MAP[kase.category] ?? 'illustration',
     tags: [...new Set([...(kase.styles ?? []), ...(kase.scenes ?? [])].map((s) => slugify(s)).filter(Boolean))].slice(0, 6),
     inputs: needsInput(prompt) ? [{ name: 'photo', label: { zh: '参考照片', en: 'Reference photo' } }] : [],

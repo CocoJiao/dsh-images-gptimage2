@@ -1,4 +1,4 @@
-# Four recipe sources for DSH Images
+# Five recipe sources for DSH Images
 
 [简体中文](README.zh-CN.md) | English
 
@@ -12,7 +12,7 @@ post in every recipe.
 | 1 | Case library | [`freestylefly/awesome-gpt-image-2`](https://github.com/freestylefly/awesome-gpt-image-2) (36k ⭐) | 477 | one tested case, one picture, one prompt |
 | 2 | Templates | curated here from that repo's `docs/templates.md` | 20 | fill-in-the-blank industrial structures |
 | 3 | Poster cookbook | [`VigoZhao/AI-Visual-Prompt-Cookbook`](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook) (927 ⭐, MIT) | 328 | named poster/editorial styles with parameters |
-| 4 | Trending board | [`jau123/nanobanana-trending-prompts`](https://github.com/jau123/nanobanana-trending-prompts) (760 ⭐, CC BY 4.0) | 1286 | the most-liked prompts, ranked by likes |
+| 4 | Trending board | [`jau123/nanobanana-trending-prompts`](https://github.com/jau123/nanobanana-trending-prompts) (760 ⭐, CC BY 4.0) | 1285 | the most-liked prompts, ranked by likes |
 | 5 | Parameter templates | [`TanShilongMario/PromptFill`](https://github.com/TanShilongMario/PromptFill) (MIT) | 235 | bilingual templates with per-blank presets |
 
 Each source is a separate file because the plugin caps a source at 5 MB and 3000 recipes.
@@ -56,7 +56,7 @@ product campaigns, zine collage, photo-plus-doodle, travel. Each upstream style 
 their own example value and only the user-facing ones stay as blanks. Aspect ratio and the style's
 "avoid this" list are always baked. Every one keeps its `preview-16x9.jpg` as the cover.
 
-**Trending board (`trending.json`)** — 1286 prompts ranked by the likes they got on the original
+**Trending board (`trending.json`)** — 1285 prompts ranked by the likes they got on the original
 post, which is also what the panel sorts by. The upstream file has no titles at all, so each title
 is derived from the body: JSON prompts are parsed and their semantic keys joined, ratios and list
 numbers stripped, and if nothing usable comes out it falls back to `author · category`.

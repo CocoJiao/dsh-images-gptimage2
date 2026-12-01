@@ -61,6 +61,14 @@ function tidy(text) {
     .replace(/\s+([,.;:!?，。；：！？])/g, '$1')
     // 上游偶尔写出 `magnificent,, soft and agile lines` 这种重复逗号（实测 1 条）。
     .replace(/,(\s*,)+/g, ',')
+    // '美轮美奂，，线条柔美'：中文逗号重复同样是笔误（实测 index 里 1 条）。
+    .replace(/，(\s*，)+/g, '，')
+    // 中文逗号后面直接跟英文字母（'，a beautiful…'），当分隔符用时补一个空格，
+    // 否则中英混排会粘成一串。
+    .replace(/，(?=[A-Za-z])/g, '， ')
+    // 'the old tram bridge,the hilltop observatory'：英文逗号后漏空格。
+    // 只处理「字母,字母」这种，`1,000` 与 `a, b` 都不受影响。
+    .replace(/([A-Za-z]),(?=[A-Za-z])/g, '$1, ')
     // 替换词紧贴连字符时会留下 "consumer-tech -inspired"，连字符前不留空格。
     .replace(/\s+-(?=[a-z])/gi, '-')
     // 引号不做任何处理：替换产物的引号问题在 collapseRepeats 之后单独收，

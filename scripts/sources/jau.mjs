@@ -477,7 +477,10 @@ export function recipeFromPrompt(item) {
           .filter(Boolean)
           .join(' · '),
     },
-    summary: summaryOf(summaryText(raw)),
+    // 摘要一定要用「占位已填」的正文：feed 原文会留下 `[COLOR]`，
+    // 而抹掉占位符会留下 `of placed` / `featuring positioned in within` 这种断句
+    // （终审 B4 报了 11 条）。filledPrompt 的方括号已经换成默认值。
+    summary: summaryOf(summaryText(filledPrompt)),
     category,
     tags: [...new Set([...(item.categories ?? []).map((c) => String(c)), item.model === 'nanobanana' ? 'nano-banana' : 'gpt-image'].map((s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-')).filter(Boolean))].slice(0, 6),
     inputs: needsInput(prompt) ? [{ name: 'photo', label: { zh: '参考照片', en: 'Reference photo' } }] : [],
