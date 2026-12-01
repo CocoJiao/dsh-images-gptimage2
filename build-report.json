@@ -1,27 +1,27 @@
 {
-  "at": "2026-11-30T02:43:24.560Z",
+  "at": "2026-12-01T07:15:39.317Z",
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+    "commit": "0999cbf",
     "cases": 546,
-    "fetchedAt": "2026-11-30T02:43:24.537Z",
+    "fetchedAt": "2026-12-01T07:15:36.578Z",
     "skipped": 69
   },
   "index": {
     "recipes": 477,
     "normalized": 477,
-    "bytes": 1008903,
+    "bytes": 1005840,
     "mb": 0.96,
     "withCover": 477,
-    "withInputs": 60,
-    "withSlots": 170,
+    "withInputs": 63,
+    "withSlots": 171,
     "categories": {
-      "3d": 44,
-      "photo": 74,
+      "3d": 45,
+      "photo": 75,
       "infographic": 42,
-      "product": 65,
-      "editorial": 154,
-      "illustration": 77,
+      "product": 64,
+      "editorial": 152,
+      "illustration": 78,
       "comic": 21
     },
     "duplicatePrompts": 0
@@ -29,7 +29,7 @@
   "templates": {
     "recipes": 20,
     "normalized": 20,
-    "bytes": 52748,
+    "bytes": 52715,
     "mb": 0.05,
     "withCover": 0,
     "withInputs": 1,
@@ -45,11 +45,6 @@
     "duplicatePrompts": 0
   },
   "skipped": [
-    {
-      "id": 522,
-      "title": "儿童故事书手绘头像",
-      "reason": "character-copyright: 受版权保护的角色或系列 (\"gta\")"
-    },
     {
       "id": 515,
       "title": "Guadalajara 复古电影旅行海报",
@@ -96,11 +91,6 @@
       "reason": "the prompt is code, not a description"
     },
     {
-      "id": 385,
-      "title": "青岛啤酒灵感女装系列",
-      "reason": "character-copyright: 受版权保护的角色或系列 (\"gta\")"
-    },
-    {
       "id": 373,
       "title": "高端肉类海鲜品牌英雄图",
       "reason": "normalizeRecipe: a recipe may have at most 8 blanks; this one has 12"
@@ -116,8 +106,13 @@
       "reason": "the prompt has a broken brace placeholder"
     },
     {
+      "id": 343,
+      "title": "高定时尚杂志封面",
+      "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Louis Vuitton\")"
+    },
+    {
       "id": 339,
-      "title": "consumer-tech 风格自然科普海报",
+      "title": "tech 风格自然科普海报",
       "reason": "the prompt has a broken brace placeholder"
     },
     {
@@ -140,8 +135,13 @@
     },
     {
       "id": 308,
-      "title": "short-video platform 画面",
+      "title": "short-video platform画面",
       "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+    },
+    {
+      "id": 301,
+      "title": "终结者机器人淘宝详情页",
+      "reason": "character-copyright: 受版权保护的角色或系列 (\"终结者\")"
     },
     {
       "id": 289,
@@ -152,6 +152,11 @@
       "id": 287,
       "title": "不知火舞的小红书主页",
       "reason": "character-copyright: 受版权保护的角色或系列 (\"不知火舞\")"
+    },
+    {
+      "id": 276,
+      "title": "红绸幻化壮阔国潮羊城",
+      "reason": "same prompt as gi2-307"
     },
     {
       "id": 262,
@@ -240,15 +245,18 @@
     },
     {
       "id": 147,
-      "reason": "same prompt as case 148"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-148"
     },
     {
       "id": 146,
-      "reason": "same prompt as case 148"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-148"
     },
     {
       "id": 145,
-      "reason": "same prompt as case 148"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-148"
     },
     {
       "id": 114,
@@ -257,27 +265,33 @@
     },
     {
       "id": 108,
-      "reason": "same prompt as case 109"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-109"
     },
     {
       "id": 89,
-      "reason": "same prompt as case 90"
+      "title": "信息图可视化设计",
+      "reason": "same prompt as gi2-90"
     },
     {
       "id": 88,
-      "reason": "same prompt as case 90"
+      "title": "信息图可视化设计",
+      "reason": "same prompt as gi2-90"
     },
     {
       "id": 86,
-      "reason": "same prompt as case 87"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-87"
     },
     {
       "id": 85,
-      "reason": "same prompt as case 87"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-87"
     },
     {
       "id": 84,
-      "reason": "same prompt as case 87"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-87"
     },
     {
       "id": 80,
@@ -296,40 +310,43 @@
     },
     {
       "id": 76,
-      "reason": "same prompt as case 77"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-77"
     },
     {
       "id": 75,
-      "reason": "same prompt as case 77"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-77"
     },
     {
       "id": 74,
-      "reason": "same prompt as case 77"
+      "title": "关系图谱信息图",
+      "reason": "same prompt as gi2-77"
     },
     {
       "id": 68,
-      "reason": "same prompt as case 69"
+      "title": "信息图可视化设计",
+      "reason": "same prompt as gi2-69"
     },
     {
       "id": 48,
-      "reason": "same prompt as case 49"
+      "title": "直播界面设计图",
+      "reason": "same prompt as gi2-49"
     },
     {
       "id": 39,
-      "reason": "same prompt as case 40"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-40"
     },
     {
       "id": 38,
-      "reason": "same prompt as case 40"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-40"
     },
     {
       "id": 37,
-      "reason": "same prompt as case 40"
-    },
-    {
-      "id": 29,
-      "title": "电影感叙事场景图",
-      "reason": "person-real: 在世真实公众人物 (\"modi\")"
+      "title": "综合应用场景图",
+      "reason": "same prompt as gi2-40"
     },
     {
       "id": 24,
@@ -343,7 +360,8 @@
     },
     {
       "id": 19,
-      "reason": "same prompt as case 20"
+      "title": "信息图可视化设计",
+      "reason": "same prompt as gi2-20"
     },
     {
       "id": 16,
@@ -373,19 +391,50 @@
   ],
   "templateSkipped": [],
   "notes": {
+    "gi2-550": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-547": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-545": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-540": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-538": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-537": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-536": [
       "brand names became neutral descriptions"
     ],
     "gi2-535": [
       "brand names became neutral descriptions"
     ],
+    "gi2-534": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-532": [
-      "prompt truncated to the plugin limit"
+      "prompt truncated to the plugin limit",
+      "brand names became neutral descriptions"
+    ],
+    "gi2-529": [
+      "brand names became neutral descriptions"
     ],
     "gi2-524": [
       "brand names became neutral descriptions"
     ],
+    "gi2-523": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-512": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-509": [
       "brand names became neutral descriptions"
     ],
     "gi2-499": [
@@ -397,7 +446,13 @@
     "gi2-497": [
       "brand names became neutral descriptions"
     ],
+    "gi2-495": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-491": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-490": [
       "brand names became neutral descriptions"
     ],
     "gi2-489": [
@@ -406,16 +461,34 @@
     "gi2-487": [
       "brand names became neutral descriptions"
     ],
+    "gi2-483": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-481": [
       "brand names became neutral descriptions"
     ],
     "gi2-477": [
       "brand names became neutral descriptions"
     ],
+    "gi2-476": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-474": [
       "brand names became neutral descriptions"
     ],
+    "gi2-473": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-472": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-464": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-461": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-460": [
       "brand names became neutral descriptions"
     ],
     "gi2-455": [
@@ -427,16 +500,25 @@
     "gi2-453": [
       "brand names became neutral descriptions"
     ],
+    "gi2-450": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-445": [
       "brand names became neutral descriptions"
     ],
     "gi2-442": [
       "brand names became neutral descriptions"
     ],
+    "gi2-441": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-440": [
       "brand names became neutral descriptions"
     ],
     "gi2-439": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-438": [
       "brand names became neutral descriptions"
     ],
     "gi2-437": [
@@ -476,13 +558,25 @@
     "gi2-419": [
       "brand names became neutral descriptions"
     ],
+    "gi2-414": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-408": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-404": [
       "brand names became neutral descriptions"
     ],
     "gi2-403": [
       "brand names became neutral descriptions"
     ],
     "gi2-402": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-395": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-394": [
       "brand names became neutral descriptions"
     ],
     "gi2-388": [
@@ -506,6 +600,9 @@
     "gi2-371": [
       "brand names became neutral descriptions"
     ],
+    "gi2-370": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-367": [
       "brand names became neutral descriptions"
     ],
@@ -513,6 +610,12 @@
       "brand names became neutral descriptions"
     ],
     "gi2-364": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-359": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-344": [
       "brand names became neutral descriptions"
     ],
     "gi2-329": [
@@ -602,10 +705,6 @@
     "gi2-302": [
       "kept the Chinese half of a bilingual prompt"
     ],
-    "gi2-301": [
-      "kept the Chinese half of a bilingual prompt",
-      "brand names became neutral descriptions"
-    ],
     "gi2-300": [
       "kept the Chinese half of a bilingual prompt",
       "brand names became neutral descriptions"
@@ -674,9 +773,6 @@
       "kept the Chinese half of a bilingual prompt"
     ],
     "gi2-277": [
-      "kept the Chinese half of a bilingual prompt"
-    ],
-    "gi2-276": [
       "kept the Chinese half of a bilingual prompt"
     ],
     "gi2-275": [
@@ -981,7 +1077,31 @@
       "kept the English half of a bilingual prompt (the Chinese one was a one-liner)",
       "brand names became neutral descriptions"
     ],
+    "gi2-154": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-143": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-142": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-131": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-128": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-122": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-118": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-117": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-113": [
       "brand names became neutral descriptions"
     ],
     "gi2-111": [
@@ -996,6 +1116,9 @@
     "gi2-106": [
       "brand names became neutral descriptions"
     ],
+    "gi2-105": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-104": [
       "brand names became neutral descriptions"
     ],
@@ -1008,20 +1131,4447 @@
     "gi2-92": [
       "brand names became neutral descriptions"
     ],
+    "gi2-91": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-62": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-58": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-57": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-55": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-53": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-50": [
       "brand names became neutral descriptions"
     ],
     "gi2-49": [
       "brand names became neutral descriptions"
     ],
+    "gi2-46": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-45": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-42": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-41": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-36": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-35": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-30": [
       "brand names became neutral descriptions"
     ],
     "gi2-25": [
       "brand names became neutral descriptions"
     ],
+    "gi2-22": [
+      "brand names became neutral descriptions"
+    ],
+    "gi2-17": [
+      "brand names became neutral descriptions"
+    ],
     "gi2-2": [
       "brand names became neutral descriptions"
     ]
+  },
+  "sources": {
+    "cookbook": {
+      "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+      "file": "cookbook.json",
+      "recipes": 328,
+      "stats": {
+        "recipes": 328,
+        "normalized": 328,
+        "bytes": 1931815,
+        "mb": 1.84,
+        "withCover": 328,
+        "withInputs": 8,
+        "withSlots": 328,
+        "categories": {
+          "editorial": 214,
+          "illustration": 31,
+          "product": 48,
+          "photo": 35
+        },
+        "duplicatePrompts": 0
+      },
+      "skipped": [
+        {
+          "id": "vz-acid-lime-cutout-zine-poster-style",
+          "title": "Acid Lime Cutout Zine Poster Style",
+          "reason": "person-real: 在世真实公众人物 (\"Taylor Swift\")"
+        },
+        {
+          "id": "vz-chromatic-gesture-characters-par-2z71va",
+          "title": "Chromatic Gesture Characters Part36 Set02 — Inside Out",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Inside Out\")"
+        },
+        {
+          "id": "vz-cover-unit",
+          "title": "Cover Unit",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Gundam\")"
+        },
+        {
+          "id": "vz-crayon-catalog-doodle-poster-style",
+          "title": "Crayon Catalog Doodle Poster Style",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"IKEA\")"
+        },
+        {
+          "id": "vz-crimson-noir-newsprint-editorial-style",
+          "title": "Crimson Noir Newsprint Editorial",
+          "reason": "person-real: 在世真实公众人物 (\"Cillian Murphy\")"
+        },
+        {
+          "id": "vz-felt-motion-brand-campaign-set-02",
+          "title": "Felt Motion Brand Campaign — Set 02",
+          "reason": "same prompt as vz-felt-motion-brand-campaign"
+        },
+        {
+          "id": "vz-fisheye-desktop-zine",
+          "title": "Fisheye Desktop Zine",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Telegram\")"
+        },
+        {
+          "id": "vz-manga-dossier-blueprint-poster",
+          "title": "Manga Dossier Blueprint Poster",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"One Piece\")"
+        },
+        {
+          "id": "vz-monochrome-grid-sneaker-tech-spec",
+          "title": "Monochrome Grid Sneaker Tech Spec",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Puma\")"
+        },
+        {
+          "id": "vz-motorsport-technical-editorial",
+          "title": "Motorsport Technical Editorial",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Puma\")"
+        },
+        {
+          "id": "vz-paddock-pop",
+          "title": "Paddock Pop",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Mario\")"
+        },
+        {
+          "id": "vz-quiet-vector-operatives",
+          "title": "Quiet Vector Operatives",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Gundam\")"
+        },
+        {
+          "id": "vz-scarlet-ink-operative-dossiers",
+          "title": "Scarlet Ink Operative Dossiers",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Gundam\")"
+        },
+        {
+          "id": "vz-signal-rupture-dossier",
+          "title": "Signal Rupture Dossier",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Gundam\")"
+        },
+        {
+          "id": "vz-tourney-cover",
+          "title": "Tourney Cover",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"BMW\")"
+        },
+        {
+          "id": "vz-xerox-neon-editorial-collage-style",
+          "title": "Xerox Neon Editorial Collage",
+          "reason": "person-real: 在世真实公众人物 (\"Messi\")"
+        }
+      ],
+      "notes": {
+        "vz-acid-burst-motion-type": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-acid-jolt-photo-collage": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-acid-lime-3d-streetwear-type-pos-3r810k": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-acid-parallax": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-acid-phase-operatives": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-acid-serif-playground": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-acid-yellow-brush-comic-zine-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-acid-yellow-monument-punk-collage-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-amber-orbit-editorial": [
+          "baked 5 variables so the template fits 8 blanks"
+        ],
+        "vz-amber-ring-wearable-campaign": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-amber-scan-editorial": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-amber-scan-editorial-part-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-amber-scan-editorial-part-02-set-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-amber-scan-editorial-part-03": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-amber-scan-editorial-part-04": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-analog-sticker-diary-portrait-po-2l69ru": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-annotated-absence": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-azure-distorted-serif-anime-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-backseat-transit-doodle-letter-p-3v9bpg": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-black-cutout-food-card-ad-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-bubble-fisheye-action-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-chinese-perspective-type-ca-3mn1bm": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-halftone-ransom-zine-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-hud-macro-product-poster": [
+          "baked 5 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-blue-ink-riso-photo-collage-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-lime-kinetic-comic-type-pos-u79xj": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-photocopy-sticker-zine-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-blue-slab-photo-editorial-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-veil-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-veil-editorial-set-02": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-veil-editorial-set-03": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-blue-veil-editorial-set-04": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-blurred-speed-megatype": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-bold-anime-reaction-thumbnail-style": [
+          "baked 5 variables so the template fits 8 blanks"
+        ],
+        "vz-bold-black-type-fisheye-retail-p-vfc5i": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-bold-block-mascot-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-burnt-orange-halftone-hero-collage": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-candy-plastic-retro-desk-diorama-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-charcoal-volt-open-frame-photo-p-8pn4x": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-fisheye-orbit-pop-poster-style": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-03": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-04": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-05": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-06": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-07": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-08": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-09": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-10": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-11": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-12": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-13": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-14": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-15": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-16": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-17": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-18": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-19": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-20": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-21": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-22": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-23": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-24": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-25": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-26": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-27": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-par-3z9xqp": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-28": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-29": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-30": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-31": [
+          "prompt truncated to the plugin limit",
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-32": [
+          "prompt truncated to the plugin limit",
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-par-3408io": [
+          "prompt truncated to the plugin limit",
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-par-3408ip": [
+          "prompt truncated to the plugin limit",
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-33": [
+          "prompt truncated to the plugin limit",
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-par-uw6sm": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-34": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-chromatic-gesture-characters-part-35": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-gesture-characters-par-2z71vb": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-gesture-characters-par-2z71vc": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-02": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-03": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-04": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-05": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-06": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-07": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-08": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-halftone-haze-set-09": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-chromatic-impact-athlete": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-clean-triptych-travel-vlog-thumb-3ihmis": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cloud-carnival-3d-game-banner-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cobalt-lime-run-brand-board": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cobalt-megatype-roadside-travel--2970o7": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cobalt-pals": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-cobalt-pop-cutout-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cobalt-torn-didone-portrait-edit-dfn13": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cobalt-xerox-script-editorial-po-12cry2": [
+          "prompt truncated to the plugin limit",
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-color-pop-interlocked-marker-type": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-coral-window-megatype-motion-pos-1unt66": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cozy-bedroom-doodle-companion-sn-1tyfjf": [
+          "baked 5 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cream-curve-editorial": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cream-curve-editorial-set-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-cream-megatype-impact-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-cream-smoke-city-manga-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-crimson-grid-gloss-macro-tech-po-2152gb": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-crimson-ink-manga-dossier": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-crimson-vanishing-point-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cute-pet-pool-party-3d-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cyan-cream-barcode-sport-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cyan-grain-macro-megatype-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cyan-halftone-street-action": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-cyan-motion-echo-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-cyan-red-shockwave-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-dark-polaroid-social-card-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-duotone-step-window-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-dusk-cyan-layered-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-editorial-national-team-matchday-collage": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-editorial-photo-mask-wordstack": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-elastic-type-aperture": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-electric-blue-arcade-screenprint-3tlw4i": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-electric-blue-cutout-manga-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-electric-blue-liquid-frame-produ-37grhr": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-electric-blue-selection-fashion--pjg8v": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-electric-blue-silhouette-product-32s47r": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-electric-cobalt-motion-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-electric-gradient-lowpoly-editor-1jzod4": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-electric-yellow-cutout-megatype--43c8xw": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-emerald-splash-blockbuster-ad-po-3ko1sq": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-everyday-riso": [
+          "baked 6 variables so the template fits 8 blanks"
+        ],
+        "vz-everyday-riso-part-02": [
+          "baked 6 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-everyday-riso-part-03": [
+          "baked 6 variables so the template fits 8 blanks"
+        ],
+        "vz-everyday-riso-part-04": [
+          "baked 6 variables so the template fits 8 blanks"
+        ],
+        "vz-fantasy-scribble-mascot-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-felt-motion-brand-campaign": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-folded-diamond-perspective-type--1rtimv": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-folded-newspaper-product-ad-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-foreshortened-gradient-impact-ad-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-gilded-extrusion-athlete-type": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-glossy-retro-terminal-toy-3d-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-gothic-cat-doodle-photo-collage-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-grainy-envelope-flyer-collage": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-grainy-ui-polaroid-lookbook-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-gritty-mint-fisheye-newsstand-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-halftone-assemblage-metaphor-psa-2nzdlr": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-halftone-chroma-fragment-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-high-end-beverage-torn-paper-col-2akw1": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-hot-ink-comic-poster": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-hot-orange-doodle-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-hot-pink-manga-panel-action-cover-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-ice-cyan-megatype-action-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-impact-burst-halftone-comic-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-ink-body-manifesto": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-ink-orbit-club": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-jade-glyph-grocer-collage-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-jade-scarlet-panel-press": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-jagged-red-street-photo-event-po-32yvsf": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-k-pop-apocalypse-ransom-zine-style": [
+          "baked 1 variables so the template fits 8 blanks"
+        ],
+        "vz-kinetic-editorial-photo-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-kinetic-footwear-process": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-kinetic-geometric-doodle-cutouts": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-kinetic-luxury-street-fashion-co-3psh0x": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-kinetic-ribbon-megatype": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-kinetic-slice": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-kraft-interior-perspective-type": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-lime-blob-doodle-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-lime-loop-megatype-action-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-liquid-chrome-clearance-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-loose-scribble-riso-print-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-loudmouth-gig-ink-h3": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-luminous-atlas-bureau": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-luxury-perspective-checkerboard--3eif0d": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-market-brush-produce-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-memory-fragment-portrait": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-metro-doodle-snapshot-diary-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-minimal-grain-speedline-sports-poster": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-mint-bold-line-doodle-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-mint-cyber-gadget-festival-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-mint-low-angle-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-modular-current-print": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-mono-noir-type-portrait-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-mono-red-cutout-type-poster": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-monochrome-tech-grid-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-monochrome-xerox-sports-dossier": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-monumental-cutout-travel-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-monumental-editorial-set-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-monumental-editorial-set-03": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-monumental-sport-editorial": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-mountain-trail-monster-doodle-po-3iuufq": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-multi-color-beverage-splash-ad-s-1fj6pl": [
+          "baked 6 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-naive-marker-psa-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-naive-marker-quote-card-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-navy-crimson-halftone-character--1f58zm": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-cutout-type-clash-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-doodle-gallery-snapshot-style": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-fluid-cyber-diagnostic-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-kinetic-typographic-poster-style": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-lime-doodle-photo-collage-p-2c3nq1": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-liquid-interface-dossier-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-outdoor-diary-longform-coll-kzayb": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-plush-gadget-pop-3d-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-scribble-editorial-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-sky-fisheye-type-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-stadium-3d-hero-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-strip-low-angle-campaign": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-teal-crimson-manga-slice-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-neon-type-photo-scribble-poster": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-neon-yellow-doodle-market-banner-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-nocturne-luminous-folded-forms": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-nocturne-orbit-manga": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-noir-engraved-allegory-world-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-noir-type-wall-statue-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-oblique-interval": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-obsidian-signal-motion": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-olive-scribble-sports-poster-style": [
+          "baked 5 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-op-stripe-card-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-orange-brush-mascot-action-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-orange-type-street-editorial": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-oxblood-halftone-manifesto": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-paper-premiere": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-pastel-pulp-triptych-action-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-photo-illustration-overlay-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-pink-anime-f1-driver-dossier-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-pink-anime-motorcycle-spec-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-pink-anime-performance-car-spec--12c4yp": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-pixel-select-editorial-cover": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-pixel-weave-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-playful-3d-city-service-banner-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-playful-marker-grounding-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-playful-mascot-doodle-snapshot-style": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-plush-city-festival-mobile-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-plush-comic-toy-product-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-pop-bubble-letter-photo-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-portrait-as-terrain": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-primary-block-isometric-editoria-37piq8": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-prismatic-glass-animal-weekend-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-quiet-luxury-furniture-nameplate-2afw6v": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-red-black-manga-tabloid-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-red-monochrome-editorial-grid": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-red-perspective-type-canyon-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-red-studio-sneaker-nameplate-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-red-yellow-grunge-skate-cover-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-red-yellow-product-trophy-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-retro-future-chrome-portrait-dossier": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-retro-grossout-pop-cartoon": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-retro-pop-sticker-cutout": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-riot-ink-screenprint-collage": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-rough-animation-pet-sketch-story-3vnb2s": [
+          "baked 2 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-rough-ink-music-doodle-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-rough-marker-monster-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-roughhouse-pop-h3": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-salvage-body-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-salvage-signal-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-saturated-diagonal-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-scarlet-block-cutout-doodle-book-270el7": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-scarlet-cloth-marker-flyer-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-scarlet-court-photo-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-scarlet-diagonal-character": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-scarlet-megatype-action-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-scarlet-outline-monument": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-scarlet-pixel-megatype-product-p-1r1g8c": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-scarlet-shard-photo-type-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-school-grid-paper-cutout-poster": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sensory-footwear-lab": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-shaggy-burst-ransom-collage-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-signal-red-contour-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-signal-red-petal-profile-editorial-cover": [
+          "prompt truncated to the plugin limit",
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sky-blue-home-life-doodle-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-sky-blue-lucky-tag-doodle-poster-style": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-skyborne-woven-megasculpt-playgr-21ec1r": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-skyward-condensed-action": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-slice-signal-editorial": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-slice-signal-editorial-set-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-soft-analog-future-editorial-pos-2b1chl": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-soft-giants": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-split-ink-monumental-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-split-scan-editorial": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-split-scorched-editorial-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-subway-doodle-photo-hybrid-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-sulphur-shift": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-sun-faded-scenic-editorial-poster": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-sunburst-fisheye-bubble-type-pos-40d2io": [
+          "baked 5 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sunlit-architectural-fashion-editorial": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sunlit-coastal-product-blitz": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-sunlit-kinetic-block-type-photo--1fh63y": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sunlit-supermodel-nameplate-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-sunny-3d-avatar-campaign-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-sunny-toy-splash-social-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-surreal-fish-doodle-landmark-pho-42416a": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-surreal-megatype-dossier-collage": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-tangerine-type-helix-fisheye": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-teenage-skate-scribble-screenpri-4emol0": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-thread-bloom": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-tokyo-kawaii-travel-collage-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-toner-riot": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-tri-color-hardcut-portrait-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-turquoise-red-techno-manga-poster-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-urban-photo-ink-beast-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-urban-transit-doodle-diary-style": [
+          "baked 2 variables so the template fits 8 blanks"
+        ],
+        "vz-vector-atelier": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-vector-process-study": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-03": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-04": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-05": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-06": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-07": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-08": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-09": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-10": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-velocity-type-sport-part-11": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-vermilion-folk-screenprint-chara-np1iy": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-vermilion-jade-halftone": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-vermilion-marker-folk": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-vermilion-marker-folk-part-02": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-vermilion-photocopy-tension-editorial": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-violet-manga-character-dossier": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-warm-fisheye-product-impact-ad-style": [
+          "baked 5 variables so the template fits 8 blanks"
+        ],
+        "vz-white-halftone-megatype-fashion--14nkov": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-white-space-plush-interface-poster-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-y2k-fisheye-ui-scribble-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-y2k-grunge-hiphop-cutout-poster-style": [
+          "baked 1 variables so the template fits 8 blanks"
+        ],
+        "vz-y2k-mirror-ui-scribble-collage-style": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-y2k-streetwear-sticker-collage-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-yellow-black-manga-food-zine-ad-style": [
+          "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-yellow-graffiti-fisheye-manga-st-1eg6xz": [
+          "baked 4 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ]
+      }
+    },
+    "trending": {
+      "repo": "jau123/nanobanana-trending-prompts",
+      "file": "trending.json",
+      "recipes": 1286,
+      "stats": {
+        "recipes": 1286,
+        "normalized": 1286,
+        "bytes": 2738902,
+        "mb": 2.61,
+        "withCover": 1285,
+        "withInputs": 219,
+        "withSlots": 380,
+        "categories": {
+          "editorial": 160,
+          "illustration": 311,
+          "product": 204,
+          "photo": 611
+        },
+        "duplicatePrompts": 0
+      },
+      "skipped": [
+        {
+          "id": "jw-2027157212863631567",
+          "title": "inspired by a classic pokemon gameboy screenshot but it's…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"pokemon\")"
+        },
+        {
+          "id": "jw-2020895358126002197",
+          "title": "Lantern & Loom Act as a Social Media Art Director and…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Tesla\")"
+        },
+        {
+          "id": "jw-2009717451710509473",
+          "title": "UI & Graphic · prompt 328",
+          "reason": "same prompt as jw-2010070395974504565"
+        },
+        {
+          "id": "jw-2011441977447911691",
+          "title": "Hand drawn isometric schematic diagram of this",
+          "reason": "prompt too short after cleaning"
+        },
+        {
+          "id": "jw-2045580765136920938",
+          "title": "Lantern & Loom + a warm neutral tone Act as a Senior CGI…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"one piece\")"
+        },
+        {
+          "id": "jw-2012178722615329176",
+          "title": "A clean 3×3 storyboard grid with nine equal sized panels…",
+          "reason": "same prompt as jw-2013268963266904438"
+        },
+        {
+          "id": "jw-2027064868847689902",
+          "title": "You are an experienced UI designer embracing modern",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2039679180775063573",
+          "title": "Using the attached image",
+          "reason": "same prompt as gi2-475"
+        },
+        {
+          "id": "jw-2040806718523748627",
+          "title": "Lantern & Loom Act as a World-Class Editorial Designer…",
+          "reason": "same prompt as jw-2028115571724660920"
+        },
+        {
+          "id": "jw-2015676042460168488",
+          "title": "A high-fidelity, wide-angle interior shot captures a…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Doraemon\")"
+        },
+        {
+          "id": "jw-2038342534024544736",
+          "title": "Using the attached image",
+          "reason": "same prompt as gi2-475"
+        },
+        {
+          "id": "jw-2032557237437116521",
+          "title": "High-quality stylized 3D CGI Pixar-styl…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2016201701254951241",
+          "title": "Ana de Armas",
+          "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
+        },
+        {
+          "id": "jw-2045199443960439023",
+          "title": "Single, minimalist, and surreal image where a cloud is…",
+          "reason": "same prompt as jw-2032908105994961090"
+        },
+        {
+          "id": "jw-2012132360779923648",
+          "title": "High — Digital Composite / Graphic Design",
+          "reason": "person-real: 在世真实公众人物 (\"Elon Musk\")"
+        },
+        {
+          "id": "jw-2046231542817497392",
+          "title": "请根据the water cycle生成一张高质量竖版「科普百科图」",
+          "reason": "same prompt as gi2-222"
+        },
+        {
+          "id": "jw-2024375445345779759",
+          "title": "Technical infographic with a 45-degree isometric 3D…",
+          "reason": "same prompt as jw-2017928823497453789"
+        },
+        {
+          "id": "jw-2046037688969769346",
+          "title": "生成一张适合小红书发布的 3:4 竖版九宫格海报，整体为 3列 × 3行…",
+          "reason": "same prompt as gi2-235"
+        },
+        {
+          "id": "jw-2037168464801259602",
+          "title": "Low-angle fashion campaign photograph o…",
+          "reason": "same prompt as jw-2048748266293190833"
+        },
+        {
+          "id": "jw-2024088055896801484",
+          "title": "Create an exaggerated stylized 3D caric…",
+          "reason": "same prompt as jw-2032256273782358153"
+        },
+        {
+          "id": "jw-2033887066363502882",
+          "title": "An architectural blueprint of The Found…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2013550317347193242",
+          "title": "Photography · prompt 444",
+          "reason": "person-real: 在世真实公众人物 (\"Cristiano Ronaldo\")"
+        },
+        {
+          "id": "jw-2009362050888475052",
+          "title": "Moreau Act as a high-end sports graphic designer creating…",
+          "reason": "same prompt as jw-2008976966255337666"
+        },
+        {
+          "id": "jw-2039041297286053931",
+          "title": "Lantern & Loom + deep teal Act as a Senior CGI Artist and…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"one piece\")"
+        },
+        {
+          "id": "jw-2028111208054661231",
+          "title": "Infographic image of , combining a realistic photograph…",
+          "reason": "same prompt as jw-2013316513701216688"
+        },
+        {
+          "id": "jw-2010083845761314964",
+          "title": "3x3 Photo Collage / 9-Panel Grid",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2028747310759542860",
+          "title": "Super cute, hyper-realistic 3D render of a toddler girl…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2029518437496795172",
+          "title": "A Realistic First Person (Pov) Selfie Taken With An…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Tom And Jerry\")"
+        },
+        {
+          "id": "jw-2027140622252179959",
+          "title": "A hand-drawn treasure map on aged parchment",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2018389139826037141",
+          "title": "Ultra-realistic 8K full body portrait of",
+          "reason": "same prompt as jw-2011898760650170378"
+        },
+        {
+          "id": "jw-2040459414084170157",
+          "title": "Lantern & Loom | MADE SLOWLY | MADE SLOWLY | Order today…",
+          "reason": "same prompt as jw-2026316195977146728"
+        },
+        {
+          "id": "jw-2011148742913900843",
+          "title": "Before-and-after upper-body portrait photo of Sydney…",
+          "reason": "person-real: 在世真实公众人物 (\"Sydney Sweeney\")"
+        },
+        {
+          "id": "jw-2037732319348633909",
+          "title": "Ultra-realistic 4:5 vertical format ultra wide angle 13mm…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Bugs Bunny\")"
+        },
+        {
+          "id": "jw-2048714101850071422",
+          "title": "Illustration & 3D · prompt 48",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2017067361673896150",
+          "title": "Louis Vuitton Malletier — Luxury Leather Sneaker / Trainer",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Louis Vuitton\")"
+        },
+        {
+          "id": "jw-2038707148981432392",
+          "title": "Lantern & Loom + a warm",
+          "reason": "same prompt as jw-2038319037248114957"
+        },
+        {
+          "id": "jw-2013233539706233086",
+          "title": "Ultra-clean modern recipe infographic Showcase in a…",
+          "reason": "same prompt as jw-2016440109739237496"
+        },
+        {
+          "id": "jw-2028499516119453886",
+          "title": "A highly detailed, cinematic portrait of Tom Cruise",
+          "reason": "person-real: 在世真实公众人物 (\"Tom Cruise\")"
+        },
+        {
+          "id": "jw-2017847584115548498",
+          "title": "Ultra-wide-angle hyper-realistic top-do…",
+          "reason": "same prompt as jw-2017641664228085770"
+        },
+        {
+          "id": "jw-2016074622882742569",
+          "title": "a matte ceramic mug",
+          "reason": "same prompt as jw-2015423674061643925"
+        },
+        {
+          "id": "jw-2038346918406115788",
+          "title": "Infographic image of a weathered brass key · istic render of the object with technical annotation…",
+          "reason": "same prompt as jw-2041546763426009455"
+        },
+        {
+          "id": "jw-2010665188731785382",
+          "title": "a matte ceramic mug",
+          "reason": "same prompt as jw-2041516871133122581"
+        },
+        {
+          "id": "jw-2045938770906657274",
+          "title": "Act as a Senior Editorial Designer and Typographer",
+          "reason": "same prompt as jw-2027798913516761522"
+        },
+        {
+          "id": "jw-2031334187689718167",
+          "title": "Madelyn Cline with long blonde hair, looking at the camera",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2046603938485637446",
+          "title": "生成完整高端的品牌运营图 ，产品是老干妈和星巴克的联名款：老干妈美式，中间是主图，下面放一些联名的设计，包装袋、杯套…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"老干妈\")"
+        },
+        {
+          "id": "jw-2012263633636508040",
+          "title": "a woman in her early thirties",
+          "reason": "same prompt as jw-2009625733933736157"
+        },
+        {
+          "id": "jw-2008190630317764651",
+          "title": "Infographic image of , combining a real photograph of the…",
+          "reason": "same prompt as jw-2007523056822939698"
+        },
+        {
+          "id": "jw-2032817549813969039",
+          "title": "A young blonde Hollywood actress",
+          "reason": "person-real: 在世真实公众人物 (\"Sydney Sweeney\")"
+        },
+        {
+          "id": "jw-2040157426775724206",
+          "title": "Act as a Senior Vector Graphic Designer specializing in…",
+          "reason": "same prompt as jw-2040769988466733167"
+        },
+        {
+          "id": "jw-2027082459893145913",
+          "title": "playstation 1 game case with a movie tie-in game that…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"playstation\")"
+        },
+        {
+          "id": "jw-2015862641311219772",
+          "title": "Act as a Creative Director and Still Life Photographer…",
+          "reason": "same prompt as jw-2015869121058030001"
+        },
+        {
+          "id": "jw-2031795709243019280",
+          "title": "Create a branded technical infographic …",
+          "reason": "same prompt as jw-2017669983916982605"
+        },
+        {
+          "id": "jw-2034967465487163740",
+          "title": "Ultra-detailed stylized 3D portrait using the provided…",
+          "reason": "person-real: 在世真实公众人物 (\"lebron james\")"
+        },
+        {
+          "id": "jw-2028451530198642753",
+          "title": "Create a hyper-realistic exploded verti…",
+          "reason": "same prompt as jw-2010305720764551520"
+        },
+        {
+          "id": "jw-2007634587166630152",
+          "title": "The scene is lit by warm golden hour sunlight",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2020546668295524791",
+          "title": "A weathered plain neutral object map spread across raw…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2045196602306933060",
+          "title": "Present a clear, 45° top-down isometric miniature 3D · scene of the iconic scene from",
+          "reason": "same prompt as jw-2012133550817173583"
+        },
+        {
+          "id": "jw-2008526541932655097",
+          "title": "A dreamy, cinematic 3D animated girl with big expressive…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"disney\")"
+        },
+        {
+          "id": "jw-2026654389398896958",
+          "title": "A man smiling and posing with his arms crossed",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Rolex\")"
+        },
+        {
+          "id": "jw-2018935306473590938",
+          "title": "Split composition image",
+          "reason": "same prompt as jw-2018029876356239823"
+        },
+        {
+          "id": "jw-2011249682153132335",
+          "title": "Cinematic street photography capturing …",
+          "reason": "same prompt as jw-2011477148935340157"
+        },
+        {
+          "id": "jw-2017312815728488851",
+          "title": ": A high-end, glossy concept art magazine editorial…",
+          "reason": "same prompt as jw-2017345945025822871"
+        },
+        {
+          "id": "jw-2028068337427603741",
+          "title": "Lantern & Loom Act as a Senior Editorial Designer and…",
+          "reason": "same prompt as jw-2027798913516761522"
+        },
+        {
+          "id": "jw-2021903910617915795",
+          "title": "Editorial 3x3 photo grid in a clean soft beige studio…",
+          "reason": "same prompt as jw-2020188222287229390"
+        },
+        {
+          "id": "jw-2015437854206529710",
+          "title": "Multi-image product collage poster featuring beige/tan…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Crocs\")"
+        },
+        {
+          "id": "jw-2009630448499167474",
+          "title": "Photography · prompt 875",
+          "reason": "a rewritten brand name is spliced twice in a row"
+        },
+        {
+          "id": "jw-2043581294777713094",
+          "title": "Convert to hyper-realistic 3D CGI collectible figurine…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Midjourney\")"
+        },
+        {
+          "id": "jw-2012714937089749208",
+          "title": "A cinematic, ultra-realistic advertising shot of a man · — spices, ingredients, atmosphere",
+          "reason": "same prompt as jw-2012780826715619644"
+        },
+        {
+          "id": "jw-2012985517139255644",
+          "title": "Ultra-clean modern recipe infographic",
+          "reason": "same prompt as jw-2016440109739237496"
+        },
+        {
+          "id": "jw-2019980950067900809",
+          "title": "Hyper-realistic food photography, ultra high-definition",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2004935778183590081",
+          "title": "soft sunrise light cutting through fog",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2040075769448214791",
+          "title": "A flat-lay collection of exactly 9",
+          "reason": "same prompt as jw-2040134478203416799"
+        },
+        {
+          "id": "jw-2025163854469341484",
+          "title": "The soft touch",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2047277688075739605",
+          "title": "A high-resolution, photorealistic 3D action RPG mobile…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Doraemon\")"
+        },
+        {
+          "id": "jw-2020152101528301587",
+          "title": "Photography · prompt 975",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2033551007062409422",
+          "title": "High-quality stylized 3D CGI Pixar-styl · ree most iconic and recognizable cultural figures from…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2022587678328525084",
+          "title": "High — Studio Photography",
+          "reason": "the prompt is code, not a description"
+        },
+        {
+          "id": "jw-2025388456470610002",
+          "title": "A professional high-end graphic design …",
+          "reason": "same prompt as jw-2024563588602429812"
+        },
+        {
+          "id": "jw-2018776000532717836",
+          "title": "a plain neutral object",
+          "reason": "person-real: 在世真实公众人物 (\"Michael Jordan\")"
+        },
+        {
+          "id": "jw-2028636305803051268",
+          "title": "Ultra-realistic product photography of a chilled blue…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Mario\")"
+        },
+        {
+          "id": "jw-2007449939169693886",
+          "title": "Create an ultra-realistic sky scene whe…",
+          "reason": "same prompt as jw-2038319421626753301"
+        },
+        {
+          "id": "jw-2034557489258078352",
+          "title": "Illustration & 3D · prompt 1041",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2027042348207599633",
+          "title": "Technical infographic of a weathered brass key with a…",
+          "reason": "same prompt as jw-2017928823497453789"
+        },
+        {
+          "id": "jw-2031893220314202619",
+          "title": "Use a user-uploaded image as the source and convert the…",
+          "reason": "same prompt as jw-2020837883549298730"
+        },
+        {
+          "id": "jw-2038263197925253176",
+          "title": "Cinematic 8k hyper-realistic close-up shot",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Bugs Bunny\")"
+        },
+        {
+          "id": "jw-2033569344890802668",
+          "title": "High-quality stylized 3D CGI big-head cartoon render of…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Harry Potter\")"
+        },
+        {
+          "id": "jw-2035781019404472471",
+          "title": "Pixar/Disney 3D CGI animated movie poster",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2045744531686166878",
+          "title": "新中式极简风格高端城市海报，9:16竖版构图，以广州为核心主题，画面中心为抽象几何化的广州塔，造型简洁但具有辨识度，…",
+          "reason": "same prompt as gi2-230"
+        },
+        {
+          "id": "jw-2037508886639366409",
+          "title": "A hand-painted isometric bird’s-eye vie…",
+          "reason": "same prompt as jw-2006361629651603477"
+        },
+        {
+          "id": "jw-2032973567760232717",
+          "title": "A cute stylized 3D collectible figurine inspired by…",
+          "reason": "person-real: 在世真实公众人物 (\"Cristiano Ronaldo\")"
+        },
+        {
+          "id": "jw-2009203433325432953",
+          "title": "High-end editorial product shot of a custom The North…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"pokemon\")"
+        },
+        {
+          "id": "jw-2034647395884212556",
+          "title": "minimal studio shot on pure white",
+          "reason": "same prompt as jw-2034640645877321998"
+        },
+        {
+          "id": "jw-2029206984353087823",
+          "title": "Generates a clean",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"STRANGER THINGS\")"
+        },
+        {
+          "id": "jw-2017687421509406831",
+          "title": "UPLOADED_IMAGE — Use the uploaded image as the exact…",
+          "reason": "same prompt as jw-2017550187363750190"
+        },
+        {
+          "id": "jw-2015763679178792978",
+          "title": "Present a clear, 45° top-down isometric miniature 3D · scene of ’s signature dish: , with soft refined textures",
+          "reason": "same prompt as jw-2015771756812963853"
+        },
+        {
+          "id": "jw-2010264538562867271",
+          "title": "Illustration & 3D · prompt 1175",
+          "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
+        },
+        {
+          "id": "jw-2034216567253373196",
+          "title": "An architectural blueprint of The Found…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2009136276772147276",
+          "title": "Candid, slightly harsh evening lighting",
+          "reason": "person-real: 在世真实公众人物 (\"Trump\")"
+        },
+        {
+          "id": "jw-2040971582303318487",
+          "title": "A highly detailed 3D caricature of a cheerful man with an…",
+          "reason": "same prompt as jw-2029363366192660526"
+        },
+        {
+          "id": "jw-2037231299484676544",
+          "title": "Transform this movie poster into a child’s crayon drawing…",
+          "reason": "same prompt as jw-2036867472918286551"
+        },
+        {
+          "id": "jw-2029508809971118124",
+          "title": "Naked-eye 3D, cinematic, polished but not uncanny",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Zootopia\")"
+        },
+        {
+          "id": "jw-2032770762525065405",
+          "title": "Cinematic mirror selfie scene inspired by a retro 80s…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Stranger Things\")"
+        },
+        {
+          "id": "jw-2013325907843219831",
+          "title": "a plain neutral object",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Crocs\")"
+        },
+        {
+          "id": "jw-2037967998565089736",
+          "title": "Lantern & Loom + a matte ceramic mug Act as a Senior…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Louis Vuitton\")"
+        },
+        {
+          "id": "jw-2030315357651845379",
+          "title": "A high-quality realistic photograph of Ana de Armas with…",
+          "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
+        },
+        {
+          "id": "jw-2017162200230797327",
+          "title": "A cinematic flash-photography shot viewed through a…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2038836626906902918",
+          "title": "Optimus Prime Toy Assembly Workshop",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Transformers\")"
+        },
+        {
+          "id": "jw-2017516657623875632",
+          "title": "Ultra-realistic creative advertising scene showing a…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"McDonald\")"
+        },
+        {
+          "id": "jw-2011072648303018074",
+          "title": "A colossal woman standing in a city street",
+          "reason": "person-real: 在世真实公众人物 (\"Taylor Swift\")"
+        },
+        {
+          "id": "jw-2047996860112249119",
+          "title": "Full-body fashion editorial shot of a confident young…",
+          "reason": "same prompt as jw-2047991391763243032"
+        },
+        {
+          "id": "jw-2011081163109236916",
+          "title": "USE UPLOADED PHOTO AS REFERENCE HOGWARTS-STYLE PHOTOSHOOT…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"HOGWARTS\")"
+        },
+        {
+          "id": "jw-2047172163313222013",
+          "title": "Premium presentation-style campaign board for MVMT’s…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Facebook\")"
+        },
+        {
+          "id": "jw-2011729859572351448",
+          "title": "a matte ceramic mug",
+          "reason": "same prompt as jw-2011439171760767441"
+        },
+        {
+          "id": "jw-2009167827262193907",
+          "title": "Donald Trump and Sabrina Carpenter Nano",
+          "reason": "person-real: 在世真实公众人物 (\"Trump\")"
+        },
+        {
+          "id": "jw-2016380202927206785",
+          "title": "A full-body 3D stylized cartoon boy",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "jw-2007809144397648042",
+          "title": "Infographic image of the old tram bridge · Style: blueprint aesthetic with white line drawings on…",
+          "reason": "same prompt as jw-2007523056822939698"
+        },
+        {
+          "id": "jw-2011438655123103772",
+          "title": "terminator (Or any movie/book/anime) <instructions>…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"terminator\")"
+        },
+        {
+          "id": "jw-2011176114644009188",
+          "title": "POV: You’re having a casual floor hang with the…",
+          "reason": "person-real: 在世真实公众人物 (\"Sydney Sweeney\")"
+        },
+        {
+          "id": "jw-2011422517156860056",
+          "title": "massive giant inflatable WhatsApp logo floating in the…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"WhatsApp\")"
+        },
+        {
+          "id": "jw-2017469861811859752",
+          "title": "8K Ultra-Realistic Promotional High contrast…",
+          "reason": "person-real: 在世真实公众人物 (\"Elon Musk\")"
+        },
+        {
+          "id": "jw-2011780502546759715",
+          "title": "Young Asian couple, cool/edgy fashion models",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2011688509665657263",
+          "title": "Ultra-realistic macro scene depicting t…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2047204364499276110",
+          "title": "帮我生成 特斯拉 主要零部件 细节全图，周围 也加上 各模块细节图",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"特斯拉\")"
+        },
+        {
+          "id": "jw-2011300896186253645",
+          "title": "Macro food photography of a crispy martabak telur tearing · Macro food photography of a crispy",
+          "reason": "same prompt as jw-2009937038670540843"
+        },
+        {
+          "id": "jw-2011398486152061051",
+          "title": "A hyper-realistic, ultra-detailed 8K cinematic photograph · a 35mm lens, medium-wide shot, set inside a realistic",
+          "reason": "person-real: 在世真实公众人物 (\"Cristiano Ronaldo\")"
+        },
+        {
+          "id": "jw-2011379631740633191",
+          "title": "Photography · prompt 1373",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2011329615814607139",
+          "title": "A hyper-realistic cinematic scene of a woman carefully…",
+          "reason": "person-real: 在世真实公众人物 (\"Cristiano Ronaldo\")"
+        },
+        {
+          "id": "jw-2046881068578689257",
+          "title": "Eye-level straight-on view",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Pikachu\")"
+        },
+        {
+          "id": "jw-2048961908238070178",
+          "title": "Character promotional poster for “”",
+          "reason": "prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)"
+        },
+        {
+          "id": "jw-2011438269712507284",
+          "title": "Ana de Armas Sydney Sweeney Picture",
+          "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
+        },
+        {
+          "id": "jw-2001987275119538341",
+          "title": "Photography · prompt 265",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2012160964142190862",
+          "title": "Cinematic street photography capturing a moment in motion…",
+          "reason": "same prompt as jw-2011477148935340157"
+        },
+        {
+          "id": "jw-2009265431119646925",
+          "title": "Photography · prompt 1401",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2008988591800877159",
+          "title": "A 3 a woman in her",
+          "reason": "same prompt as jw-2009225482382762410"
+        },
+        {
+          "id": "jw-2011709638652097021",
+          "title": "Ultra Photorealistic, High-End Street Style Photography",
+          "reason": "same prompt as jw-2011692205925159084"
+        },
+        {
+          "id": "jw-2009333419218554971",
+          "title": "Which pose do you like more",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2043013709615022434",
+          "title": "Food & Drink · prompt 1412",
+          "reason": "the prompt is code, not a description"
+        },
+        {
+          "id": "jw-2048798194348515567",
+          "title": "你是一个高端东方情绪视觉生成系统， 目标：将「情绪名称」：名称转译为具有哲思与共鸣的东方视觉海报，…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2012020162195857782",
+          "title": "Cinematic, ultra-realistic scene depicting Venezuelan…",
+          "reason": "person-real: 在世真实公众人物 (\"Trump\")"
+        },
+        {
+          "id": "jw-2011034968127057975",
+          "title": "sydney_sweeney_ae_campaign_collage jpg",
+          "reason": "person-real: 在世真实公众人物 (\"Sydney Sweeney\")"
+        },
+        {
+          "id": "jw-2008543000750948734",
+          "title": "an AI assistant Nano Banana Pro Prompt",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2033954262372237406",
+          "title": "You are a world class creative director · brands Your task is to create a bold, visually explosive",
+          "reason": "same prompt as jw-2034302036695547963"
+        },
+        {
+          "id": "jw-2011431932622668165",
+          "title": "When pop aesthetics meet confidence… this is the vibe 💗📺…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2011092169608872101",
+          "title": "Good Night X Fam ♥️ ☆ Sexy & Hot Virgin Young Lady in own…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2009326322594795979",
+          "title": "the only thing i need to become a black swan is the nano…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2011264537450987944",
+          "title": "an AI assistant Nano Banana Pro 3",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2009053185311203377",
+          "title": "Illustration & 3D · prompt 1429",
+          "reason": "the prompt is code, not a description"
+        },
+        {
+          "id": "jw-2012337157617455596",
+          "title": "Instagram shot — waist-up photograph",
+          "reason": "person-real: 在世真实公众人物 (\"Sydney Sweeney\")"
+        },
+        {
+          "id": "jw-2011643251678462424",
+          "title": "Red futuristic sport motorcycle POV pe…",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "jw-2009625504597561668",
+          "title": "Gemini Nano Banana Pro Prompt",
+          "reason": "person-real: 在世真实公众人物 (\"Elon Musk\")"
+        },
+        {
+          "id": "jw-2047273916406677721",
+          "title": "Clean, high-quality McDonald’s advertisement",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"McDonald\")"
+        },
+        {
+          "id": "jw-2011716046915584445",
+          "title": "Good Afternoon X Fam ♥️ Ana",
+          "reason": "person-real: 在世真实公众人物 (\"Ana de Armas\")"
+        },
+        {
+          "id": "jw-2047419255931748377",
+          "title": "3×3 grid in 3:4 aspect ratio for a high-end commercial…",
+          "reason": "same prompt as jw-2015634929066070042"
+        },
+        {
+          "id": "jw-2041196287077597676",
+          "title": "Murphy magazine fashion editorial photograph",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Louis Vuitton\")"
+        },
+        {
+          "id": "jw-2041150657659384180",
+          "title": "3×3 grid in 3:4 aspect ratio for a high-end commercial…",
+          "reason": "same prompt as jw-2015634929066070042"
+        },
+        {
+          "id": "jw-2048802776419799152",
+          "title": "Act as a Social Media Art Director and Digital Collage…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Tesla\")"
+        },
+        {
+          "id": "jw-2042593441150837246",
+          "title": "<instruction> 1 Inference Engine ( Input A is a…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Batman\")"
+        },
+        {
+          "id": "jw-2049019141093528045",
+          "title": "45 LAKH KEY HIGHLIGHTS = 12,500 KM • 1st OWNER • PETROL •…",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"WhatsApp\")"
+        },
+        {
+          "id": "jw-2041238850962382939",
+          "title": "Lantern & Loom A hyperrealistic editorial photo of a…",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"inside out\")"
+        },
+        {
+          "id": "jw-2047423024068952489",
+          "title": "16:9 horizontal bento-grid brand collage in a polished…",
+          "reason": "same prompt as jw-2047420285817929961"
+        }
+      ],
+      "notes": {
+        "jw-2043027627640799569": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021300975248736723": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043381172646920237": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026316195977146728": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017865644365255078": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017420332458774791": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048748266293190833": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020856678351065532": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008486850378293427": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015451528929464593": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029142137015812314": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043284009116160473": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021205279933857921": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008421241091154115": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010070395974504565": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009204329236828239": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029294271879168502": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048360321379701233": [
+          "baked 4 extra blanks so the template fits 8"
+        ],
+        "jw-2008782401510494539": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011994819124752631": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016237325639155913": [
+          "baked 2 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2044829425464656123": [
+          "prompt truncated to the plugin limit",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016070222038602112": [
+          "prompt truncated to the plugin limit",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024563588602429812": [
+          "baked 3 extra blanks so the template fits 8"
+        ],
+        "jw-2028390369902174550": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034263750539411550": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040757362382798888": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012264344998838279": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015679962573889621": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010784341975318837": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2045009725218226475": [
+          "baked 1 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025686032700805436": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013295220440654142": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016189962090381695": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038617381388583283": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040745533858574471": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010681577987055947": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026867752376418613": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2035793669911896120": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009157208240755151": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012437899955097836": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047986905896427670": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027470188644626803": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011762827866845208": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043748561729302884": [
+          "prompt truncated to the plugin limit"
+        ],
+        "jw-2009458579305267681": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029730855908954544": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022179786580537521": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028853502358003808": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017190762346078697": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010381897730339152": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010615081491677185": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009887009591226787": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032126653309030481": [
+          "baked 9 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021810779348140286": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015869121058030001": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008113093117894773": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008818683234361811": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019618076246090053": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009834337043394622": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2035390729527378146": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009163133810823368": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027393294469128313": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046151898621993364": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012888202760384949": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027745604600811970": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011378277001363610": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028309848429846690": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013269718572965934": [
+          "baked 3 extra blanks so the template fits 8"
+        ],
+        "jw-2011453125685608456": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020480621026705858": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2022199501168038032": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009580453083201822": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009941784965853278": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008687707946709129": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026703924888219706": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033917202567446610": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015630390887895118": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2037605625463550080": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021058505885745401": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009214441083019511": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024758790038442001": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011261271946187209": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022396003425702301": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027040971016351786": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019788303214776494": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020367995131105685": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019404118486389234": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2006679801256656925": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019779947020026325": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020837883549298730": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012224276900851827": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038319037248114957": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008484790287430022": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031169815927468186": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011444759605510287": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009937038670540843": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008809931550716249": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016154222765527482": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2005541752187273292": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011374713780457546": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011729938991497671": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013189624848633963": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010210489813680211": [
+          "baked 13 extra blanks so the template fits 8"
+        ],
+        "jw-2011108316882014431": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024450766874751356": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013525972524712055": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011768378969481414": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021057289785053348": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026374679276216569": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040691670384366063": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007190982408974659": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033543326444720272": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020094371107074147": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010312584059351261": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011801545843605846": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010421791613919416": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027814444437307602": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046460259817210284": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032819091485110500": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036806218988315056": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046717569013293231": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018681442151084258": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009519057717088345": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019833999154376925": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009462964206882926": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040769988466733167": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039682237751509053": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048725842096976020": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009692941011571059": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009861254341333164": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011356173572902941": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009446363331973461": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008420516919468535": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012152968796049803": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018252656574185981": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019701962959372771": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011708873418424581": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036519680291049494": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008379371405668478": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028623800313798810": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027644159285465175": [
+          "baked 1 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036461032651235759": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027114611636572306": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019069034365698163": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017981012614009229": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039340995322446177": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011621455558221930": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2016131317759672439": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016087583999361297": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018525109041135790": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031362125055369376": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016150891678912784": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029563852136849515": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024533642555371878": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016366007871475787": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029006238101680432": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012291576119312710": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011170447434649774": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028508328859750704": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008374617979973865": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2044511721205993480": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011692205925159084": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008359111650312559": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033892204645912843": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012353813425144239": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018707915008618763": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010269361190371754": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022753970704286181": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2001003144566681621": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030670376104087834": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013552127705260441": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029228739192865157": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025013736139096574": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010681413562155183": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2037141030047215944": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039602803220591004": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013448656767328610": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011283991870259558": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008895041025052815": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031741057105526932": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019431396885070327": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015953469547675874": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022690823062884582": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011798504482738365": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010981812609434034": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010225997463834883": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011751906318958830": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028650885472203209": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022733333218955487": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012780826715619644": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2002751900337275167": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2042058511937679439": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022540091244036192": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011444163863048380": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011878056755966363": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011094013101695427": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007661583246471621": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041366570149265865": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026846972351852719": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010290781819695350": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046265195434070061": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020051579710374133": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027122256426521040": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018312144358703594": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016340217146507313": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040991383008199123": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018556431100993733": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2039404183250522151": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019630789474861400": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024420826016338208": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016421696299991337": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009947657905811727": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008470156146860416": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009183590035411178": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2003730339542499635": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029935139044671622": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019847469165896077": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026450660540010760": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018989160699502958": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015354198670606808": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009073223758238007": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018899983752380850": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033136123342401904": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022616495097024777": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018178058868732010": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040835609850474571": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024838490785984655": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017345945025822871": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017128891568312769": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028296737006170536": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011801500541206983": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2018704062582297014": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008770294253842780": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009430294286553161": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008765662488059907": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019418461869650379": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015332757862514985": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016245336948244946": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029294395384574292": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038678161873838496": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025148839301091523": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018524475306938771": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2003650158064730620": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017552798297297339": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026929094164885863": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015659177843265781": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025283986860253292": [
+          "baked 1 extra blanks so the template fits 8"
+        ],
+        "jw-2048076798798217594": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015795776363081772": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031377580612542472": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018611988553752643": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2045830975318610408": [
+          "baked 3 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030089473577693629": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015486383713116644": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012364198672547950": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011509897175724329": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008455129624965416": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038543008556015633": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017793115147444527": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017166130746675620": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007635164718084527": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028489707311464765": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018964408417018277": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2003500034239938642": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033341324305608968": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011598044152938767": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008519233072931237": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021588784895406168": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2009339340418371647": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008199272785928409": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048018776785064328": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039709119150702727": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025391098437529837": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021190087657353591": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020332873736196341": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047227731839184901": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025093067787960824": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017231845545689130": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036605650353180709": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029237065783873715": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009900632527036785": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041451587403399395": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011830747439481225": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018214780935549253": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019457811370164329": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011097903599927573": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2004986136335110526": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030062558372319415": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013597392902246904": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017678718882476378": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010663134743368058": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009813602660712485": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029710685727592859": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2023686368162181501": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040304148516651431": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2044605023557222629": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027421733666586809": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025363555584016837": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019001264416362931": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2014990545345810674": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010403834699685983": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021984673216209395": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016146144590541290": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015284406307692759": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015428737005912073": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009646846830874963": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028810677301788892": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011387267282276607": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022353962385744076": [
+          "baked 2 extra blanks so the template fits 8"
+        ],
+        "jw-2011823507932659844": [
+          "dropped a dead cover (images.meigen.ai returns 404)",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018348054789640565": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2044483455094845909": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029149670061064470": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025153830552494523": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018566445031137556": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011028969332805684": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008777683455656087": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013602849658429459": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010578685070582235": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009891192524419457": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033403443269030215": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031735211772317828": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015977087161794591": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012019416884789443": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009220608026939630": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021553869168550103": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020531946108158457": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020737033669324969": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013512902716858758": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010411888434417944": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008370131815342380": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2035111136958587304": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020329970497999135": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018276369353015519": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017200760631828679": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009832919603311045": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009236662149316854": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2008912370551357865": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012343238472892738": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011035560593309925": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008944996091564518": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048088005836173316": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021291111633858589": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017483949271085191": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013495788824117576": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010410887257923690": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2037633578519965864": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034898321639121310": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022288144545259558": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008272089682199025": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040303034115477755": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025388911451848929": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2021382862193426822": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033147596727001224": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029369297030807801": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019796977299681757": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013660094664446322": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2001888275724984383": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041739710490726845": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031417651390722459": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029817553288319295": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2025495088668008917": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016357678680039438": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015380025365938616": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008361785322336674": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040040156066140196": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038114762945655072": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013211205268312521": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011785693056679970": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038525426084323378": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2024794186906759514": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029064691482542266": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011789728421671033": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011768680279834631": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028836648398778447": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011038954896965955": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2015806433556832401": [
+          "baked 12 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030802157679878498": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2044373789107163308": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039795053237858362": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027171001486967062": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2023762122853986641": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2022679468666687588": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015757888283652351": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2036128381763461566": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029107310187237797": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2042270514501312771": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016088856077205937": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012060251231822295": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047631839406297325": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026649286772179445": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010667809014264132": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039599784173195358": [
+          "baked 1 extra blanks so the template fits 8"
+        ],
+        "jw-2029567508244750343": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029072361669181640": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024104039827578910": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015623609533026575": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040674336605114412": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031053123196694930": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2006986719590248769": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048599189681291673": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2037393068538679624": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034672885021675997": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019797008110825959": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015256585984176226": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008453808968659330": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007161169468108902": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033797895640535404": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028261430064185366": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008794302630309945": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048643867222962518": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036909125347553519": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008745209547669542": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018906863266345105": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030236225815416875": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2006946255709340062": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2042541082580521244": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015866705197580703": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008843805487686111": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043539455131459957": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032985380723527761": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012051946979667992": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011282431744336078": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009817289349312613": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009591285406208118": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020728313006936161": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012027041580007890": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011506876928966716": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038433331944292723": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026812324082782705": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034800521538621542": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027738988673700214": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2023035676791603643": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018710563371749624": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011438513569337757": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011340606975721923": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032618498460102987": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028956048531288229": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024111444334407809": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016534463459832095": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048615041566449922": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033747149994045758": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2033772942799343930": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011978683230347749": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010626509690831267": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2023256749310988332": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2019648173652996217": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008852020002979937": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2004219626897465419": [
+          "baked 13 extra blanks so the template fits 8",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041191823180181722": [
+          "prompt truncated to the plugin limit"
+        ],
+        "jw-2012978382812635204": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048748484011204693": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028878781612798040": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026976077072183696": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012419840657793073": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011629245949493378": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041733251992293735": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039615557272494205": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011444902408671530": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2020693181730598932": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016049616807198778": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009911679728206114": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043020207447310430": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041359077423419632": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018525091420934651": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041366564516368436": [
+          "baked 10 extra blanks so the template fits 8"
+        ],
+        "jw-2029237707386568814": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040646451425063037": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032542713170838002": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028673990672216202": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011268158855000473": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028065588048810491": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2028279420419752307": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027380851030262216": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010724643737686242": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046025895941750868": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029815700160971067": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027140890247246017": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031462324821741847": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029204838945570982": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2024545041193324550": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017795656379994165": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033349315763323051": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039732389979607055": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036433262583628096": [
+          "prompt truncated to the plugin limit",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029268041628823967": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026182718435066073": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011519692666470461": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2045689019007426749": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032434291645497698": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031731136385421407": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2026285999660397026": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011420581695242358": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009260113295757750": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2037877301455569247": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033019623004844148": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030575120520237388": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011829870893125708": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009106573634011487": [
+          "prompt truncated to the plugin limit",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008846206227632397": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007904078274445709": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2005820511801254047": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030675663095820332": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011845501357064442": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2043150084452577752": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040831603199672577": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031256944900714553": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008773580893679871": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2038224276835471420": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029194313784016901": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015263403393355980": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009855866582003777": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033996156225917017": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039777786639126806": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034418908506296520": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030972409637982607": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011117557391225023": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032026944481739045": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030443205599404475": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012376668028219639": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008872906911314231": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046480096471765192": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041332501051036082": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011273105541644683": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039904399993225374": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016530202692571465": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047935217231663186": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040029384518901953": [
+          "removed a link"
+        ],
+        "jw-2017858648693780480": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011274988700205370": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2039903864074510712": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2036365607827099705": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2033344471086289107": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2031369659350679749": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2027773020442599659": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017803404022583659": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012004517638750448": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008178703705297280": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2040639446044102992": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2030986112878235810": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048726962001379515": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017460732938621180": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011735232366416223": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009915869489504532": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008902313898033412": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010175109013877160": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048779320966230339": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017213008729244087": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048641686994407474": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047170094716051776": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016161656712396957": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012349152684896291": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008388128961389047": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016448117617602890": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010733004423918031": [
+          "baked 1 extra blanks so the template fits 8"
+        ],
+        "jw-2011107308823331127": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2004950904152506497": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012957106433818777": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048828286466134200": [
+          "prompt truncated to the plugin limit"
+        ],
+        "jw-2047890555250610457": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009878072565346585": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008270616206483695": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012034903433716185": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010210760023248929": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009566056227238069": [
+          "unwrapped a JSON prompt"
+        ],
+        "jw-2008445407052050856": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016058734271987737": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009073595776204834": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011453009553969357": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010582030669807956": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048659308645106081": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011103869909287335": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010528965018927520": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048662802475409637": [
+          "removed a link"
+        ],
+        "jw-2017611578284401056": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011747649398194268": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2018218587811709107": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015781209490526596": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2005107364203298875": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011592765570785538": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009490797889245228": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2015296685354721690": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048674104035975506": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2013478541753753795": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012032403620131316": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011832282894520420": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048600232577933720": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048586749778293129": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047721704202617219": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047276802620411960": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012542946848174323": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011050049258865019": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010446114164744676": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009835486144279008": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009613642522661037": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007883620862890340": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2016383627076989240": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048063332624843046": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011383874937663775": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009944367377653780": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2003075417305928072": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048765001817805295": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009853598323396674": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009592182630744078": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2029139993218740519": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009335963672301968": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047875746711171155": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2032185087534477643": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009487340285440312": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012039630506639728": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010350361144610992": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2017190570922582392": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048636069349138568": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047654588657156577": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048024788078350620": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011680577389502562": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011693538871033918": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009215763937415243": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008456001503015309": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009224783951487477": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009212599486042528": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012144333970133351": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041096374566228189": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047645038147166555": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008765230441246824": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011534895412363546": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012011717975556167": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2012151098547589553": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2007269989359948066": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011044123818549711": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008595862771892704": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2034302036695547963": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010080445619417602": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008755464318992444": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2003860469132718409": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047420285817929961": [
+          "prompt truncated to the plugin limit",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2010284583028486414": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009084893897121982": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048963140222861357": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2041163046874382357": [
+          "unwrapped a JSON prompt",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011736617174573428": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2002399592906993959": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011550138100334865": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048967861981594095": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048956977250726018": [
+          "baked 4 extra blanks so the template fits 8"
+        ],
+        "jw-2011457611724677533": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011078781965156356": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011669368787345614": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2048773623297527836": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ],
+        "jw-2011114481015795906": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2008501550315135127": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047711520059252891": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2009310549994283496": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047729312384901449": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2047944141015802341": [
+          "brand names became neutral descriptions"
+        ],
+        "jw-2046615173411262959": [
+          "removed a link",
+          "brand names became neutral descriptions"
+        ]
+      }
+    },
+    "promptfill": {
+      "repo": "TanShilongMario/PromptFill",
+      "file": "promptfill.json",
+      "recipes": 235,
+      "stats": {
+        "recipes": 235,
+        "normalized": 235,
+        "bytes": 525820,
+        "mb": 0.5,
+        "withCover": 234,
+        "withInputs": 39,
+        "withSlots": 234,
+        "categories": {
+          "illustration": 54,
+          "product": 33,
+          "photo": 111,
+          "3d": 28,
+          "infographic": 8,
+          "comic": 1
+        },
+        "duplicatePrompts": 0
+      },
+      "skipped": [
+        {
+          "id": "tpl_3x3_storyboard_video",
+          "reason": "mapping failed: this is a video template, not an image one"
+        },
+        {
+          "id": "tpl_cyberpunk_vehicle_chase",
+          "reason": "mapping failed: this is a video template, not an image one"
+        },
+        {
+          "id": "tpl_rainforest_waterfall_jet",
+          "reason": "mapping failed: this is a video template, not an image one"
+        },
+        {
+          "id": "tpl_tavern_fight_video",
+          "reason": "mapping failed: this is a video template, not an image one"
+        },
+        {
+          "id": "pf-awesome-gpt-image-2-325",
+          "title": "Soft-Lit 3D Cartoon Portrait",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"Disney\")"
+        },
+        {
+          "id": "pf-character-design-sheet",
+          "title": "Character Design Sheet",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-comic-page",
+          "title": "Dynamic Comic Page",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-creative-container",
+          "title": "Creative Container · Miniature World",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-imported-mmszando",
+          "title": "soda Soda Can",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-japanese-product-poster",
+          "title": "Japanese Product Poster",
+          "reason": "brand-in-scene: 品牌或平台被要求出现在画面/界面里 (\"Muji\")"
+        },
+        {
+          "id": "pf-pixar-deconstruction",
+          "title": "Role Deconstruction",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-skincare-fantasy-ad",
+          "title": "Skincare Fantasy Ad",
+          "reason": "the prompt has a broken brace placeholder"
+        },
+        {
+          "id": "pf-youmind-gpt-image-2-5-34490",
+          "title": "Red Cliffs Ink Battle Map",
+          "reason": "character-copyright: 受版权保护的角色或系列 (\"战地\")"
+        }
+      ],
+      "notes": {
+        "pf-3d-furniture-pixar": [
+          "rewrote the en title"
+        ],
+        "pf-apple-event-bento": [
+          "rewrote the en title",
+          "brand names became neutral descriptions"
+        ],
+        "pf-art-growth": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-173": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-174": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-175": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-179": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-186": [
+          "rewrote the en title"
+        ],
+        "pf-awesome-gpt-image-2-187": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-193": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-208": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-221": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-224": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-229": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-230": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-231": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-238": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-266": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-279": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-304": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-319": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-322": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-527": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-awesome-gpt-image-2-532": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-character-sheet-art": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-chinese-new-year-poster": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-city-glimpse": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-corporate-growth": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-daily-snapshot": [
+          "baked 1 extra blanks so the template fits 8"
+        ],
+        "pf-fine-art-garden": [
+          "baked 3 extra blanks so the template fits 8"
+        ],
+        "pf-fisheye-urban": [
+          "baked 2 extra blanks so the template fits 8"
+        ],
+        "pf-fitness-selfie": [
+          "baked 1 extra blanks so the template fits 8"
+        ],
+        "pf-food-personification-realistic": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-forbidden-city-phoenix": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-gpt-image-2-6-noise-cancel-gif": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-imported-mmqc6ok1": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-imported-mmrp53jl": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-lego-landmark-street-film": [
+          "rewrote the en title",
+          "brand names became neutral descriptions"
+        ],
+        "pf-lego-modular-typography-poster": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-magazine-cover": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-memory-vinyl-album": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-minimalist-geometric-poster": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-mirror-selfie-chibi-clones": [
+          "dropped a dead cover (img.wjwj.top returns 404)",
+          "brand names became neutral descriptions"
+        ],
+        "pf-multiple-selves-indoor": [
+          "expanded 5 repeated blanks so each is filled on its own",
+          "rewrote the en title",
+          "brand names became neutral descriptions"
+        ],
+        "pf-museum-infographic": [
+          "used the Chinese body (no English one)"
+        ],
+        "pf-nine-grid-designers": [
+          "used the Chinese body (no English one)"
+        ],
+        "pf-photo-grid": [
+          "expanded 18 repeated blanks so each is filled on its own",
+          "baked 12 extra blanks so the template fits 8"
+        ],
+        "pf-photo-grid-v2": [
+          "expanded 18 repeated blanks so each is filled on its own",
+          "baked 12 extra blanks so the template fits 8",
+          "rewrote the en title",
+          "brand names became neutral descriptions"
+        ],
+        "pf-raindrop-art": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-sketch-reality-comparison": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-street-self-dialogue": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-visual-memory-page": [
+          "baked 2 extra blanks so the template fits 8"
+        ],
+        "pf-youmind-gpt-image-2-5-34176": [
+          "rewrote the en title"
+        ],
+        "pf-youmind-gpt-image-2-5-34179": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34343": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34344": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34347": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34380": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34388": [
+          "rewrote the en title"
+        ],
+        "pf-youmind-gpt-image-2-5-34390": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34475": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34478": [
+          "brand names became neutral descriptions"
+        ],
+        "pf-youmind-gpt-image-2-5-34483": [
+          "rewrote the en title"
+        ],
+        "pf-youmind-gpt-image-2-5-34484": [
+          "rewrote the en title"
+        ]
+      }
+    }
   }
 }

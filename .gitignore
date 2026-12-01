@@ -1,3 +1,5 @@
 node_modules/
 .DS_Store
 .*.tmpdir/
+# 本地诊断脚本，不进仓库（scripts/ 下才是正式的）
+tmp/

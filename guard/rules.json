@@ -7,17 +7,17 @@
       {
         "id": "person-real",
         "why": "在世真实公众人物",
-        "match": "特朗普|川普|Trump|马斯克|Elon\\s+Musk|拜登|Joe\\s+Biden|奥巴马|Barack\\s+Obama|普京|Vladimir\\s+Putin|习近平|泽连斯基|Zelensky|莫迪|Modi|哈梅内伊|Khamenei|泰勒[·・]?斯威夫特|Taylor\\s+Swift|梅西|Messi|C罗|Cristiano\\s+Ronaldo|巴斯托尼|姚明|刘亦菲|易烊千玺|王一博|肖战|雷军|库克|Tim\\s+Cook|马斯克|贝索斯|Bezos|扎克伯格|Zuckerberg|黄仁勋|Jensen\\s+Huang|Sam\\s+Altman|萨姆[·・]?奥特曼|吴京|成龙|周杰伦|王菲|邓紫棋|张艺兴|蔡徐坤|迪丽热巴|杨幂|赵丽颖"
+        "match": "特朗普|川普|\\bTrump\\b|马斯克|Elon\\s+Musk|拜登|Joe\\s+Biden|奥巴马|Barack\\s+Obama|普京|Vladimir\\s+Putin|习近平|泽连斯基|\\bZelensky\\b|莫迪|\\bModi\\b|哈梅内伊|\\bKhamenei\\b|泰勒[·・]?斯威夫特|Taylor\\s+Swift|梅西|\\bMessi\\b|C罗|Cristiano\\s+Ronaldo|巴斯托尼|姚明|刘亦菲|易烊千玺|王一博|肖战|雷军|库克|Tim\\s+Cook|马斯克|贝索斯|\\bBezos\\b|扎克伯格|\\bZuckerberg\\b|黄仁勋|Jensen\\s+Huang|Sam\\s+Altman|萨姆[·・]?奥特曼|吴京|成龙|周杰伦|王菲|邓紫棋|张艺兴|蔡徐坤|迪丽热巴|杨幂|赵丽颖|\\bLeBron\\s+James\\b|詹姆斯|\\bMichael\\s+Jordan\\b|乔丹|\\bSydney\\s+Sweeney\\b|西德妮[·・]?斯威尼|\\bZendaya\\b|\\bMargot\\s+Robbie\\b|\\bTimoth[ée]e\\s+Chalamet\\b|\\bDua\\s+Lipa\\b|\\bKylie\\s+Jenner\\b|\\bKim\\s+Kardashian\\b|\\bRihanna\\b|\\bBeyonc[ée]\\b|\\bJohn\\s+Ternus\\b|\\bTernus\\b|\\bAna\\s+de\\s+Armas\\b|\\bScarlett\\s+Johansson\\b|\\bEmma\\s+Watson\\b|\\bTom\\s+Cruise\\b|\\bBrad\\s+Pitt\\b|\\bAngelina\\s+Jolie\\b|\\bKeanu\\s+Reeves\\b|\\bRyan\\s+Gosling\\b|\\bLeonardo\\s+DiCaprio\\b|\\bCillian\\s+Murphy\\b|\\bPedro\\s+Pascal\\b|\\bBillie\\s+Eilish\\b|\\bAriana\\s+Grande\\b|\\bSelena\\s+Gomez\\b|\\bHailey\\s+Bieber\\b|\\bKendall\\s+Jenner\\b|\\bGigi\\s+Hadid\\b|\\bBella\\s+Hadid\\b"
       },
       {
         "id": "character-copyright",
         "why": "受版权保护的角色或系列",
-        "match": "米老鼠|Mickey\\s+Mouse|唐老鸭|迪士尼公主|迪士尼|Disney|哈利[·・]?波特|Harry\\s+Potter|皮卡丘|Pikachu|宝可梦|Pok[eé]mon|火影忍者|漩涡鸣人|海贼王|路飞|One\\s+Piece|七龙珠|龙珠|孙悟空|齐天大圣|孙行者|Dragon\\s+Ball|原神|\\bGenshin\\b|崩坏|星穹铁道|塞尔达|Zelda|马力欧|马里奥|Mario|索尼克|\\bSonic the Hedgehog\\b|奥特曼|Ultraman|高达战士|高达机体|高达模型|高达机器人|高达RX|Gundam|Evangelion|新世纪福音战士|进击的巨人|鬼灭之刃|咒术回战|蜘蛛侠|Spider-?Man|钢铁侠|Iron\\s+Man|蝙蝠侠|Batman|Superman|复仇者联盟|Avengers|漫威|Marvel|DC\\s+Comics|星球大战|Star\\s+Wars|绝地武士|Jedi|指环王|魔戒|Lord\\s+of\\s+the\\s+Rings|权力的游戏|Game\\s+of\\s+Thrones|小王子与|圣斗士|变形金刚|Transformers|哆啦A梦|Doraemon|Hello\\s+Kitty|蜡笔小新|辛普森一家|海绵宝宝|英雄联盟|League\\s+of\\s+Legends|无畏契约|Valorant|黑神话|言叶之庭|你的名字|秒速五厘米|天气之子|铃芽之旅|明日方舟|阴阳师|王者荣耀|和平精英|反恐精英|CSGO|我的世界|Minecraft|泰拉瑞亚|动物森友会|星露谷|赛博朋克2077|Cyberpunk\\s*2077|荒野大镖客|Red\\s+Dead|GTA|侠盗猎车|艾尔登法环|Elden\\s+Ring|\\b只狼\\b|黑暗之魂|最终幻想|Final\\s+Fantasy|勇者斗恶龙|怪物猎人|生化危机|Resident\\s+Evil|寂静岭|死亡搁浅|最后生还者|\\bGod\\s+of\\s+War\\b|神秘海域|刺客信条|Assassin|波斯王子|古墓丽影|Tomb\\s+Raider|使命召唤|Call\\s+of\\s+Duty|战地|\\bBattlefield\\b|星际争霸|魔兽世界|World\\s+of\\s+Warcraft|暗黑破坏神|Diablo|炉石传说|守望先锋|Overwatch|堡垒之夜|Fortnite|罗小黑|大鱼海棠|哪吒之魔童|斗罗大陆|斗破苍穹|庆余年|琅琊榜|甄嬛传|\\b三体\\b|流浪地球|\\b战狼\\b|金瓶梅|不知火舞|春丽|蒂法|\\bTifa Lockhart\\b|\\b2B \\(NieR\\)|尼尔机械纪元"
+        "match": "米老鼠|Mickey\\s+Mouse|唐老鸭|迪士尼公主|迪士尼|\\bDisney\\b|哈利[·・]?波特|Harry\\s+Potter|皮卡丘|\\bPikachu\\b|宝可梦|Pok[eé]mon|火影忍者|漩涡鸣人|海贼王|路飞|One\\s+Piece|七龙珠|龙珠|孙悟空|齐天大圣|孙行者|Dragon\\s+Ball|原神|\\bGenshin\\b|崩坏|星穹铁道|塞尔达|\\bZelda\\b|马力欧|马里奥|\\bMario\\b|索尼克|\\bSonic the Hedgehog\\b|奥特曼|\\bUltraman\\b|高达战士|高达机体|高达模型|高达机器人|高达RX|\\bGundam\\b|\\bEvangelion\\b|新世纪福音战士|进击的巨人|鬼灭之刃|咒术回战|蜘蛛侠|Spider-?Man|钢铁侠|Iron\\s+Man|蝙蝠侠|\\bBatman\\b|\\bSuperman\\b|复仇者联盟|\\bAvengers\\b|漫威|\\bMarvel\\b|DC\\s+Comics|星球大战|Star\\s+Wars|绝地武士|\\bJedi\\b|指环王|魔戒|Lord\\s+of\\s+the\\s+Rings|权力的游戏|Game\\s+of\\s+Thrones|小王子与|圣斗士|变形金刚|\\bTransformers\\b|哆啦A梦|\\bDoraemon\\b|Hello\\s+Kitty|蜡笔小新|辛普森一家|海绵宝宝|英雄联盟|League\\s+of\\s+Legends|无畏契约|\\bValorant\\b|黑神话|言叶之庭|你的名字|秒速五厘米|天气之子|铃芽之旅|明日方舟|阴阳师|王者荣耀|和平精英|反恐精英|\\bCSGO\\b|我的世界|\\bMinecraft\\b|泰拉瑞亚|动物森友会|星露谷|赛博朋克2077|Cyberpunk\\s*2077|荒野大镖客|Red\\s+Dead|\\bGTA\\b|侠盗猎车|艾尔登法环|Elden\\s+Ring|\\b只狼\\b|黑暗之魂|最终幻想|Final\\s+Fantasy|勇者斗恶龙|怪物猎人|生化危机|Resident\\s+Evil|寂静岭|死亡搁浅|最后生还者|\\bGod\\s+of\\s+War\\b|神秘海域|刺客信条|\\bAssassin\\b|波斯王子|古墓丽影|Tomb\\s+Raider|使命召唤|Call\\s+of\\s+Duty|战地|\\bBattlefield\\s+(?:\\d|V\\b)|星际争霸|魔兽世界|World\\s+of\\s+Warcraft|暗黑破坏神|\\bDiablo\\b|炉石传说|守望先锋|\\bOverwatch\\b|堡垒之夜|\\bFortnite\\b|罗小黑|大鱼海棠|哪吒之魔童|斗罗大陆|斗破苍穹|庆余年|琅琊榜|甄嬛传|\\b三体\\b|流浪地球|\\b战狼\\b|金瓶梅|不知火舞|春丽|蒂法|\\bTifa Lockhart\\b|\\b2B \\(NieR\\)|尼尔机械纪元|终结者|\\bTerminator\\b|\\bJames\\s+Bond\\b|007系列|龙猫|My\\s+Neighbor\\s+Totoro|\\bTotoro\\b|千与千寻|Spirited\\s+Away|哈尔的移动城堡|Howl'?s\\s+Moving\\s+Castle|魔女宅急便|Kiki'?s\\s+Delivery\\s+Service|幽灵公主|Princess\\s+Mononoke|风之谷|\\bNausica\\b|天空之城|Castle\\s+in\\s+the\\s+Sky|红猪|Porco\\s+Rosso|崖上的波妞|\\bPonyo\\b|起风了|The\\s+Wind\\s+Rises|\\bGhibli\\b|吉卜力|怪奇物语|Stranger\\s+Things|霍格沃茨|\\bHogwarts\\b|小猪佩奇|Peppa\\s+Pig|芝麻街|Sesame\\s+Street|忍者神龟|Teenage\\s+Mutant\\s+Ninja|飞天小女警|\\bPowerpuff\\b|南方公园|South\\s+Park|瑞克和莫蒂|Rick\\s+and\\s+Morty|猫和老鼠|Tom\\s+and\\s+Jerry|乐一通|Looney\\s+Tunes|兔八哥|Bugs\\s+Bunny|史努比|\\bSnoopy\\b|加菲猫|\\bGarfield\\b|小熊维尼|Winnie\\s+the\\s+Pooh|小黄人|\\bMinions\\b|功夫熊猫|Kung\\s+Fu\\s+Panda|驯龙高手|How\\s+to\\s+Train\\s+Your\\s+Dragon|冰雪奇缘|狮子王|The\\s+Lion\\s+King|玩具总动员|Toy\\s+Story|海底总动员|Finding\\s+Nemo|头脑特工队|Inside\\s+Out|疯狂动物城|\\bZootopia\\b|无敌破坏王|Wreck-It\\s+Ralph|超能陆战队|Big\\s+Hero\\s+6"
       },
       {
         "id": "brand-in-scene",
         "why": "品牌或平台被要求出现在画面/界面里",
-        "match": "老干妈|特斯拉|\\bTesla\\b|\\bSpaceX\\b|星巴克|\\bStarbucks\\b|可口可乐|Coca-?Cola|百事可乐|\\bPepsi\\b|麦当劳|McDonald|肯德基|\\bKFC\\b|汉堡王|Burger\\s+King|耐克|\\bNike\\b|阿迪达斯|\\bAdidas\\b|彪马|\\bPuma\\b|古驰|\\bGucci\\b|香奈儿|\\bChanel\\b|迪奥|(?<![a-z])Dior(?![a-z])|普拉达|\\bPrada\\b|路易威登|LV包|劳力士|\\bRolex\\b|爱马仕|\\bHermes\\b|巴黎世家|\\bBalenciaga\\b|iPhone|iPad|MacBook|AirPods|华为|Huawei|小米手机|三星手机|淘宝|天猫|京东|拼多多|美团|饿了么|抖音|TikTok|快手|小红书|微信|微博|哔哩哔哩|B站|知乎|Netflix|YouTube|Spotify|Facebook|WhatsApp|Telegram|\\bUber\\b|\\bAirbnb\\b|\\bFigma\\b|\\bNotion\\b|\\bSlack\\b|OpenAI|ChatGPT|Midjourney|PlayStation|Xbox|任天堂|Nintendo|索尼|\\bSony\\b|徕卡|\\bLeica\\b|佳能|\\bCanon\\b|尼康|\\bNikon\\b|法拉利|\\bFerrari\\b|保时捷|\\bPorsche\\b|兰博基尼|\\bLamborghini\\b|宝马|\\bBMW\\b|奔驰|\\bMercedes\\b|奥迪|\\bAudi\\b|宜家|\\bIKEA\\b|无印良品|\\bMUJI\\b|优衣库|\\bUniqlo\\b|\\bZara\\b|\\bH&M\\b|福布斯|\\bForbes\\b|吉利|比亚迪|蔚来|小鹏|理想汽车|问界|丰田|Toyota|本田|Honda|日产|Nissan|大众汽车|Volkswagen"
+        "match": "老干妈|特斯拉|\\bTesla\\b|\\bSpaceX\\b|星巴克|\\bStarbucks\\b|可口可乐|Coca-?Cola|百事可乐|\\bPepsi\\b|麦当劳|\\bMcDonald\\b|肯德基|\\bKFC\\b|汉堡王|Burger\\s+King|耐克|\\bNike\\b|阿迪达斯|\\bAdidas\\b|彪马|\\bPuma\\b|古驰|\\bGucci\\b|香奈儿|\\bChanel\\b|迪奥|(?<![a-z])Dior(?![a-z])|普拉达|\\bPrada\\b|路易威登|LV包|劳力士|\\bRolex\\b|爱马仕|\\bHermes\\b|巴黎世家|\\bBalenciaga\\b|\\biPhone\\b|\\biPad\\b|\\bMacBook\\b|\\bAirPods\\b|华为|\\bHuawei\\b|小米手机|三星手机|淘宝|天猫|京东|拼多多|美团|饿了么|抖音|\\bTikTok\\b|快手|小红书|微信|微博|哔哩哔哩|B站|知乎|\\bNetflix\\b|\\bYouTube\\b|\\bSpotify\\b|\\bFacebook\\b|\\bWhatsApp\\b|\\bTelegram\\b|\\bUber\\b|\\bAirbnb\\b|\\bFigma\\b|\\bNotion\\b|\\bSlack\\b|\\bOpenAI\\b|\\bChatGPT\\b|\\bMidjourney\\b|\\bPlayStation\\b|\\bXbox\\b|任天堂|\\bNintendo\\b|索尼|\\bSony\\b|徕卡|\\bLeica\\b|佳能|\\bCanon\\b|尼康|\\bNikon\\b|法拉利|\\bFerrari\\b|保时捷|\\bPorsche\\b|兰博基尼|\\bLamborghini\\b|宝马|\\bBMW\\b|奔驰|\\bMercedes\\b|奥迪|\\bAudi\\b|宜家|\\bIKEA\\b|无印良品|\\bMUJI\\b|优衣库|\\bUniqlo\\b|\\bZara\\b|\\bH&M\\b|福布斯|\\bForbes\\b|吉利|比亚迪|蔚来|小鹏|理想汽车|问界|丰田|\\bToyota\\b|本田|\\bHonda\\b|日产|\\bNissan\\b|大众汽车|\\bVolkswagen\\b|路易威登|\\bLouis\\s+Vuitton\\b|\\bCrocs\\b|\\bLEGO\\b|乐高|\\bBarbie\\b|芭比|\\bWes\\s+Anderson\\b"
       }
     ]
   },
@@ -25,11 +25,331 @@
     "note": "品牌只作为风格形容词、平台氛围或器材泛指时，替换成中性描述，保留可生成性——这一步在 t1 之前跑，所以「Instagram 风海报」会被救回来，「特朗普穿 Nike」仍然会被 t1 拦掉。",
     "map": [
       {
+        "match": "(?<=[“「\"])\\s*(?:BMW|Mercedes(?:-Benz)?|Audi|Porsche|Tesla|Toyota|Honda|Nissan|Mazda|Subaru|Volvo|Hyundai|Kia|Ford|Chevrolet|Jaguar|Volkswagen|Peugeot|Renault|Bugatti|Ferrari|Lamborghini|McLaren|Maserati)(?:[\\s-]+[A-Z0-9][\\w-]*){0,3}\\s*(?=[\\u201d\\u300d\"])",
+        "to": "AURELIS"
+      },
+      {
+        "match": "(?<=[“「\"])\\s*(?:BMW|Mercedes(?:-Benz)?|Audi|Porsche|Tesla|Toyota|Honda|Nissan|Mazda|Subaru|Volvo|Hyundai|Kia|Ford|Chevrolet|Jaguar|Volkswagen|Peugeot|Renault|Bugatti|Ferrari|Lamborghini|McLaren|Maserati)(?:[\\s-]+[A-Z0-9][\\w-]*){0,4}\\s*(?=[\\u2014\\u2013-])",
+        "to": "AURELIS"
+      },
+      {
+        "match": "Tom[- ]?Ford",
+        "to": "luxury beauty house"
+      },
+      {
+        "match": "(?c)\\b(?:Ford\\s+)?Mustang(?:\\s+GTD|\\s+GT|\\s+Shelby)?\\b",
+        "to": "a modern car"
+      },
+      {
+        "match": "(?c)\\bAcne\\s+Studios\\b",
+        "to": "Nordic Studio"
+      },
+      {
+        "match": "(?c)\\bJacquemus\\b",
+        "to": "Jacquard"
+      },
+      {
+        "match": "(?c)\\bAmi\\s+Paris\\b",
+        "to": "Roux Paris"
+      },
+      {
+        "match": "(?c)\\bMaison\\s+Kitsun[eé](?![a-zA-Z])",
+        "to": "Maison Renard"
+      },
+      {
+        "match": "(?c)\\bIssey\\s+Miyake\\b",
+        "to": "Renji Sato"
+      },
+      {
+        "match": "(?c)\\bStone\\s+Island\\b",
+        "to": "Granite Isle"
+      },
+      {
+        "match": "(?c)\\bMartine\\s+Rose\\b",
+        "to": "Renn Rose"
+      },
+      {
+        "match": "(?c)\\bFear\\s+of\\s+God\\b",
+        "to": "Solace"
+      },
+      {
+        "match": "(?c)\\bMaison\\s+Margiela\\b",
+        "to": "Maison Reveur"
+      },
+      {
+        "match": "(?c)\\bRalph\\s+Lauren\\b",
+        "to": "Halden & Co"
+      },
+      {
+        "match": "(?c)\\bZegna\\b",
+        "to": "Zennor"
+      },
+      {
+        "match": "(?c)\\bGivenchy\\b",
+        "to": "Vesian"
+      },
+      {
+        "match": "(?c)\\bCeline\\b(?!\\s+Dion)",
+        "to": "Corvel"
+      },
+      {
+        "match": "(?c)\\b(?:BMW|Mercedes(?:-Benz)?|Audi|Porsche|Tesla|Toyota|Honda|Nissan|Mazda|Subaru|Volvo|Hyundai|Kia|Ford|Chevrolet|Jaguar|Volkswagen|Peugeot|Renault|Bugatti|Ferrari|Lamborghini|McLaren)\\s+(?:car|vehicle|automobile)\\b",
+        "to": "a modern car"
+      },
+      {
+        "match": "\\b(?:Pepsi|pepsi|Coca[- ]?Cola|coca[- ]?Cola)\\s+cola\\b",
+        "to": "cola"
+      },
+      {
+        "match": "\\b(?:Pepsi|pepsi|Coca[- ]?Cola|coca[- ]?cola|Coke|coke)\\s+logo\\b",
+        "to": "soda logo"
+      },
+      {
+        "match": "\\b(?:BMW|bmw)\\s+(?:M\\d\\w*|X[1-7]|i[3-8]|Z4)\\b",
+        "to": "a modern car"
+      },
+      {
+        "match": "\\b(?:Porsche|porsche)\\s+(?:911|Taycan|Cayman|Boxster|Macan|Cayenne)(?:\\s+GT3(?:\\s+RS)?)?\\b",
+        "to": "a sports car"
+      },
+      {
+        "match": "\\b(?:Lamborghini|lamborghini)\\s+(?:Hurac[aá]n|Aventador|Urus|Revuelto|Countach|Gallardo)\\b",
+        "to": "a supercar"
+      },
+      {
+        "match": "\\b(?:Ferrari|ferrari)\\s+(?:488|812|SF90|Roma|LaFerrari|F40|F50|Testarossa|Portofino)\\b",
+        "to": "a supercar"
+      },
+      {
+        "match": "\\b(?:Bugatti|bugatti)\\s+(?:Chiron|Veyron)\\b",
+        "to": "a hypercar"
+      },
+      {
+        "match": "(?c)\\b(?:BMW|Mercedes(?:-Benz)?|Audi|Porsche|Toyota|Honda|Nissan|Mazda|Subaru|Volvo|Hyundai|Kia|Ford|Chevrolet|Tesla|Bugatti|Ferrari|Lamborghini|McLaren|Jaguar|Peugeot|Renault|Citro[eë]n|Volkswagen|Škoda|Skoda)[\\s-]+(?:M\\d\\w*|RS\\s?\\d\\w*|AMG(?:[\\s-]+GT)?|GT\\s?\\d*|Chiron|Veyron|Hurac[aá]n|Aventador|Urus|911|Cayman|Boxster|Taycan|Model\\s+[3SYX]|Cybertruck|Corolla|Camry|Civic|Accord|Mustang|F-?150|Raptor|Wrangler|Defender|X[1-7]|Q[3-8]|A[3-8]|C-Class|E-Class|S-Class|Golf|Passat|Tiguan|Polo|Clio|Giulia)(?:[\\s-]+(?:GT3(?:\\s+RS)?|GT2|CSL|GTS|CS|RS|Competition|Quattro|Turbo|M Sport|Fast-?back|Shelby|S))?\\b",
+        "to": "a modern car"
+      },
+      {
+        "match": "(?c)(?<!Harrison\\s)\\b(?:BMW|Mercedes(?:-Benz)?|Audi|Porsche|Tesla|Toyota|Honda|Nissan|Mazda|Subaru|Volvo|Hyundai|Kia|Ford(?=\\s+(?:Mustang|F-?150|F150|Ranger|Bronco|Focus|Explorer|Raptor|Escape|Edge|Fiesta|GT)\\b)|Chevrolet|Jaguar|Volkswagen|Peugeot|Renault)(?!\\s*[,-]\\s*[A-Z])(?![\\s-]*(?:ora|alteram))\\b",
+        "to": "a modern car"
+      },
+      {
+        "match": "(?c)\\bAdobe\\s+RGB\\b",
+        "to": "sRGB"
+      },
+      {
+        "match": "(?c)\\bJeep\\s+Wrangler\\b|\\bWrangler\\b(?=\\s*\\()",
+        "to": "an off-road SUV"
+      },
+      {
+        "match": "(?c)\\bMicrosoft\\s+Surface\\b",
+        "to": "a tablet"
+      },
+      {
+        "match": "(?c)\\bdirected\\s+by\\s+Quentin\\s+Tarantino\\b",
+        "to": "with a sharp retro film still look"
+      },
+      {
+        "match": "(?c)\\bQuentin\\s+Tarantino\\b",
+        "to": "a film director"
+      },
+      {
+        "match": "(?c)∞\\s*Meta\\b",
+        "to": "∞"
+      },
+      {
+        "match": "(?c)\\bX\\s*\\(\\s*Twitter\\s*\\)|\\bTwitter\\s*/\\s*X\\b|\\bX\\s*/\\s*Twitter\\b",
+        "to": "a social-media platform"
+      },
+      {
+        "match": "(?c)\\bGoogle\\s+Fonts?\\b",
+        "to": "a common web font"
+      },
+      {
+        "match": "(?c)\\bCarhartt(?:-style)?\\b",
+        "to": "workwear"
+      },
+      {
+        "match": "(?c)\\bCompany\\s*[–—-]\\s*Google\\b",
+        "to": "Company – Acme"
+      },
+      {
+        "match": "(?c)\\bMonster\\s+Energy\\s+(?:drink\\s+)?can\\b",
+        "to": "energy drink can"
+      },
+      {
+        "match": "(?c)\\bMonster\\s+Energy\\b",
+        "to": "an energy drink brand"
+      },
+      {
+        "match": "(?c)\\bDucati\\s+Panigale(?:\\s+V\\d)?(?:-inspired)?",
+        "to": "race-replica"
+      },
+      {
+        "match": "(?c)\\bDucati\\b",
+        "to": "a motorcycle brand"
+      },
+      {
+        "match": "(?c)\\bMeta\\s+Quest(?:\\s+\\d)?(?:\\s+\\w+)?",
+        "to": "a VR headset"
+      },
+      {
+        "match": "(?c)\\bDucati\\b",
+        "to": "a motorcycle brand"
+      },
+      {
+        "match": "(?c)\\bTiffany(?:\\s*(?:&|and)\\s*Co\\.?)?(?=\\s*(?:→|->|blue|robin))",
+        "to": "a jewelry brand"
+      },
+      {
+        "match": "(?c)\\bConverse\\s+(?:Chuck\\s+70|Chuck\\s+Taylor|All\\s+Star|sneakers?|shoes?|high-?tops?)\\b",
+        "to": "canvas sneakers"
+      },
+      {
+        "match": "(?c)\\bConverse\\b",
+        "to": "a sneaker brand"
+      },
+      {
+        "match": "(?c)\\bVans\\s+Vault(?:\\s+Slip-?On)?|\\bVans\\s+(?:Slip-?On|Old\\s+Skool|Authentic|Era|Sk8-Hi)\\b",
+        "to": "canvas sneakers"
+      },
+      {
+        "match": "(?c)\\bVans\\b",
+        "to": "a skate shoe brand"
+      },
+      {
+        "match": "(?c)\\bAdobe\\s+(?:Illustrator|Photoshop|Lightroom|InDesign|After\\s+Effects|Premiere(?:\\s+Pro)?)\\b",
+        "to": "a design app"
+      },
+      {
+        "match": "(?<![\\w-])(?:camera|Nikon|Canon|Sony|Fujifilm|Fuji|Leica|Olympus|Panasonic|Pentax|Hasselblad)\\s+(?:D\\d{3,4}|Z\\s?\\d\\w*|A7[R]?|A7\\s*(?:III|IV|V)|A1|A9\\w*|R5|R6|R3|5D\\w*|EOS\\s*R\\w*|X-T\\d\\w*|X-H\\d\\w*|X100\\w*|X-Pro\\d*|GFX\\s*\\d+\\w*)(?:\\s+(?:II|III|IV|V|s|Mark\\s+[IV]+))?\\b",
+        "to": "camera body"
+      },
+      {
+        "match": "(?c)\\bCoke\\b(?!\\s+Zero)",
+        "to": "a soda"
+      },
+      {
+        "match": "\\bStarbucks\\s+(?:strawberry\\s+|iced\\s+|hot\\s+)?(?:frappuccino|latte|mocha)\\b",
+        "to": "a takeaway drink"
+      },
+      {
+        "match": "\\bStarbucks\\s+(?:cup|mug|tumbler)\\b",
+        "to": "a takeaway drink cup"
+      },
+      {
+        "match": "\\b(?:Fanta|Sprite|Coca[- ]?Cola|Pepsi)\\s+(?:\\w+\\s+){0,2}branding\\b",
+        "to": "product branding"
+      },
+      {
+        "match": "\\bStarbucks\\s+(?:strawberry\\s+|iced\\s+|hot\\s+)?(?:frappuccino|latte|mocha|cup|mug|tumbler)\\b",
+        "to": "a takeaway drink cup"
+      },
+      {
+        "match": "\\b(?:Ferrari|Lamborghini|Porsche|McLaren)\\s+(?:racing\\s+)?(?:jacket|race\\s+suit)\\b",
+        "to": "motor-racing jacket"
+      },
+      {
+        "match": "\\b(?:Ferrari|Lamborghini|Porsche|McLaren)\\s+(?:cap|hat|helmet|polo|team\\s+shirt)\\b",
+        "to": "team cap"
+      },
+      {
+        "match": "(?c)\\bSprite\\s+lemon\\s+soda\\b",
+        "to": "lemon-lime soda"
+      },
+      {
+        "match": "(?c)\\bSprite\\b(?=\\s+(?:lemon|lime|soda|flavou?r))",
+        "to": "lemon-lime"
+      },
+      {
+        "match": "换成了\\s*(?:John\\s+)?Ternus",
+        "to": "换成了新任主管"
+      },
+      {
+        "match": "(?:John\\s+)?Ternus",
+        "to": "a tech executive"
+      },
+      {
+        "match": "\\bNike\\s+Air\\s+Jordan(?:\\s+\\d+)?(?:\\s+(?:High|Low|Mid))?(?:\\s+OG)?(?:\\s+(?:sneakers?|shoes?|trainers?))?",
+        "to": "a retro basketball sneaker"
+      },
+      {
+        "match": "\\bNike\\s+(?:Pegasus|Air\\s+Max|Dunk|Air\\s+Force|Blazer)(?:\\s+\\d+)?",
+        "to": "a running shoe"
+      },
+      {
+        "match": "\\bAdidas\\s+(?:Trefoil|Samba|Gazelle|Stan\\s+Smith)(?:\\s+logo)?",
+        "to": "an athletic-wear logo"
+      },
+      {
+        "match": "(?c)\\bApple\\s+Pods(?:\\s+(?:Pro|Max|Air))?(?:\\s+\\d+)?",
+        "to": "wireless earbuds"
+      },
+      {
+        "match": "(?c)\\bApple\\s+Music(?:\\s+mini-player)?",
+        "to": "a music app"
+      },
+      {
+        "match": "(?c)\\bApple\\s+(?:Watch|TV|Vision\\s+Pro|Pay)\\b",
+        "to": "a consumer-tech product"
+      },
+      {
+        "match": "\\bPorsche\\s+911(?:\\s+GT3(?:\\s+RS)?)?",
+        "to": "a sports car"
+      },
+      {
+        "match": "\\bFord\\s+Mustang(?:\\s+Fast-?back)?",
+        "to": "a muscle car"
+      },
+      {
+        "match": "\\bLand\\s+Rover\\s+Defender",
+        "to": "an off-road SUV"
+      },
+      {
+        "match": "\\b(?:Toyota|Ford)\\s+Raptor",
+        "to": "a pickup truck"
+      },
+      {
+        "match": "\\bKodak\\s+(?:Portra|Gold|Ektar|Ultramax|Tri-X)(?:\\s+\\d+)?(?:\\s+films?)?",
+        "to": "a film stock"
+      },
+      {
+        "match": "\\bKodak\\s+film\\s+simulation",
+        "to": "a film stock"
+      },
+      {
+        "match": "(?c)\\b(?:Coca[- ]?Cola|Pepsi|Sprite|Fanta)\\s+can\\b",
+        "to": "soda can"
+      },
+      {
+        "match": "\\bsoda\\s+(?:Coca[- ]?Cola|Pepsi|Sprite|Fanta)\\s+can\\b",
+        "to": "soda can"
+      },
+      {
+        "match": "(?c)\\bApple\\s+[Ss]tyle\\b|\\bAPPLE\\s+STYLE\\b",
+        "to": "consumer-tech"
+      },
+      {
+        "match": "(?c)(?<!Tennessee\\s)\\bApple\\b(?!\\s*\\\"\\s*\\])|\\bAPPLE\\b(?!\\s*\\\"\\s*\\])",
+        "to": "consumer-tech"
+      },
+      {
+        "match": "\\bJack\\s+Daniel'?s?(?:\\s+Tennessee)?(?:\\s+Apple)?\\s+whiskey\\b",
+        "to": "whiskey"
+      },
+      {
+        "match": "\\bJack\\s+Daniel'?s?\\b",
+        "to": "a whiskey brand"
+      },
+      {
+        "match": "乔布斯",
+        "to": "a tech founder"
+      },
+      {
         "match": "\\bLlama\\b(?!\\s+(wool|fleece|fur))",
         "to": "an open model"
       },
       {
-        "match": "\\bGemini\\b|\\bCopilot\\b|\\bGrok\\b|\\bPerplexity\\b|\\bCursor\\b|\\bSora\\b",
+        "match": "(?c)\\bCursor\\b|\\bCopilot\\b|\\bGemini\\b|\\bGrok\\b|\\bPerplexity\\b|\\bSora\\b",
         "to": "an AI assistant"
       },
       {
@@ -97,43 +417,43 @@
         "to": "building-brick toy"
       },
       {
-        "match": "Pinterest[- ]?\\w*",
+        "match": "Pinterest(?:-\\w+)?",
         "to": "social-media"
       },
       {
-        "match": "Instagram[- ]?\\w*",
+        "match": "Instagram(?:-\\w+)?",
         "to": "social-media"
       },
       {
-        "match": "Vogue[- ]?\\w*",
+        "match": "Vogue(?:-\\w+)?",
         "to": "high-fashion editorial"
       },
       {
-        "match": "Hypebeast[- ]?\\w*",
+        "match": "Hypebeast(?:-\\w+)?",
         "to": "streetwear editorial"
       },
       {
-        "match": "iPhone[- ]?\\w*",
+        "match": "\\biPhone(?:-\\w+)?(?:\\s+\\d+\\w*)?(?:\\s+(?:Pro|Max|Plus|mini|SE))*",
         "to": "phone-camera"
       },
       {
-        "match": "MacBook[- ]?\\w*",
+        "match": "MacBook(?:-\\w+)?",
         "to": "laptop"
       },
       {
-        "match": "Netflix[- ]?\\w*",
+        "match": "Netflix(?:-\\w+)?",
         "to": "streaming-service"
       },
       {
-        "match": "Spotify[- ]?\\w*",
+        "match": "Spotify(?:-\\w+)?",
         "to": "music-streaming"
       },
       {
-        "match": "YouTube[- ]?\\w*",
+        "match": "YouTube(?:-\\w+)?",
         "to": "video-platform"
       },
       {
-        "match": "TikTok[- ]?\\w*",
+        "match": "TikTok(?:-\\w+)?",
         "to": "short-video platform"
       },
       {
@@ -161,7 +481,7 @@
         "to": "luxury-fashion"
       },
       {
-        "match": "\\bApple\\b(?!\\s*(?:园|公司|发布会))",
+        "match": "(?c)(?<!Tennessee\\s)\\bApple\\b(?!\\s*\\\"\\s*\\])|\\bAPPLE\\b(?!\\s*\\\"\\s*\\])",
         "to": "consumer-tech"
       },
       {
@@ -187,10 +507,6 @@
       {
         "match": "Chupa[- ]?Chups|珍宝珠",
         "to": "fruit-lollipop brand"
-      },
-      {
-        "match": "Tom[- ]?Ford",
-        "to": "luxury beauty house"
       },
       {
         "match": "Demon Slayer|鬼灭之刃|Kimetsu",
@@ -219,6 +535,400 @@
       {
         "match": "Anthelios(\\s+UVMune)?(\\s+400)?|UVMune(\\s+400)?|Cicaplast|Effaclar|Toleriane",
         "to": "Silkveil"
+      },
+      {
+        "match": "\\bKodak\\b|柯达",
+        "to": "film stock"
+      },
+      {
+        "match": "\\bXerox\\b|施乐",
+        "to": "photocopied"
+      },
+      {
+        "match": "\\bAdidas\\b|阿迪达斯",
+        "to": "athletic-wear"
+      },
+      {
+        "match": "\\bReebok\\b|\\bUnder\\s+Armour\\b|\\bNew\\s+Balance\\b",
+        "to": "athletic-wear"
+      },
+      {
+        "match": "\\bMcDonald'?s\\b|麦当劳|\\bKFC\\b|肯德基|\\bBurger\\s+King\\b",
+        "to": "a fast-food chain"
+      },
+      {
+        "match": "\\bHeineken\\b|\\bBudweiser\\b|\\bCorona\\b(?!\\s+Extra)",
+        "to": "a beer brand"
+      },
+      {
+        "match": "(?c)\\bCoca[- ]?Cola\\b|可口可乐|\\bPepsi\\b|百事可乐|\\bSprite\\b|雪碧|\\bFanta\\b|芬达",
+        "to": "a soft-drink can"
+      },
+      {
+        "match": "\\bStarbucks\\b|星巴克|\\bLuckin\\b|瑞幸",
+        "to": "a coffee shop"
+      },
+      {
+        "match": "\\bFerrari\\b|\\bLamborghini\\b|\\bBugatti\\b|\\bMaserati\\b|法拉利|兰博基尼",
+        "to": "a supercar"
+      },
+      {
+        "match": "\\bZara\\b|\\bBalenciaga\\b|\\bHermes\\b|\\bPrada\\b|\\bVersace\\b|\\bBurberry\\b|巴黎世家|爱马仕",
+        "to": "a fashion house"
+      },
+      {
+        "match": "(?c)\\bThreads\\b",
+        "to": "a social platform"
+      },
+      {
+        "match": "\\biPad\\b|\\biMac\\b|\\bAirPods\\b",
+        "to": "a tablet"
+      },
+      {
+        "match": "(?c)\\bWindows\\b",
+        "to": "a tech company"
+      },
+      {
+        "match": "\\bTAG\\s+Heuer\\b",
+        "to": "a watch brand"
+      },
+      {
+        "match": "\\bCasio\\b|\\bG-Shock\\b",
+        "to": "a watch brand"
+      },
+      {
+        "match": "\\bGarmin\\b|\\bFastrack\\b",
+        "to": "a watch brand"
+      },
+      {
+        "match": "\\bNivea\\b|妮维雅",
+        "to": "a skincare brand"
+      },
+      {
+        "match": "\\bAmerican\\s+Eagle\\b",
+        "to": "a denim brand"
+      },
+      {
+        "match": "\\bSupreme\\b",
+        "to": "a streetwear label"
+      },
+      {
+        "match": "\\bGlossier\\b|\\bFenty(?:\\s+Beauty)?\\b|\\bSkims\\b",
+        "to": "a beauty brand",
+        "tail": true
+      },
+      {
+        "match": "\\bBeats\\b(?=\\s*[\\)\\uff09])",
+        "to": "a headphone brand"
+      },
+      {
+        "match": "(?c)(?:\\bOff[-‑ ]?White\\b|\\bOFF[-‑ ]?WHITE\\b)(?!\\s*(?:or\\b|and\\b|cream|grey|gray|tone|tones|shade|palette|paper|panel|background|border|wall|canvas))",
+        "to": "a fashion house"
+      },
+      {
+        "match": "\\bWes\\s+Anderson\\b",
+        "to": "a symmetrical pastel production-design style"
+      },
+      {
+        "match": "\\b(?:a\\s+)?camera\\s+(?:EOS?\\s*)?R\\d+\\b",
+        "to": "a full-frame mirrorless camera"
+      },
+      {
+        "match": "\\b(?:a\\s+)?camera\\s+(?:EOS?\\s*)?SL\\d+\\b",
+        "to": "a full-frame mirrorless camera"
+      },
+      {
+        "match": "\\b(?:a\\s+)?camera\\s+Z\\d+\\b",
+        "to": "a full-frame mirrorless camera"
+      },
+      {
+        "match": "\\bcamera\\s+Eos\\b",
+        "to": "a full-frame mirrorless camera"
+      },
+      {
+        "match": "\\bsoft-drink can\\s+soda\\b",
+        "to": "can of soda"
+      },
+      {
+        "match": "\\bswoosh\\b",
+        "to": "emblem"
+      },
+      {
+        "match": "\\bwhole wide world\\b",
+        "to": "whole wide world"
+      },
+      {
+        "match": "苹果\\s*(?:庞大)?\\s*(?:风格|公司|发布会|设计师|生态|服务|标志|商业帝国|帝国|产品线|全家桶|总部|园区)",
+        "to": "consumer-tech"
+      },
+      {
+        "match": "(?:小米|华为|腾讯|阿里巴巴|字节跳动)\\s*(?:风格|公司|发布会|生态|产品)",
+        "to": "a tech company"
+      },
+      {
+        "match": "\\bSteve\\s+Jobs\\b",
+        "to": "a tech founder"
+      },
+      {
+        "match": "\\bWWDC\\b",
+        "to": "a developer conference"
+      },
+      {
+        "match": "\\bSpalding\\b",
+        "to": "a generic sportswear label"
+      },
+      {
+        "match": "\\bRed\\s+Bull\\b",
+        "to": "an energy drink"
+      },
+      {
+        "match": "\\bThe\\s+North\\s+Face\\b|\\bMoncler\\b|\\bArc'?teryx\\b",
+        "to": "an outdoor apparel brand"
+      },
+      {
+        "match": "\\bUMBRO\\b|\\bUmbro\\b|\\bNikeLab\\b",
+        "to": "an athletic-wear label"
+      },
+      {
+        "match": "\\bKawasaki\\b",
+        "to": "a motorcycle brand"
+      },
+      {
+        "match": "\\bphone[- ]?camera\\s+(?:Pro(?:\\s*Max)?|SE|Mini|Plus|\\d+\\w*)\\b",
+        "to": "phone camera"
+      },
+      {
+        "match": "(?<![\\w-])camera\\s+(?:Velvia\\s*\\d+|Pro\\s*400H)\\b",
+        "to": "film stock"
+      },
+      {
+        "match": "(?<![\\w-])camera\\s+(?:GFX\\s*\\d+\\w*|X100\\w*)\\b",
+        "to": "a full-frame mirrorless camera"
+      },
+      {
+        "match": "(?<![\\w-])camera\\s+Instax(?:\\s+Mini)?\\s*\\d*\\b",
+        "to": "instant camera"
+      },
+      {
+        "match": "\\b(?:a\\s+)?soft-drink can\\s+(?:Black|Zero|Diet|Light|Classic|Max|Original)?\\s*can\\b",
+        "to": "a soda can"
+      },
+      {
+        "match": "\\bsoft-drink can\\s+(?:Atlas|Sheet|Sequence)\\b",
+        "to": "a can label sheet"
+      },
+      {
+        "match": "\\bmodern car\\s+car\\b",
+        "to": "car",
+        "tail": true
+      },
+      {
+        "match": "\\b(?:modern car|sports car|supercar|hypercar)\\s+(?:race\\s+car|racecar)\\b",
+        "to": "race car",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bAim[eé]\\s+Leon\\s+Dore\\b",
+        "to": "Alden Row"
+      },
+      {
+        "match": "(?c)\\bRHUDE\\b",
+        "to": "Rooke"
+      },
+      {
+        "match": "(?c)\\bOnitsuka(?:\\s+Tiger)?\\s+(?:sneakers?|shoes?|trainers?)\\b|\\bASICS\\s+(?:sneakers?|shoes?|trainers?)\\b",
+        "to": "running shoes"
+      },
+      {
+        "match": "(?<=[“「\"])\\s*(?:M\\d\\w*|RS\\s?\\d\\w*|GT3(?:\\s+RS)?|GT2|CSL|911(?:\\s+GT3(?:\\s+RS)?)?|Chiron|Veyron|Hurac[aá]n|Aventador|Urus|Taycan|Cayman|Boxster)\\s*(?=[”」\"])",
+        "to": "AURELIS"
+      },
+      {
+        "match": "\\b(?:modern car|sports car|supercar|hypercar)\\s+(?:roundel|badge|emblem|wordmark)\\b",
+        "to": "a car badge",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bJeep\\b",
+        "to": "an off-road SUV"
+      },
+      {
+        "match": "\\b(?:modern car|sports car|supercar|hypercar)\\s+(?:CSL|GTS|CS|GT3(?:\\s+RS)?|GT2|RS\\s?\\d\\w*|M\\d\\w*)\\b",
+        "to": "a sports car",
+        "tail": true
+      },
+      {
+        "match": "\\b(?:modern car|sports car|supercar|hypercar)\\s+(?:Gloss\\s+)?(blue|yellow|red|black|white|green|silver|grey|gray|orange|purple|navy|teal)\\b",
+        "to": "deep $1",
+        "tail": true
+      },
+      {
+        "match": "\\b(?:modern car|sports car|supercar|hypercar)\\s+(?:crest|angle|proportion|silhouette|bodyline)\\b",
+        "to": "car $1",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bASICS\\b|\\bOnitsuka(?:\\s+Tiger)?\\b",
+        "to": "a running shoe brand"
+      },
+      {
+        "match": "\\ba watch brand chronograph\\b",
+        "to": "a luxury chronograph",
+        "tail": true
+      },
+      {
+        "match": "\\ban official energy drink\\b",
+        "to": "an energy drink",
+        "tail": true
+      },
+      {
+        "match": "\\ba watch brand\\b",
+        "to": "a watch",
+        "tail": true
+      },
+      {
+        "match": "\\ban energy drink brand\\b",
+        "to": "an energy drink",
+        "tail": true
+      },
+      {
+        "match": "\\bHasselblad\\s+(?:907X|X2D|500C|503CW)?(?:\\s+\\d+[A-Z]?)?",
+        "to": "a medium-format film camera"
+      },
+      {
+        "match": "\\bMamiya\\s+(?:RZ67|RB67|7\\s?II|645)?",
+        "to": "a medium-format film camera"
+      },
+      {
+        "match": "\\bContax\\s+(?:T2|T3|G2|645)?",
+        "to": "a compact film camera"
+      },
+      {
+        "match": "\\bBronica\\b",
+        "to": "a medium-format film camera"
+      },
+      {
+        "match": "\\bA24\\b",
+        "to": "an indie film studio"
+      },
+      {
+        "match": "\\b032c\\b",
+        "to": "a fashion magazine"
+      },
+      {
+        "match": "\\b(?:an indie film studio|an independent film studio)\\s+films\\b",
+        "to": "indie films",
+        "tail": true
+      },
+      {
+        "match": "\\b(?:an indie film studio|an independent film studio)\\s+aesthetic\\b",
+        "to": "an indie film aesthetic",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bSNICKERS\\b|\\bSnickers\\b",
+        "to": "a chocolate bar",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bKitKat\\b|\\bKit\\s+Kat\\b",
+        "to": "a chocolate bar",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bNutella\\b",
+        "to": "a hazelnut spread jar",
+        "tail": true
+      },
+      {
+        "match": "\\bAir\\s+Jordan\\b",
+        "to": "a retro basketball sneaker",
+        "tail": true
+      },
+      {
+        "match": "\\bT-?800\\b",
+        "to": "a chrome android",
+        "tail": true
+      },
+      {
+        "match": "\\bDJI\\s+(?:Osmo|Pocket|Mavic|Ronin)\\b|\\bDJI\\b|\\bOsmo\\b",
+        "to": "a compact camera",
+        "tail": true
+      },
+      {
+        "match": "\\bOnePlus\\s+\\w+|\\bOnePlus\\b",
+        "to": "a smartphone",
+        "tail": true
+      },
+      {
+        "match": "\\bPirelli\\b",
+        "to": "a tyre brand",
+        "tail": true
+      },
+      {
+        "match": "\\bFormula\\s*1\\b|\\bF1\\b(?=\\s+(?:car|race|driver|paddock|season))",
+        "to": "an open-wheel racing series",
+        "tail": true
+      },
+      {
+        "match": "\\ba chocolate bar\\s+(?:Dark\\s+)?chocolate bar\\b",
+        "to": "a dark chocolate bar",
+        "tail": true
+      },
+      {
+        "match": "\\ba hazelnut spread jar\\s+jar\\b",
+        "to": "a hazelnut spread jar",
+        "tail": true
+      },
+      {
+        "match": "\\ba retro basketball sneaker\\s+high-top sneakers\\b",
+        "to": "retro high-top sneakers",
+        "tail": true
+      },
+      {
+        "match": "\\ba (?:compact|mirrorless|film|instant)\\s+camera\\s+[A-Z][\\w-]*\\b",
+        "to": "a compact camera",
+        "tail": true
+      },
+      {
+        "match": "\\ba compact camera, a compact camera\\b",
+        "to": "a compact camera",
+        "tail": true
+      },
+      {
+        "match": "\\ban open-wheel racing series\\s+race\\b",
+        "to": "an open-wheel race",
+        "tail": true
+      },
+      {
+        "match": "\\ban open-wheel racing series\\s+car\\b",
+        "to": "an open-wheel race car",
+        "tail": true
+      },
+      {
+        "match": "\\ban open-wheel racing series\\b",
+        "to": "an open-wheel racing series",
+        "tail": true
+      },
+      {
+        "match": "(?c)\\bMcLaren\\b",
+        "to": "a real racing team"
+      },
+      {
+        "match": "(?c)\\bHaaland\\b",
+        "to": "a real footballer"
+      },
+      {
+        "match": "(?c)\\bErling\\s+Haaland\\b",
+        "to": "a real footballer"
+      },
+      {
+        "match": "(?c)\\bLEBRON\\b",
+        "to": "a real athlete name"
+      },
+      {
+        "match": "(?c)\\bLeBron\\b",
+        "to": "a real athlete name"
       }
     ]
   },
@@ -227,7 +937,7 @@
     "negation": "(?i)\\b(?:no|without|avoid|never)\\b[^.\\n]{0,20}\\b(?:logos?|brands?|trademarks?|watermarks?)\\b|不要(?:出现)?(?:任何)?(?:品牌|logo|标志|水印)|禁止(?:品牌|logo)"
   },
   "links": {
-    "note": "插件规则禁止提示词里出现链接；整条删掉 URL，保留周围文字。",
-    "match": "https?://\\S+"
+    "note": "插件规则禁止提示词里出现链接；整条删掉 URL，保留周围文字。除 http(s) 外还有 chatgpt:// 这类伪协议（上游用它做实体标注），一并删。",
+    "match": "(?:https?|[a-z][a-z0-9+.\\-]{2,12})://\\S+"
   }
 }

@@ -1,4 +1,12 @@
-// 同步：上游 data/cases.json → index.json（案例）+ templates.json（模板玩法）。
+// 同步：上游快照 → 各自的 index.json 形态文件。
+//
+//   index.json      案例库（freestylefly/awesome-gpt-image-2）
+//   templates.json  策展玩法（templates-src/*.json，手写）
+//   cookbook.json   风格手册（VigoZhao/AI-Visual-Prompt-Cookbook）
+//   trending.json   热门提示词（jau123/nanobanana-trending-prompts）
+//   promptfill.json 双语参数模板（TanShilongMario/PromptFill）
+//
+// 后三个各占一个独立文件，因为插件对每个源都有 5MB / 3000 条上限。
 //
 // node scripts/sync.mjs                 # 联网取上游 main 的 cases.json
 // node scripts/sync.mjs --from-file upstream/cases.json --commit 0999cbf     # 离线复现
@@ -11,9 +19,13 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { normalizeRecipe } from './recipe-format.mjs';
-import { cleanText, loadRules, screen } from './guard.mjs';
-import { collapseRepeats, orderRecipes, recipeFromCase } from './transform.mjs';
+import { loadRules, screen } from './guard.mjs';
+import { createAdmitter } from './admit.mjs';
+import { orderRecipes, recipeFromCase } from './transform.mjs';
 import { validateIndex } from './validate.mjs';
+import { REPO as VZ_REPO, recipesFromStyles } from './sources/vz.mjs';
+import { REPO as JAU_REPO, recipesFromPrompts } from './sources/jau.mjs';
+import { REPO as PF_REPO, recipesFromTemplates } from './sources/pf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const UPSTREAM = 'freestylefly/awesome-gpt-image-2';
@@ -35,15 +47,16 @@ async function fetchUpstream() {
 
 /**
  * 一次完整的转换：案例 → 配方 → 门禁 → 排序。纯函数，测试直接调。
+ * 门禁在 admit.mjs 里，四个源共用同一套判定。
  * @param {object} cases - upstream cases.json
  * @param {object} rules - loadRules() 的结果
  */
-export function build(cases, rules) {
+export function build(cases, rules, seen) {
   const list = Array.isArray(cases?.cases) ? cases.cases : [];
   const kept = [];
   const skipped = [];
   const notesById = new Map();
-  const seenPrompts = new Map();
+  const admit = createAdmitter(rules, seen);
 
   for (const kase of list) {
     let built;
@@ -53,120 +66,19 @@ export function build(cases, rules) {
       skipped.push({ id: kase?.id ?? null, reason: `mapping failed: ${error.message}` });
       continue;
     }
-    const { recipe, notes } = built;
-
-    // 去重：同一条提示词只留上游编号最大的（最新那条）。
-    const key = recipe.prompt.replace(/\s+/g, ' ').trim();
-    if (seenPrompts.has(key)) {
-      skipped.push({ id: kase.id, reason: `same prompt as case ${seenPrompts.get(key)}` });
+    const got = admit(built.recipe, { notes: built.notes });
+    if (got.reason) {
+      skipped.push({ id: kase.id, title: built.recipe.title.zh, reason: got.reason });
       continue;
     }
-
-    // 合规门禁：T1 跳过，T2 改写。
-    const verdict = screen({ title: recipe.title.zh, prompt: recipe.prompt }, rules);
-    if (verdict.skip) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: `${verdict.rule}: ${verdict.why} ("${verdict.hit}")` });
-      continue;
-    }
-    // 品牌替换常把短语并列写出（"A + A"），在 guard 之后收一遍
-    recipe.prompt = collapseRepeats(verdict.prompt);
-    if (typeof verdict.title === 'string' && verdict.title.trim() !== '') recipe.title = { ...recipe.title, zh: verdict.title.trim() };
-    const allNotes = [...notes, ...verdict.changes];
-
-    // summary 与空位默认值也要过门禁：它们会被用户看见、被填进提示词送模型，
-    // 之前只洗了 prompt，是漏的。
-    if (recipe.summary) {
-      const nextSummary = {};
-      for (const [lang, text] of Object.entries(recipe.summary)) {
-        const cleaned = cleanText(text, rules);
-        if (cleaned.risky) {
-          // 摘要里点名了不该出现的品牌/IP：整条摘要不展示，而不是留一段带品牌的话
-          continue;
-        }
-        nextSummary[lang] = cleaned.text;
-      }
-      recipe.summary = nextSummary;
-      if (recipe.summary.zh === undefined && recipe.summary.en === undefined) {
-        skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'summary named a brand or character that cannot be shown' });
-        continue;
-      }
-    }
-    for (const slot of recipe.slots ?? []) {
-      if (!slot.default) continue;
-      const cleaned = cleanText(slot.default, rules);
-      if (cleaned.risky) {
-        // 默认值点名了品牌/IP：换成中性的示例，别让「不填」这条路径把品牌送进提示词
-        slot.default = 'a classic example';
-      } else {
-        slot.default = cleaned.text;
-      }
-    }
-
-    // 有些「提示词」其实是代码或模板骨架：Python 片段、绘图函数、带说明文字的花括号。
-    // 这些交给图片模型只会得到废图，整条不收。
-    if (/\bdef\s+\w+\s*\(|\bself\.\w+\s*=|\bfunction\s*\w+\s*\(|drawx\(|=>\s*\{|:\s*\{\s*$/.test(recipe.prompt)) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'the prompt is code, not a description' });
-      continue;
-    }
-    // 真正的改坏只有一种形态：替换词紧挨着重复出现（"brand Cortelle Cortelle"）。
-    // 两个不同品牌各自换成同一个中性词是正常的，不能算错。
-    if (hasSplicedRewrite(recipe.prompt, verdict.substitutions)) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'a rewritten brand name is spliced twice in a row' });
-      continue;
-    }
-
-    // 挖掉合法的 {{slot}} 之后还留着花括号的，说明有破损占位或未解析的 JSON
-    const stray = String(recipe.prompt).replace(/\{\{\s*[A-Za-z][A-Za-z0-9_]{0,31}\s*\}\}/g, '');
-    if (/[{}]/.test(stray) && !String(recipe.prompt).trim().startsWith('{')) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'the prompt has a broken brace placeholder' });
-      continue;
-    }
-
-    // 最后仍要过一遍插件自己的格式化：格式不认的条目一律不收。
-    let checked;
-    try {
-      checked = normalizeRecipe(recipe);
-    } catch (error) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: `normalizeRecipe: ${error.message}` });
-      continue;
-    }
-    if (checked.prompt.length < 20) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'prompt too short after cleaning' });
-      continue;
-    }
-    // 短不等于不能用：中文一句话也能出图，所以只挡真正没有信息量的
-    // （不足 24 字，或整条就是一串占位符）。具体数字来自对上游短条目的实际抽查。
-    if (checked.prompt.replace(/\s+/g, '').length < 24) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: `prompt too thin to be a recipe (${checked.prompt.length} chars)` });
-      continue;
-    }
-    // xxx / 《XXX》 这类没填的占位符说明原文是「模板中的模板」，直接用会出废话。
-    if (/(?:^|[^a-zA-Z])x{3,}(?:[^a-zA-Z]|$)|《\s*(?:x{2,}|XXX)\s*》/i.test(checked.prompt)) {
-      skipped.push({ id: kase.id, title: recipe.title.zh, reason: 'prompt is a skeleton with unfilled placeholders (xxx / 《XXX》)' });
-      continue;
-    }
-
-    seenPrompts.set(key, kase.id);
+    const checked = got.recipe;
     if (kase.featured === true) checked.featured = true;
-    checked.createdAt = recipe.createdAt;
-    if (allNotes.length > 0) notesById.set(checked.id, allNotes);
+    checked.createdAt = built.recipe.createdAt;
+    if (got.notes.length > 0) notesById.set(checked.id, got.notes);
     kept.push(checked);
   }
 
   return { recipes: orderRecipes(kept), skipped, notes: Object.fromEntries(notesById) };
-}
-
-/** 替换词是否紧挨着重复（"Cortelle Cortelle" / "a camera a camera"）：这才是拼接错误。 */
-export function hasSplicedRewrite(prompt, substitutions) {
-  const low = String(prompt ?? '').toLowerCase();
-  for (const sub of Array.isArray(substitutions) ? substitutions : []) {
-    const made = String(sub?.made ?? '').toLowerCase().trim();
-    if (made.length < 4) continue;
-    if (low.includes(`${made} ${made}`)) return true;
-    const words = made.split(/\s+/).filter(Boolean);
-    if (words.length > 1 && low.includes(`${words.join(' ')} ${words.join(' ')}`)) return true;
-  }
-  return false;
 }
 
 /** 模板源：templates-src/*.json 里的手写玩法，逐条过同一套校验。 */
@@ -218,6 +130,65 @@ function readdirSorted(dir) {
   return readdirSync(dir).sort();
 }
 
+/**
+ * 三个新玩法源共用的构建流程：上游条目 → 配方 → 同一套门禁 → 保留。
+ * 与案例库完全一致，区别只在转换器和排序（jau123 按热度，另外两个按 id）。
+ * @param {'vz'|'jau'|'pf'} kind
+ * @param {{candidates: Array<{recipe: object, notes?: string[]}>, skipped: object[]}} mapped
+ * @param {object} rules
+ * @param {Map<string, string>} [seen] - 整次构建共用的去重表（跨源也去重）
+ */
+export function admitAll(mapped, rules, seen) {
+  const admit = createAdmitter(rules, seen);
+  const kept = [];
+  const skipped = [...mapped.skipped];
+  const notesById = new Map();
+  for (const item of mapped.candidates) {
+    const got = admit(item.recipe, { notes: item.notes });
+    if (got.reason) {
+      skipped.push({ id: item.recipe.id, title: item.recipe.title?.en ?? item.recipe.title?.zh, reason: got.reason });
+      continue;
+    }
+    if (got.notes.length > 0) notesById.set(got.recipe.id, got.notes);
+    kept.push(got.recipe);
+  }
+  return { recipes: kept, skipped, notes: Object.fromEntries(notesById) };
+}
+
+/** 上游快照的读取：三个新源都从 upstream/ 下的快照走，离线也能重跑。 */
+function snapshot(rel) {
+  const file = join(ROOT, rel);
+  if (!existsSync(file)) return null;
+  return JSON.parse(readFileSync(file, 'utf8'));
+}
+
+export const NEW_SOURCES = [
+  {
+    key: 'cookbook',
+    file: 'cookbook.json',
+    repo: VZ_REPO,
+    snapshot: 'upstream/vz/styles.json',
+    title: { zh: '海报风格手册', en: 'Poster style cookbook' },
+    from: (data) => recipesFromStyles(data),
+  },
+  {
+    key: 'trending',
+    file: 'trending.json',
+    repo: JAU_REPO,
+    snapshot: 'upstream/jau.json',
+    title: { zh: '热门提示词榜', en: 'Trending prompt board' },
+    from: (data) => recipesFromPrompts(data),
+  },
+  {
+    key: 'promptfill',
+    file: 'promptfill.json',
+    repo: PF_REPO,
+    snapshot: 'upstream/pf/templates.json',
+    title: { zh: '双语参数模板', en: 'Bilingual parameter templates' },
+    from: (data) => recipesFromTemplates(data?.config ?? []),
+  },
+];
+
 function indexFor(recipes, title, extra = {}) {
   return { format: 1, title, ...extra, updatedAt: new Date().toISOString(), recipes };
 }
@@ -227,15 +198,18 @@ async function main() {
   const fromFile = argOf('--from-file');
   const commit = argOf('--commit') ?? '';
 
-  const rules = loadRules();
+  const rulebook = loadRules();
   const { data, commit: liveCommit } = fromFile
     ? { data: JSON.parse(readFileSync(fromFile, 'utf8')), commit }
     : await fetchUpstream();
 
   if (!Array.isArray(data?.cases) || data.cases.length === 0) throw new Error('upstream has no cases');
 
-  const built = build(data, rules);
-  const tpl = buildTemplates(rules);
+  // 整次构建共用一张去重表：三个新源与案例库常常收录同一个爆款帖子
+  // （实测 index.json 与 trending.json 有 4 组提示词完全相同）。
+  const seen = new Map();
+  const built = build(data, rulebook, seen);
+  const tpl = buildTemplates(rulebook);
 
   const upstreamMeta = {
     repo: UPSTREAM,
@@ -258,6 +232,27 @@ async function main() {
   if (!a.ok) for (const e of a.errors) console.error(`  index error: ${e}`);
   if (!b.ok) for (const e of b.errors) console.error(`  templates error: ${e}`);
 
+  // 三个新玩法源：快照不存在就跳过（不是错误），这样只跑案例库也不会挂。
+  const extras = [];
+  for (const source of NEW_SOURCES) {
+    const raw = snapshot(source.snapshot);
+    if (raw === null) {
+      console.log(`${source.file}: skipped (no ${source.snapshot})`);
+      continue;
+    }
+    const mapped = source.from(raw);
+    const kept = admitAll(mapped, rulebook, seen);
+    const doc = indexFor(kept.recipes, source.title, {
+      upstream: { repo: source.repo, fetchedAt: new Date().toISOString(), candidates: mapped.candidates.length, skipped: kept.skipped.length },
+    });
+    const verdict = validateIndex(doc);
+    console.log(`${source.file}: ${mapped.candidates.length} mapped, ${kept.recipes.length} kept, ${kept.skipped.length} skipped, ${verdict.stats.mb ?? '?'} MB`);
+    if (!verdict.ok) for (const e of verdict.errors.slice(0, 12)) console.error(`  ${source.key} error: ${e}`);
+    extras.push({ source, doc, verdict, kept });
+  }
+
+  const failed = !a.ok || !b.ok || extras.some((e) => !e.verdict.ok);
+
   const report = {
     at: new Date().toISOString(),
     upstream: upstreamMeta,
@@ -266,9 +261,15 @@ async function main() {
     skipped: built.skipped,
     templateSkipped: tpl.skipped,
     notes: built.notes,
+    sources: Object.fromEntries(
+      extras.map(({ source, doc, verdict, kept }) => [
+        source.key,
+        { repo: source.repo, file: source.file, recipes: doc.recipes.length, stats: verdict.stats, skipped: kept.skipped, notes: kept.notes },
+      ]),
+    ),
   };
 
-  if (!a.ok || !b.ok) {
+  if (failed) {
     if (!checkOnly) writeFileSync(REPORT, `${JSON.stringify(report, null, 2)}\n`);
     throw new Error('validation failed; nothing was written');
   }
@@ -291,6 +292,7 @@ async function main() {
   writeIfChanged(join(ROOT, 'index.json'), index);
   if (hasTemplates) writeIfChanged(join(ROOT, 'templates.json'), templates);
   else if (existsSync(join(ROOT, 'templates.json'))) console.log('templates.json: left as it is (templates-src is empty)');
+  for (const { source, doc } of extras) writeIfChanged(join(ROOT, source.file), doc);
   writeFileSync(REPORT, `${JSON.stringify(report, null, 2)}\n`);
   console.log(`build-report.json: ${built.skipped.length} skipped entries recorded`);
 }

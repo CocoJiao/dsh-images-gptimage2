@@ -1,15 +1,18 @@
 // 成品索引的准入校验。用插件自己的 normalizeRecipe（scripts/recipe-format.mjs 是它的副本），
 // 不另写一套规则——插件认什么，这里就认什么。
 //
-// node scripts/validate.mjs [index.json] [templates.json]
+// node scripts/validate.mjs [index.json …]   # 不带参数就校验根下全部索引文件
 
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { CATEGORIES, normalizeRecipe } from './recipe-format.mjs';
 
 export const MAX_INDEX_BYTES = 5 * 1024 * 1024; // 插件 lib/library.mjs 的 MAX_INDEX_BYTES
+
+/** 仓库根下的索引文件。CLI 不带参数时全部校验，新增源不会漏检。 */
+export const INDEX_FILES = ['index.json', 'templates.json', 'cookbook.json', 'trending.json', 'promptfill.json'];
 export const MAX_RECIPES = 3000;
 
 /**
@@ -116,7 +119,7 @@ const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 function main() {
   const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
   const files = process.argv.slice(2);
-  const targets = files.length > 0 ? files : [join(ROOT, 'index.json'), join(ROOT, 'templates.json')];
+  const targets = files.length > 0 ? files : INDEX_FILES.filter((f) => existsSync(join(ROOT, f))).map((f) => join(ROOT, f));
   let failed = false;
   for (const file of targets) {
     let index;

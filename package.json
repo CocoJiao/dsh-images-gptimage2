@@ -2,9 +2,10 @@
   "name": "dsh-images-gptimage2",
   "private": true,
   "type": "module",
-  "description": "A DSH Images recipe source built from the GPT-Image 2 case library: the index the plugin reads, and the scripts that build it.",
+  "description": "Four DSH Images recipe sources (case library, poster cookbook, trending board, bilingual templates): the JSON indexes the plugin reads, and the scripts that build them.",
   "scripts": {
     "sync": "node scripts/sync.mjs",
+    "refresh": "node scripts/refresh.mjs",
     "validate": "node scripts/validate.mjs",
     "test": "node --test test/*.test.mjs"
   },

@@ -1,7 +1,12 @@
 name: sync
 
-# 每周一 05:17（UTC+8）从上游 awesome-gpt-image-2 拉一次 cases.json，
-# 转成 DSH Images 的配方索引。也可以手动触发。
+# 每周一 05:17（UTC+8）从四个上游各拉一次数据，转成 DSH Images 的配方索引。
+#   index.json       freestylefly/awesome-gpt-image-2        案例库
+#   templates.json   （本仓库 templates-src/*.json，手写）    策展玩法
+#   cookbook.json    VigoZhao/AI-Visual-Prompt-Cookbook      海报风格手册
+#   trending.json    jau123/nanobanana-trending-prompts      热门提示词榜
+#   promptfill.json  TanShilongMario/PromptFill              双语参数模板
+# 也可以手动触发。
 # 只有校验全过才提交；数据没变就不提交。
 on:
   schedule:
@@ -32,12 +37,24 @@ jobs:
         with:
           node-version: 22
 
-      - name: 记下上游当前的 commit
+      - name: 记下四个上游当前的 commit
         id: upstream
         run: |
           sha=$(git ls-remote https://github.com/freestylefly/awesome-gpt-image-2 HEAD | cut -f1)
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
-          echo "上游 commit: $sha"
+          echo "案例库: $sha"
+          # 三个新源也各记一笔，方便回看这次构建对应哪一版上游
+          for repo in VigoZhao/AI-Visual-Prompt-Cookbook jau123/nanobanana-trending-prompts TanShilongMario/PromptFill; do
+            echo "$repo: $(git ls-remote https://github.com/$repo HEAD | cut -f1)"
+          done
+
+      - name: 刷新三个新源的快照
+        # 三个新源的转换器读 upstream/ 里提交的快照（离线可复现、测试对着真数据跑），
+        # 所以同步时先把快照取新的；取不到就继续用仓库里那一份，不让网络问题挡住构建。
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh.mjs
 
       - name: 测试
         run: node --test test/*.test.mjs
@@ -50,12 +67,13 @@ jobs:
 
       - name: 提交
         run: |
-          if git diff --quiet -- index.json templates.json; then
+          if git diff --quiet -- index.json templates.json cookbook.json trending.json promptfill.json upstream; then
             echo "索引没有变化"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.json templates.json build-report.json
+          git add index.json templates.json cookbook.json trending.json promptfill.json build-report.json
+          git add upstream/vz/styles.json upstream/jau.json upstream/pf/templates.json
           git commit -m "Sync with upstream $(git rev-parse --short ${{ steps.upstream.outputs.sha }})"
           git push
