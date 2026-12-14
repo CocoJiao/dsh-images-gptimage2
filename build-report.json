@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-07T02:32:53.090Z",
+  "at": "2026-12-14T09:31:40.122Z",
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+    "commit": "be4b47c4fb7d6b4bdabfe6e45592588e427ed91c",
     "cases": 546,
-    "fetchedAt": "2026-12-07T02:32:48.868Z",
+    "fetchedAt": "2026-12-14T09:31:34.707Z",
     "skipped": 69
   },
   "index": {
@@ -1223,17 +1223,17 @@
     "cookbook": {
       "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
       "file": "cookbook.json",
-      "recipes": 328,
+      "recipes": 335,
       "stats": {
-        "recipes": 328,
-        "normalized": 328,
-        "bytes": 1925016,
-        "mb": 1.84,
-        "withCover": 328,
+        "recipes": 335,
+        "normalized": 335,
+        "bytes": 1959423,
+        "mb": 1.87,
+        "withCover": 335,
         "withInputs": 8,
-        "withSlots": 328,
+        "withSlots": 335,
         "categories": {
-          "editorial": 214,
+          "editorial": 221,
           "illustration": 31,
           "product": 48,
           "photo": 35
@@ -1748,6 +1748,17 @@
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-december-moods": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-december-oversized": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-december-oversized-2": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-duotone-step-window-editorial": [
           "baked 4 variables so the template fits 8 blanks"
         ],
@@ -1860,6 +1871,9 @@
         "vz-high-end-beverage-torn-paper-col-2akw1": [
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
+        ],
+        "vz-honest-shadows": [
+          "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-hot-ink-comic-poster": [
           "baked 4 variables so the template fits 8 blanks",
@@ -2106,6 +2120,9 @@
           "baked 5 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-on-my-way": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-op-stripe-card-editorial": [
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
@@ -2235,6 +2252,9 @@
           "baked 3 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-said-vs-did": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-salvage-body-editorial": [
           "baked 3 variables so the template fits 8 blanks"
         ],
@@ -2316,6 +2336,10 @@
           "brand names became neutral descriptions"
         ],
         "vz-slice-signal-editorial-set-02": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
+        "vz-small-comforts": [
           "baked 3 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],

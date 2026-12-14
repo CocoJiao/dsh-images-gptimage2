@@ -18747,6 +18747,391 @@
     ]
   },
   {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "December Moods",
+    "style_slug": "december-moods",
+    "style_summary": "Chromatic Gesture Characters posters about December moods: a figure built from a few big colour shapes on off-white paper, where the sense organ that belongs to the mood is drawn largest (an eavesdropping ear, a nose that smells pie, a yawning mouth, feet sticking out of a short blanket). Instantly readable and friendly, never grotesque. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact small caption, 2 to 3 words",
+      "SUBJECT": "The figure: hair, clothing colours, posture and mood",
+      "SUBJECT_ACTION": "The one sense organ drawn largest, what it is sensing and the tiny thing it reacts to",
+      "DESIGN_DIRECTION": "Where the figure and the giant body part sit, what is cropped, caption position and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the sense organ that belongs to the mood is drawn largest (ear, nose, mouth, feet). It must be recognisable at a glance and friendly, never grotesque.",
+      "[CORE] Figures are built from a few bold asymmetric cut-paper-like shapes: broad curves, wedges and rounded folded masses. Anatomy is elastically exaggerated but connected and legible.",
+      "[CORE] Palette on neutral off-white paper #F3F1EB: hot pink #F553D2 shifting into coral red #F42726 for exposed skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes.",
+      "[CORE] Economical faces: black eye or eyelid marks, brows and a small mouth. No white eye shapes, no detailed modelling. The head is small.",
+      "[CORE] Matte screen-print finish: fine low-contrast stipple inside colour blocks, smooth local pink-to-coral gradients, soft darkening only at overlaps. Clean contours; no glossy 3D or toy shading.",
+      "[CORE] Exactly one small bold black uppercase grotesk caption of 2 to 4 words in free paper. No other wording.",
+      "[FLEX] Which organ is enlarged changes per case: an ear turned toward a whisper, a nose following a smell, a mouth wide open in a yawn, two feet out in the cold.",
+      "[FLEX] Posture, crop and viewpoint change per case; the giant part may bleed off an edge. Caption position moves to whichever corner is free.",
+      "[FLEX] One tiny cause or companion object is allowed: two tiny whispering figures, a small steaming pie, a small mug, a blanket that is too short. Small black motion marks (a scent line, shiver marks) are allowed."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, shop names or readable screens.",
+      "More than one enlarged organ in the same picture; realistic or anatomical detail inside the ear, nose or mouth; anything scary or disgusting.",
+      "White eye shapes, realistic faces, realistic skin, glossy 3D or toy rendering.",
+      "Santa figures, religious imagery or licensed holiday characters.",
+      "Extra captions, speech bubbles, arrows, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No new reference images. The series applies the house style Chromatic Gesture Characters to December moments.",
+        "mechanism": "Scale follows attention: the sense that the mood runs on takes over the picture.",
+        "print_language": "Flat editorial screen-print: big colour shapes, local pink-to-coral gradients, fine stipple, one quiet caption."
+      },
+      "energy": {
+        "density": "About 50 to 65 percent active, the rest calm off-white paper",
+        "layering": "Paper, a few interlocking colour masses, one tiny object, one caption",
+        "disorder": "Fine print stipple only; contours stay clean",
+        "tension": "Scale contrast between one gigantic sense organ and the tiny thing it is reacting to"
+      },
+      "signature": {
+        "three_second_test": "Cover the caption and the mood still reads from the giant organ alone.",
+        "label_logic": "The caption is what the person would mutter in that moment (I HEARD THAT, COLD FEET). It names the mood, not the picture."
+      },
+      "series_constants": "Off-white paper, pink-to-coral skin, cobalt and emerald clothing, one gigantic sense organ, one tiny cause, one small black caption."
+    },
+    "composition": {
+      "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+      "structure": "The giant organ takes up to half of the canvas and points at the tiny thing it senses, usually across a diagonal or along the ground line. 16:9 lays the same relation out across the width.",
+      "contact": "The organ stays attached to the figure and reads as part of them; the face is never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one caption of 2 to 4 words on one line, small, in free paper near a corner, spelled exactly, once, no punctuation."
+    },
+    "color_palette": {
+      "paper": "#F3F1EB",
+      "hot_pink": "#F553D2",
+      "coral_red": "#F42726",
+      "cobalt_blue": "#293EA1",
+      "emerald": "#13785D",
+      "near_black": "#0E0F0E"
+    },
+    "image_treatment": "Flat expressive editorial screen-print: fine low-contrast ink grain inside colour and black forms, nearly plain paper, local soft pink-to-coral gradients and restrained darkening at overlaps. No global 3D volume, no toy gloss.",
+    "design_rules": [
+      "Enlarge exactly one sense organ: the one the mood runs on.",
+      "It must read at a glance and stay friendly.",
+      "Show the tiny thing it reacts to, at true scale.",
+      "Skin is pink to coral; clothing is cobalt and emerald only.",
+      "A set of four never repeats the enlarged organ."
+    ],
+    "do": [
+      "Keep the inside of the ear, nose or mouth as simple flat shapes.",
+      "Pick moods a stranger recognises in one second.",
+      "Check the caption spelling at full resolution."
+    ],
+    "avoid": [
+      "Enlarging several organs at once.",
+      "Realistic or unpleasant anatomical detail.",
+      "White eyes, glossy 3D.",
+      "Extra props, extra words."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} editorial art poster on neutral off-white paper #F3F1EB; if 16:9, compose it natively as a wide landscape. FIGURE: {SUBJECT} Built from a few bold cut-paper-like shapes: hot pink #F553D2 shifting into coral red #F42726 for skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes. THE EXAGGERATION: {SUBJECT_ACTION} Only this one sense organ is enlarged; it is instantly recognisable and friendly, never grotesque. Everything else stays small. LAYOUT: {DESIGN_DIRECTION} Calm empty paper around the figure, at most one thin ground line. TEXT: exactly \"{MAIN_TEXT}\" once, small bold black uppercase grotesk caption in free paper, no punctuation. No other words or logos. PRINT FINISH: crisp cut-shape contours, flat broad colour masses, smooth local pink-to-coral gradients, soft darkening only at overlaps, fine low-contrast print stipple. No glossy 3D, no toy shading, no realistic anatomy, no white eye shapes. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "white sclera, glossy 3D toy, realistic anatomy, realistic skin, clothing seams, clutter, arrows, speech bubble, extra wording, misspelled caption, brand, logo, watermark, signature, disconnected hands, extra limbs, more than one enlarged organ, realistic ear canal, nostril hair, teeth detail, saliva, grotesque or scary distortion, coarse distressed texture, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "i-heard-that",
+        "values": {
+          "MAIN_TEXT": "I HEARD THAT",
+          "SUBJECT": "A man with short black hair seen in profile facing left, a flat suspicious expression, arms crossed, in an emerald sweater and cobalt trousers, black shoes.",
+          "SUBJECT_ACTION": "his ear is gigantic, taller than his torso, a smooth pink shell turned toward two tiny cobalt figures who stand far behind him whispering to each other.",
+          "DESIGN_DIRECTION": "In 9:16: he sits on a low black block at the bottom left, facing left; the giant ear rises behind his head into the upper right; the two tiny figures stand at the bottom right on the ground line; caption in the top left corner. In 16:9: he sits on the ground hugging his knees, left of centre, facing left; the giant ear fills the centre; the two tiny figures stand at the bottom right; caption in the top left corner."
+        }
+      },
+      {
+        "case_name": "something-is-baking",
+        "values": {
+          "MAIN_TEXT": "SOMETHING IS BAKING",
+          "SUBJECT": "A person with short black hair, eyes closed and a small smile, in a cobalt coat with an emerald scarf flying behind, leaning forward on tiptoe with hands clasped behind the back.",
+          "SUBJECT_ACTION": "the nose is gigantic and stretches far out in front of the face like a long pink club, following one thin black scent line that rises from a tiny golden pie on the ground.",
+          "DESIGN_DIRECTION": "In 9:16: the figure leans in from the left at mid height; the nose extends to the right edge; the scent line drops to the pie at the bottom right; caption at the top, above the figure. In 16:9: the figure leans in from the left; the nose stretches across the centre to the right; the pie sits at the bottom right; caption in the top left corner."
+        }
+      },
+      {
+        "case_name": "one-big-yawn",
+        "values": {
+          "MAIN_TEXT": "ONE BIG YAWN",
+          "SUBJECT": "A person with messy black hair, eyes shut, in cobalt pyjamas with thin white piping and buttons, one fist stretched up and the other hand holding a tiny green mug.",
+          "SUBJECT_ACTION": "the mouth is gigantic, wide open in a yawn bigger than the whole head, a smooth coral red inside with a simple round tongue.",
+          "DESIGN_DIRECTION": "In 9:16: the figure stands and fills the height, the fist at the top left, the open mouth at the upper right, the mug at the lower right; caption in the bottom left corner. In 16:9: the figure leans back diagonally across the width, the fist at the left, the open mouth at the top centre, the mug at the right; caption in the bottom left corner."
+        }
+      },
+      {
+        "case_name": "cold-feet",
+        "values": {
+          "MAIN_TEXT": "COLD FEET",
+          "SUBJECT": "A person with dark hair lying on their back, an emerald blanket pulled up to the nose, worried eyes peeking over it, cobalt pyjama trousers showing at the ankles.",
+          "SUBJECT_ACTION": "the two feet are gigantic, sticking straight up out of the end of the short blanket with their soles toward the viewer, toes spread, with small black shiver marks beside them.",
+          "DESIGN_DIRECTION": "In 9:16: the head at the bottom left, the body lying along the bottom, the two giant feet rising at the right to mid height; caption in the top left corner. In 16:9: the head at the left, the blanket stretching along the bottom, the two giant feet at the right filling the height; caption in the top left corner."
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "December Oversized",
+    "style_slug": "december-oversized",
+    "style_summary": "Chromatic Gesture Characters posters about small December moments: a figure built from a few big colour shapes on off-white paper, where the hand or body part doing the job is drawn gigantic and the object it deals with is tiny. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact small caption, 2 to 4 words",
+      "SUBJECT": "The figure: hair, clothing colours, posture and mood",
+      "SUBJECT_ACTION": "The one body part drawn gigantic, what it is doing and the tiny object it touches",
+      "DESIGN_DIRECTION": "Where the figure and the giant body part sit, what is cropped, caption position and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the body part that does the job is drawn gigantic; the object it deals with is tiny and at true scale.",
+      "[CORE] Figures are built from a few bold asymmetric cut-paper-like shapes: broad curves, wedges and rounded folded masses. Anatomy is elastically exaggerated but connected and legible.",
+      "[CORE] Palette on neutral off-white paper #F3F1EB: hot pink #F553D2 shifting into coral red #F42726 for exposed skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes.",
+      "[CORE] Economical faces: black eye or eyelid marks, brows and a small mouth. No white eye shapes, no detailed modelling. The head is small.",
+      "[CORE] Matte screen-print finish: fine low-contrast stipple inside colour blocks, smooth local pink-to-coral gradients, soft darkening only at overlaps. Clean contours; no glossy 3D or toy shading.",
+      "[CORE] Exactly one small bold black uppercase grotesk caption of 2 to 4 words in free paper. No other wording.",
+      "[FLEX] Which body part is enlarged changes per case: an arm reaching for the alarm clock, a finger closing a laptop, two hands hugging a badly wrapped gift, a hand holding a remote.",
+      "[FLEX] Posture, crop and viewpoint change per case; the giant part may bleed off an edge. Caption position moves to whichever corner is free.",
+      "[FLEX] Small seasonal props are allowed when they are the object of the action: an alarm clock, a laptop, a gift with a cream ribbon, a remote control. A huge duvet or blanket in cobalt or emerald may cover the rest of the body."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, shop names or readable screens.",
+      "More than one enlarged body part in the same picture, or an enlarged head.",
+      "White eye shapes, realistic faces, realistic skin, glossy 3D or toy rendering.",
+      "Santa figures, religious imagery or licensed holiday characters.",
+      "Extra captions, speech bubbles, arrows, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No new reference images. The series applies the house style Chromatic Gesture Characters to December moments.",
+        "mechanism": "Scale follows effort: whatever part of the body is doing the work takes over the picture.",
+        "print_language": "Flat editorial screen-print: big colour shapes, local pink-to-coral gradients, fine stipple, one quiet caption."
+      },
+      "energy": {
+        "density": "About 50 to 65 percent active, the rest calm off-white paper",
+        "layering": "Paper, a few interlocking colour masses, one tiny object, one caption",
+        "disorder": "Fine print stipple only; contours stay clean",
+        "tension": "Scale contrast between one gigantic body part and one tiny object"
+      },
+      "signature": {
+        "three_second_test": "Cover the caption and the action still reads from the giant body part alone.",
+        "label_logic": "The caption is a short phrase people say to themselves in December (FIVE MORE MINUTES). It names the moment, not the picture."
+      },
+      "series_constants": "Off-white paper, pink-to-coral skin, cobalt and emerald clothing, one gigantic body part, one tiny object, one small black caption."
+    },
+    "composition": {
+      "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+      "structure": "The giant body part crosses most of the canvas, often on a diagonal, and leads the eye to the tiny object. The small head sits at one end. 16:9 lays the same gesture out across the width.",
+      "contact": "The contact between the giant part and the tiny object must be visible; the face is never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one caption of 2 to 4 words on one line, small, in free paper near a corner, spelled exactly, once, no punctuation."
+    },
+    "color_palette": {
+      "paper": "#F3F1EB",
+      "hot_pink": "#F553D2",
+      "coral_red": "#F42726",
+      "cobalt_blue": "#293EA1",
+      "emerald": "#13785D",
+      "near_black": "#0E0F0E"
+    },
+    "image_treatment": "Flat expressive editorial screen-print: fine low-contrast ink grain inside colour and black forms, nearly plain paper, local soft pink-to-coral gradients and restrained darkening at overlaps. No global 3D volume, no toy gloss.",
+    "design_rules": [
+      "Enlarge exactly one body part: the one doing the job.",
+      "Keep the object tiny and at true scale.",
+      "Build the figure from a few large shapes; no small details on clothing.",
+      "Skin is pink to coral; clothing is cobalt and emerald only.",
+      "A set of four never repeats the enlarged body part."
+    ],
+    "do": [
+      "Let the giant part bleed off an edge when it helps the gesture.",
+      "Pick moments a stranger recognises in one second.",
+      "Check the caption spelling at full resolution."
+    ],
+    "avoid": [
+      "Enlarging the head or several parts at once.",
+      "White eyes, realistic anatomy, glossy 3D.",
+      "Extra props, extra words, seasonal clichés as decoration."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} editorial art poster on neutral off-white paper #F3F1EB; if 16:9, compose it natively as a wide landscape. FIGURE: {SUBJECT} Built from a few bold cut-paper-like shapes: hot pink #F553D2 shifting into coral red #F42726 for skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes. THE EXAGGERATION: {SUBJECT_ACTION} Everything else stays small; the object involved is tiny and at true scale. LAYOUT: {DESIGN_DIRECTION} Calm empty paper around the figure, at most one thin ground line. TEXT: exactly \"{MAIN_TEXT}\" once, small bold black uppercase grotesk caption in free paper, no punctuation. No other words or logos. PRINT FINISH: crisp cut-shape contours, flat broad colour masses, smooth local pink-to-coral gradients, soft darkening only at overlaps, fine low-contrast print stipple. No glossy 3D, no toy shading, no realistic anatomy, no white eye shapes. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "white sclera, glossy 3D toy, realistic anatomy, realistic skin, clothing seams, clutter, arrows, speech bubble, extra wording, misspelled caption, brand, logo, watermark, signature, disconnected hands, extra limbs, more than one exaggerated body part, grotesque or scary distortion, coarse distressed texture, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "five-more-minutes",
+        "values": {
+          "MAIN_TEXT": "FIVE MORE MINUTES",
+          "SUBJECT": "A person with dark wavy hair asleep on a cream pillow, eyes closed, smiling, buried under a huge cobalt duvet.",
+          "SUBJECT_ACTION": "one arm is gigantic and impossibly long, stretching out from under the duvet to press a tiny green alarm clock with one fingertip.",
+          "DESIGN_DIRECTION": "In 9:16: the head at the bottom left, the duvet filling the bottom half, the pink arm rising diagonally to the alarm clock near the top right; caption in the top left corner. In 16:9: the head at the top left, the duvet filling the left and bottom, the pink arm stretching across the width to the alarm clock at the bottom right; caption on the right, above the arm."
+        }
+      },
+      {
+        "case_name": "out-of-office",
+        "values": {
+          "MAIN_TEXT": "OUT OF OFFICE",
+          "SUBJECT": "A person with short black hair leaning back with one hand behind their head, eyes closed, smiling, in an emerald top and cobalt trousers, black shoes.",
+          "SUBJECT_ACTION": "one hand is gigantic and a single huge finger presses a tiny cream laptop shut on the floor.",
+          "DESIGN_DIRECTION": "In 9:16: the figure reclines at the top left; the giant finger comes down the right side to the laptop at the bottom centre; caption at the left edge, mid height. In 16:9: the figure reclines at the left; the arm extends to the right into the giant hand, the finger pressing the laptop at the bottom right; caption in the top right corner, in two lines."
+        }
+      },
+      {
+        "case_name": "wrap-it-anyway",
+        "values": {
+          "MAIN_TEXT": "WRAP IT ANYWAY",
+          "SUBJECT": "A woman with curly black hair, smiling with her tongue out, in a cobalt sweater, her small head peeking over the top of the gift.",
+          "SUBJECT_ACTION": "her two hands are huge and hug a gigantic lumpy gift wrapped in crumpled emerald paper, tied with a thin cream ribbon and a bow, one loose ribbon end trailing away.",
+          "DESIGN_DIRECTION": "In 9:16: the gift fills the centre and bottom, the head at the top, the hands wrapping around the front, the ribbon end curling at the bottom right; caption in the top right corner. In 16:9: the gift fills the left and centre, the head at the top, the ribbon end trailing off the right edge; caption on the right, in two lines."
+        }
+      },
+      {
+        "case_name": "one-more-episode",
+        "values": {
+          "MAIN_TEXT": "ONE MORE EPISODE",
+          "SUBJECT": "A person with a black hair bun, wide awake eyes, wrapped up completely in a huge emerald blanket so that only the small pink face peeks out.",
+          "SUBJECT_ACTION": "one hand is gigantic and comes out of the blanket holding a tiny cobalt remote control, a soft cream beam of screen light falling across it.",
+          "DESIGN_DIRECTION": "In 9:16: the blanket fills the canvas from the bottom, the face at the top left, the giant hand at the right pointing the remote off the right edge; caption in the top right corner. In 16:9: the blanket rolls across the full width, the face at the top centre, the giant hand at the right holding the remote; caption at the top, right of the face, in two lines."
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "December Oversized 2",
+    "style_slug": "december-oversized-2",
+    "style_summary": "Chromatic Gesture Characters posters about small December moments: a figure built from a few big colour shapes on off-white paper, where the one body part doing the job is drawn gigantic and the object it deals with is tiny. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact small caption, 2 to 4 words",
+      "SUBJECT": "The figure: hair, clothing colours, posture and mood",
+      "SUBJECT_ACTION": "The one body part drawn gigantic, what it is doing and the tiny object it touches",
+      "DESIGN_DIRECTION": "Where the figure and the giant body part sit, what is cropped, caption position and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the body part that does the job is drawn gigantic; the object it deals with is tiny and at true scale.",
+      "[CORE] Figures are built from a few bold asymmetric cut-paper-like shapes: broad curves, wedges and rounded folded masses. Anatomy is elastically exaggerated but connected and legible.",
+      "[CORE] Palette on neutral off-white paper #F3F1EB: hot pink #F553D2 shifting into coral red #F42726 for exposed skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes.",
+      "[CORE] Economical faces: black eye or eyelid marks, brows and a small mouth. No white eye shapes, no detailed modelling. The head is small.",
+      "[CORE] Matte screen-print finish: fine low-contrast stipple inside colour blocks, smooth local pink-to-coral gradients, soft darkening only at overlaps. Clean contours; no glossy 3D or toy shading.",
+      "[CORE] Exactly one small bold black uppercase grotesk caption of 2 to 4 words in free paper. No other wording.",
+      "[FLEX] Which body part is enlarged changes per case: striding legs, a scrolling hand, a reaching arm over a full belly, two hands in a tangle.",
+      "[FLEX] Posture, crop and viewpoint change per case; the giant part may bleed off an edge. Caption position moves to whichever corner is free.",
+      "[FLEX] Small seasonal props in red, cream and green are allowed when they are the tiny object of the action: a gift bag, a cookie, string lights."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, shop names or readable screens.",
+      "More than one enlarged body part in the same picture, or an enlarged head.",
+      "White eye shapes, realistic faces, realistic skin, glossy 3D or toy rendering.",
+      "Santa figures, religious imagery or licensed holiday characters.",
+      "Extra captions, speech bubbles, arrows, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No new reference images. The series applies the house style Chromatic Gesture Characters to December moments.",
+        "mechanism": "Scale follows effort: whatever part of the body is doing the work takes over the picture.",
+        "print_language": "Flat editorial screen-print: big colour shapes, local pink-to-coral gradients, fine stipple, one quiet caption."
+      },
+      "energy": {
+        "density": "About 50 to 65 percent active, the rest calm off-white paper",
+        "layering": "Paper, a few interlocking colour masses, one tiny object, one caption",
+        "disorder": "Fine print stipple only; contours stay clean",
+        "tension": "Scale contrast between one gigantic body part and one tiny object"
+      },
+      "signature": {
+        "three_second_test": "Cover the caption and the action still reads from the giant body part alone.",
+        "label_logic": "The caption is a short phrase people say to themselves in December (ONE MORE BITE). It names the moment, not the picture."
+      },
+      "series_constants": "Off-white paper, pink-to-coral skin, cobalt and emerald clothing, one gigantic body part, one tiny object, one small black caption."
+    },
+    "composition": {
+      "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+      "structure": "The giant body part crosses most of the canvas, often on a diagonal, and leads the eye to the tiny object. The small head sits at one end. 16:9 lays the same gesture out across the width.",
+      "contact": "The contact between the giant part and the tiny object must be visible; the face is never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one caption of 2 to 4 words on one line, small, in free paper near a corner, spelled exactly, once, no punctuation."
+    },
+    "color_palette": {
+      "paper": "#F3F1EB",
+      "hot_pink": "#F553D2",
+      "coral_red": "#F42726",
+      "cobalt_blue": "#293EA1",
+      "emerald": "#13785D",
+      "near_black": "#0E0F0E"
+    },
+    "image_treatment": "Flat expressive editorial screen-print: fine low-contrast ink grain inside colour and black forms, nearly plain paper, local soft pink-to-coral gradients and restrained darkening at overlaps. No global 3D volume, no toy gloss.",
+    "design_rules": [
+      "Enlarge exactly one body part: the one doing the job.",
+      "Keep the object tiny and at true scale.",
+      "Build the figure from a few large shapes; no small details on clothing.",
+      "Skin is pink to coral; clothing is cobalt and emerald only.",
+      "A set of four never repeats the enlarged body part."
+    ],
+    "do": [
+      "Let the giant part bleed off an edge when it helps the gesture.",
+      "Pick moments a stranger recognises in one second.",
+      "Check the caption spelling at full resolution."
+    ],
+    "avoid": [
+      "Enlarging the head or several parts at once.",
+      "White eyes, realistic anatomy, glossy 3D.",
+      "Extra props, extra words, seasonal clichés as decoration."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} editorial art poster on neutral off-white paper #F3F1EB; if 16:9, compose it natively as a wide landscape. FIGURE: {SUBJECT} Built from a few bold cut-paper-like shapes: hot pink #F553D2 shifting into coral red #F42726 for skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes. THE EXAGGERATION: {SUBJECT_ACTION} Everything else stays small; the object involved is tiny and at true scale. LAYOUT: {DESIGN_DIRECTION} Calm empty paper around the figure, at most one thin ground line. TEXT: exactly \"{MAIN_TEXT}\" once, small bold black uppercase grotesk caption in free paper, no punctuation. No other words or logos. PRINT FINISH: crisp cut-shape contours, flat broad colour masses, smooth local pink-to-coral gradients, soft darkening only at overlaps, fine low-contrast print stipple. No glossy 3D, no toy shading, no realistic anatomy, no white eye shapes. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "white sclera, glossy 3D toy, realistic anatomy, realistic skin, clothing seams, clutter, arrows, speech bubble, extra wording, misspelled caption, brand, logo, watermark, signature, disconnected hands, extra limbs, more than one exaggerated body part, grotesque or scary distortion, coarse distressed texture, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "last-gift-run",
+        "values": {
+          "MAIN_TEXT": "LAST GIFT RUN",
+          "SUBJECT": "A woman with long black hair flying behind her, a small head in profile, an emerald coat and cobalt trousers, black shoes, rushing forward.",
+          "SUBJECT_ACTION": "her two legs are gigantic and stretched into one enormous stride across the canvas. One long pink arm reaches forward and dangles a tiny red gift bag from a fingertip.",
+          "DESIGN_DIRECTION": "In 9:16: the small head at the top, the body running diagonally down the canvas, the front leg bleeding off the bottom right; the gift bag hangs at the right; caption in the top right corner. In 16:9: the stride stretches across the full width, the head at the top left, the arm reaching right with the gift bag; caption in the top right corner."
+        }
+      },
+      {
+        "case_name": "add-to-cart",
+        "values": {
+          "MAIN_TEXT": "ADD TO CART",
+          "SUBJECT": "A woman with a black hair bun, eyes half closed and a small smile, an emerald turtleneck sweater, sitting curled up with her knees hugged to her chest.",
+          "SUBJECT_ACTION": "one hand and forearm are gigantic, bigger than her whole body, and hold a tiny cobalt phone, the thumb about to tap.",
+          "DESIGN_DIRECTION": "In 9:16: she sits at the bottom left; the giant arm rises to the top right holding the phone; caption in the bottom right corner. In 16:9: she sits at the left; the giant hand lies across the centre and right like a hill, the phone at its top right; caption in the bottom right corner."
+        }
+      },
+      {
+        "case_name": "one-more-bite",
+        "values": {
+          "MAIN_TEXT": "ONE MORE BITE",
+          "SUBJECT": "A person with short black hair, eyes closed, lying on their back, completely full, in a cobalt top.",
+          "SUBJECT_ACTION": "the belly is a gigantic cobalt dome and one long pink arm arches over it and down to pinch one tiny cookie from a small green plate on the floor.",
+          "DESIGN_DIRECTION": "In 9:16: the head at the top left, the belly filling the left and centre, the arm coming down the right side to the plate at the bottom; caption in the top right corner. In 16:9: the head at the top left, the belly filling the left and centre and bleeding off the bottom, the arm arching to the plate at the bottom right; caption in the top right corner."
+        }
+      },
+      {
+        "case_name": "untangle-the-lights",
+        "values": {
+          "MAIN_TEXT": "UNTANGLE THE LIGHTS",
+          "SUBJECT": "A woman with dark hair and a frowning, concentrating face, in a cobalt sweater, her small head low in the picture.",
+          "SUBJECT_ACTION": "both hands are gigantic and raised above her head, pulling at a tiny knotted ball of green string lights with red and cream bulbs; loose strands wrap around her wrists.",
+          "DESIGN_DIRECTION": "In 9:16: the hands fill the upper half, the head sits below between the arms, lights trail down to the bottom right; caption in the bottom left corner. In 16:9: she lies low across the width, the two giant hands raised above her with the knot between them, a strand trailing off to the right; caption in the bottom left corner."
+        }
+      }
+    ]
+  },
+  {
     "style_version": "1.0",
     "style_name": "Duotone Step Window Editorial",
     "style_slug": "duotone-step-window-editorial",
@@ -24172,6 +24557,134 @@
           "WARDROBE_STYLE": "no human figure, only product photography",
           "STYLE_FIDELITY_ANCHORS": "realistic beverage photography, fibrous torn paper bands, warm espresso palette, giant blurred serif text, micro menu notes, stains embedded in paper",
           "SOURCE_CONTENT_TO_AVOID": "no exact reference drink arrangement, no CU logo, no original black cup, no copied prices, no original menu copy"
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "Honest Shadows",
+    "style_slug": "honest-shadows",
+    "style_summary": "Warm, funny everyday-life risograph posters: one small deadpan person does something boring and well-behaved while their gigantic cobalt blue shadow does what they would really like to be doing. Three inks on cream paper, and one tiny label that states the boring reality.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact tiny label: the boring reality (a time, a place or a number), 2 to 3 words",
+      "SUBJECT": "The small person: hair or hat, red wardrobe, boring pose and the prop in their hands",
+      "SUBJECT_ACTION": "What the shadow does instead: the thing the person would really like to be doing",
+      "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the person does the boring thing, the shadow does the wanted thing. The shadow never copies the person's pose, and only the shadow moves.",
+      "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label.",
+      "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+      "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. The person is small: about one fifth of the canvas height in 9:16, about one third in 16:9.",
+      "[CORE] The shadow is the hero of the poster: ONE gigantic flat solid cobalt blue silhouette, attached to the person, with clearly the same body shape, hair or hat, filling most of the canvas and bleeding off one or two edges.",
+      "[CORE] Exactly one tiny bold black sans-serif uppercase label of 2 to 3 words in a free top corner, set in two lines. It names the boring reality; the picture supplies the joke. No headline and no other wording.",
+      "[CORE] Open cream paper with no room and no furniture beyond what the boring action needs; one thin stipple ground line.",
+      "[FLEX] The person's position (bottom left, bottom centre, bottom right), hair or hat, garment type and prop change per case, while the three inks and the character build stay fixed.",
+      "[FLEX] The shadow's action, its direction and which edges it bleeds off change per case. Small blue accents that belong to the shadow's action are allowed (Z shapes, splash drops, speed lines, a cape).",
+      "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways across the wall. In 9:16 it may rise from directly behind the person. Landscape versions are recomposed natively, never cropped from the vertical."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, company names, transit system names or existing characters; no named superhero, emblem or costume details on the caped shadow.",
+      "Children; the person is always an ordinary adult.",
+      "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+      "Rooms, walls, windows, train interiors, office interiors or extra props that are not needed to read the boring action.",
+      "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No external reference images. The style was written from an idea, not extracted from a reference set.",
+        "mechanism": "An object and its shadow that are not the same thing, after Shigeo Fukuda's shadow works: the shadow tells the truth the object hides.",
+        "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label continue the house style Everyday Riso."
+      },
+      "energy": {
+        "density": "About 55 to 65 percent active, the rest calm cream paper",
+        "layering": "Paper, one flat blue shadow, the small red person in front, one tiny label",
+        "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+        "tension": "Scale and behaviour contrast: a tiny still person against a giant moving shadow cropped by the edges"
+      },
+      "signature": {
+        "three_second_test": "Cover the label and the joke still reads: a small still person, a huge shadow doing something else.",
+        "label_logic": "The label is never a mood word. It is a flat fact of daily life (QUEUE NO. 47, MONDAY 8:59), so the image contradicts it."
+      },
+      "series_constants": "Three inks on cream paper, small deadpan red person, giant cobalt shadow doing something else, one tiny black label, one stipple ground line."
+    },
+    "composition": {
+      "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+      "structure": "9:16: person at the bottom, shadow fills the upper three quarters and bleeds off the top or a side. 16:9: person in a bottom corner, shadow stretches sideways from the shoes across the middle and the far side and bleeds off the far edge.",
+      "contact": "The join between person and shadow must stay visible; the person's face, hands and prop are never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one label, 2 to 3 words in two flush lines, very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once."
+    },
+    "color_palette": {
+      "cobalt_blue": "#2740D9",
+      "tomato_red": "#EF4A2B",
+      "near_black": "#1E1E1E",
+      "cream_paper": "#F3EADB"
+    },
+    "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+    "design_rules": [
+      "The shadow's action must be something the person plainly would rather do in that exact situation.",
+      "Only the shadow moves; the person stays still and deadpan.",
+      "The shadow keeps the person's body shape and hair or hat so the two read as one person.",
+      "Blue belongs to the shadow, red to the person, black to details and the label.",
+      "A set of four never repeats a person position or a shadow direction."
+    ],
+    "do": [
+      "Keep the person small and the shadow huge.",
+      "Pick everyday situations a stranger recognises in one second: queues, commutes, desks, chores.",
+      "Check the label spelling and the person-to-shadow join at full resolution."
+    ],
+    "avoid": [
+      "A big headline or a mood word as the label.",
+      "A shadow that only enlarges the person's pose.",
+      "Extra scenery, extra colours, grey halftone fills inside the shadow.",
+      "Gradients, 3D or photographic rendering."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary person with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same body shape. The shadow does NOT copy the person: {SUBJECT_ACTION} Only the shadow moves; the person stays still. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, no furniture, only a thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label reading \"{MAIN_TEXT}\" in two lines, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, train interior, extra furniture, headline, slogan, speech bubble, extra words, misspelled label, logo, brand, named superhero emblem, child, signature, watermark, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "queue-no-47",
+        "values": {
+          "MAIN_TEXT": "QUEUE NO. 47",
+          "SUBJECT": "Short black hair, a tomato red buttoned coat, red trousers and black shoes. The person stands perfectly still and bored, holding a small paper queue ticket, arms at their sides.",
+          "SUBJECT_ACTION": "it is dancing wildly, one leg kicked high, both arms thrown wide, head tilted back.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises on the wall behind and fills the upper three quarters, bleeding off the top and side edges; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and stretches sideways and up across the whole middle and right, bleeding off the top and right edges; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "monday-859",
+        "values": {
+          "MAIN_TEXT": "MONDAY 8:59",
+          "SUBJECT": "Short black hair, a tomato red suit jacket, red trousers, a tiny black tie and black shoes. The person stands stiff and upright, holding a small black briefcase in one hand and a paper coffee cup in the other.",
+          "SUBJECT_ACTION": "it is fast asleep, lying horizontally full length on its side, hugging a pillow that is also solid cobalt blue, with three small blue Z shapes floating above its head.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises behind them and lies across the upper three quarters, bleeding off the right edge; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and lies along the ground across the whole middle and right, bleeding off the right edge; label in the top right corner."
+        }
+      },
+      {
+        "case_name": "desk-lunch",
+        "values": {
+          "MAIN_TEXT": "DESK LUNCH",
+          "SUBJECT": "Short black bob hair, a tomato red sweater, red trousers and black shoes. The person sits hunched on a small stool at a tiny desk, staring at a small laptop and holding a sandwich.",
+          "SUBJECT_ACTION": "it is diving like a swimmer, body stretched out long, arms pointed forward, legs straight, with a few blue splash drops, clearly the same bob hair.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises from the stool in a long diagonal across the upper three quarters, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom right corner area, about one third of the canvas height; the shadow starts at the stool legs on the ground line and stretches horizontally across the whole middle and left, arms pointing left, bleeding off the left edge; label in the top right corner."
+        }
+      },
+      {
+        "case_name": "last-train",
+        "values": {
+          "MAIN_TEXT": "LAST TRAIN",
+          "SUBJECT": "A black beanie, a sleepy face, a tomato red puffer jacket, red trousers and black shoes. The person stands slumped and tired, one hand holding a hanging train strap above their head, the other holding a cream tote bag.",
+          "SUBJECT_ACTION": "it is flying like a superhero, body horizontal, one fist punched forward, a long plain cape streaming behind, with a few blue speed lines, clearly the same beanie.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises behind them and flies across the upper three quarters, bleeding off the top and right edges; label in the top left corner; no train interior. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and flies to the right across the whole middle and right, bleeding off the top and right edges; label in the top left corner."
         }
       }
     ]
@@ -35748,6 +36261,134 @@
     ]
   },
   {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "On My Way",
+    "style_slug": "on-my-way",
+    "style_summary": "Warm, funny everyday-life risograph posters about the small lies we text: one small deadpan person, fully dressed, calmly types on a phone while their gigantic cobalt blue shadow shows where they really still are (asleep, in the shower, half dressed, on the sofa). Three inks on cream paper, and one tiny label that is the message they just sent, plus the time.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact tiny label in two lines: the message that was just sent, then a time",
+      "SUBJECT": "The small person: hair or hat, red outerwear, bag, typing calmly on a phone",
+      "SUBJECT_ACTION": "Where the shadow really still is and what it is doing there",
+      "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the person says they are on their way; the shadow shows where they really still are. The shadow never copies the person's pose, and only the shadow moves.",
+      "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, the phone, a bag and the label.",
+      "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+      "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone. Fully dressed for outdoors in tomato red, standing still, looking down at a small black phone held in both hands. About one fifth of the canvas height in 9:16, about one third in 16:9.",
+      "[CORE] The shadow is the hero: ONE gigantic flat solid cobalt blue silhouette attached to the person's shoes, with clearly the same hair, filling most of the canvas and bleeding off one or two edges. Details inside it are thin bare-paper lines.",
+      "[CORE] Exactly one tiny bold black sans-serif uppercase label in a free top corner, two lines: the message that was sent, then a time. No headline and no other wording.",
+      "[CORE] Open cream paper with no room; one thin stipple ground line.",
+      "[FLEX] Hair or hat, outerwear, bag and position change per case, while the three inks and the character build stay fixed.",
+      "[FLEX] The place the shadow is still in changes per case (bed, shower, getting dressed, sofa). Small blue accents that belong to it are allowed: Z shapes, water drops, soap bubbles, a music note, steam, a flying sock.",
+      "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways. Landscape versions are recomposed natively, never cropped from the vertical."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, real apps, chat interfaces or readable message bubbles.",
+      "Children; the person is always an ordinary adult.",
+      "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+      "Rooms, walls, bathrooms, bedrooms or furniture drawn outside the shadow.",
+      "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No external reference images. The series applies the Honest Shadows drawing system to a new rule.",
+        "mechanism": "The shadow tells the truth the text message hides: it is still where the person really is.",
+        "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label, as in Honest Shadows."
+      },
+      "energy": {
+        "density": "About 55 to 65 percent active, the rest calm cream paper",
+        "layering": "Paper, one flat blue shadow with bare-paper line details, the small red person in front, one tiny label",
+        "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+        "tension": "Scale and behaviour contrast: a tiny composed person against a giant shadow that is nowhere near ready"
+      },
+      "signature": {
+        "three_second_test": "Cover the label and it still reads: a small dressed person typing, a huge shadow that is still in bed.",
+        "label_logic": "The label is the lie itself, stated flatly with a time (ON MY WAY 9:02 AM). The image contradicts it."
+      },
+      "series_constants": "Three inks on cream paper, small dressed red person typing on a phone, giant cobalt shadow still somewhere else, one tiny black two-line label, one stipple ground line."
+    },
+    "composition": {
+      "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+      "structure": "9:16: person at the bottom, shadow rises behind them and fills the upper three quarters. 16:9: person in the bottom left corner area, shadow stretches from the shoes across the middle and right and bleeds off the right edge.",
+      "contact": "The join between the person's shoes and the shadow must stay visible; the person's face, hands and phone are never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one label in two flush lines (the sent message, then a time), very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once."
+    },
+    "color_palette": {
+      "cobalt_blue": "#2740D9",
+      "tomato_red": "#EF4A2B",
+      "near_black": "#1E1E1E",
+      "cream_paper": "#F3EADB"
+    },
+    "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+    "design_rules": [
+      "The shadow shows a place the person plainly has not left yet.",
+      "The person is fully dressed and calm; only the shadow is busy.",
+      "The shadow keeps the person's hair or hat so the two read as one person.",
+      "Blue belongs to the shadow, red to the person, black to details and the label.",
+      "A set of four never repeats the place the shadow is still in."
+    ],
+    "do": [
+      "Keep the person small and the shadow huge.",
+      "Use messages everyone has sent: on my way, leaving now, five minutes.",
+      "Check the label spelling and the person-to-shadow join at full resolution."
+    ],
+    "avoid": [
+      "A big headline or a mood word as the label.",
+      "A shadow that only enlarges the person's pose.",
+      "Readable chat bubbles or app screens.",
+      "Extra scenery, extra colours, gradients, 3D or photographic rendering."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same person. The shadow does NOT copy the person: {SUBJECT_ACTION} It shows where the person really still is. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, one thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines reading {MAIN_TEXT}, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, bathroom tiles, bedroom, chat interface, message bubble, app screen, headline, slogan, speech bubble, extra words, misspelled label, logo, brand, child, nudity detail, signature, watermark, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "on-my-way-902am",
+        "values": {
+          "MAIN_TEXT": "\"ON MY WAY\" and \"9:02 AM\"",
+          "SUBJECT": "Messy black hair, a tomato red coat and red trousers, a black shoulder bag, black shoes. The person stands still and types on a small black phone.",
+          "SUBJECT_ACTION": "it is still in bed, fast asleep on its side under a big duvet, hugging a pillow, with three small blue Z shapes above its head.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper three quarters, bleeding off the right edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "leaving-now-715pm",
+        "values": {
+          "MAIN_TEXT": "\"LEAVING NOW\" and \"7:15 PM\"",
+          "SUBJECT": "A black bob, a tomato red puffer jacket with a striped scarf, red trousers, a small black bag, black shoes. The person stands still and types on a small black phone.",
+          "SUBJECT_ACTION": "it is still in the shower, head covered in foam, mouth wide open singing, under a blue shower head with falling drops, soap bubbles and one music note.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises to the left and fills the canvas, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes to the right and fills the right half, bleeding off the top and right edges; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "5-min-away-840pm",
+        "values": {
+          "MAIN_TEXT": "\"5 MIN AWAY\" and \"8:40 PM\"",
+          "SUBJECT": "A black beanie, a tomato red duffle coat and red trousers, a black backpack, black shoes. The person stands still and types on a small black phone.",
+          "SUBJECT_ACTION": "it is still getting dressed, hair wild, a toothbrush in its mouth, hopping on one leg while pulling on trousers, one striped sock flying in the air.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises straight up behind them and fills the upper three quarters, bleeding off the top edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "stuck-in-traffic-630pm",
+        "values": {
+          "MAIN_TEXT": "\"STUCK IN TRAFFIC\" and \"6:30 PM\"",
+          "SUBJECT": "Curly black hair, round glasses, a tomato red jacket and red trousers, a cream tote bag, red shoes. The person stands still and types on a small black phone.",
+          "SUBJECT_ACTION": "it is still on the sofa, slouched deep in the cushions, eating noodles from a bowl with chopsticks, steam rising, a remote control resting on its belly.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper two thirds, bleeding off the right edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+        }
+      }
+    ]
+  },
+  {
     "style_version": "1.0",
     "style_name": "Op Stripe Card Editorial",
     "style_slug": "op-stripe-card-editorial",
@@ -41930,6 +42571,134 @@
   {
     "schema_version": "2.2",
     "style_version": "1.0.0",
+    "style_name": "Said vs. Did",
+    "style_slug": "said-vs-did",
+    "style_summary": "Warm, funny everyday-life risograph posters about year-end claims: one small deadpan person poses with the proof of what they say they did this year, while their gigantic cobalt blue shadow shows what they actually did. Three inks on cream paper, and one tiny label that is the claim, plus the year.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact tiny label in two lines: the claim, then the year or a duration",
+      "SUBJECT": "The small person: hair or hat, red wardrobe, and the prop that proves the claim",
+      "SUBJECT_ACTION": "What the shadow actually did all year",
+      "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: the person poses with what they say they did; the shadow shows what they actually did. The shadow never copies the person's pose, and only the shadow moves.",
+      "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label.",
+      "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+      "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red, standing still and holding one small prop as proof. About one fifth of the canvas height in 9:16, about one third in 16:9.",
+      "[CORE] The shadow is the hero: ONE gigantic flat solid cobalt blue silhouette attached to the person's shoes, with clearly the same hair or hat, filling most of the canvas and bleeding off one or two edges.",
+      "[CORE] Exactly one tiny bold black sans-serif uppercase label in a free top corner, two lines: the claim, then the year or a duration. No headline and no other wording.",
+      "[CORE] Open cream paper with no room; one thin stipple ground line.",
+      "[FLEX] Hair or hat, garment, proof prop and position change per case, while the three inks and the character build stay fixed.",
+      "[FLEX] What the shadow did changes per case. Objects that belong to it are drawn in blue with halftone and bare-paper lines: a phone, a sofa, a tower of takeaway boxes, shopping bags.",
+      "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways. Landscape versions are recomposed natively, never cropped from the vertical."
+    ],
+    "source_content_to_avoid": [
+      "Real people, brands, logos, shop names, delivery company names, gym names or real apps.",
+      "Children; the person is always an ordinary adult.",
+      "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+      "Rooms, walls, kitchens, gyms or furniture drawn outside the shadow.",
+      "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No external reference images. The series applies the Honest Shadows drawing system to a new rule.",
+        "mechanism": "The shadow keeps the honest record of the year while the person presents the official one.",
+        "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label, as in Honest Shadows."
+      },
+      "energy": {
+        "density": "About 55 to 65 percent active, the rest calm cream paper",
+        "layering": "Paper, one flat blue shadow with its objects, the small red person in front, one tiny label",
+        "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+        "tension": "Scale and behaviour contrast: a tiny proud person against a giant shadow doing the opposite"
+      },
+      "signature": {
+        "three_second_test": "Cover the label and it still reads: a small person holding a book, a huge shadow scrolling a phone.",
+        "label_logic": "The label is the claim, stated like a line in a year-end summary (READ 24 BOOKS 2026). The image contradicts it."
+      },
+      "series_constants": "Three inks on cream paper, small red person holding proof, giant cobalt shadow doing what really happened, one tiny black two-line label, one stipple ground line."
+    },
+    "composition": {
+      "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+      "structure": "9:16: person at the bottom, shadow rises behind them and fills the upper three quarters. 16:9: person in a bottom corner, shadow stretches from the shoes across the rest of the width and bleeds off the far edge.",
+      "contact": "The join between the person's shoes and the shadow must stay visible; the person's face, hands and prop are never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one label in two flush lines (the claim, then the year or a duration), very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once, no slash or other punctuation."
+    },
+    "color_palette": {
+      "cobalt_blue": "#2740D9",
+      "tomato_red": "#EF4A2B",
+      "near_black": "#1E1E1E",
+      "cream_paper": "#F3EADB"
+    },
+    "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+    "design_rules": [
+      "The shadow's action must be the plain opposite of the claim.",
+      "The person stands still with the proof; only the shadow is busy.",
+      "The shadow keeps the person's hair or hat so the two read as one person.",
+      "Blue belongs to the shadow, red to the person, black to details and the label.",
+      "A set of four never repeats a claim or a shadow action."
+    ],
+    "do": [
+      "Keep the person small and the shadow huge.",
+      "Use claims people really make at the end of a year.",
+      "Check the label spelling and the person-to-shadow join at full resolution."
+    ],
+    "avoid": [
+      "A big headline or a mood word as the label.",
+      "A shadow that only enlarges the person's pose.",
+      "Brand names on boxes, bags or screens.",
+      "Extra scenery, extra colours, gradients, 3D or photographic rendering."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same person. The shadow does NOT copy the person: {SUBJECT_ACTION} It shows what the person actually did. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, one thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines reading {MAIN_TEXT}, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, kitchen, gym, brand, logo, shop name, delivery brand, app screen, headline, slogan, speech bubble, extra words, misspelled label, slash in the label, child, signature, watermark, border, mockup frame",
+    "examples": [
+      {
+        "case_name": "read-24-books",
+        "values": {
+          "MAIN_TEXT": "\"READ 24 BOOKS\" and \"2026\"",
+          "SUBJECT": "Short black hair, round glasses, a tomato red jacket and red trousers, black shoes. The person stands upright, hugging one small black book to their chest.",
+          "SUBJECT_ACTION": "it is lying on its back with its knees up, holding a phone above its face with both hands, scrolling, clearly the same hair and glasses.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper three quarters, bleeding off the top and right edges; label in the top left corner. In 16:9: the person at the bottom, left of centre, about one third of the canvas height; the shadow stretches from their shoes across the right half, bleeding off the top and right edges; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "gym-member",
+        "values": {
+          "MAIN_TEXT": "\"GYM MEMBER\" and \"12 MONTHS\"",
+          "SUBJECT": "A black ponytail with a red headband, a tomato red tracksuit with side stripes, a towel over one shoulder and a water bottle in one hand, black trainers. The person stands upright.",
+          "SUBJECT_ACTION": "it is fast asleep face down on a big sofa, one arm hanging off the edge, mouth open, with three small blue Z shapes above its head, clearly the same ponytail and headband.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises to the left and fills the upper three quarters, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom right corner area, about one third of the canvas height; the shadow stretches from their shoes to the left across the whole width, bleeding off the left edge; label in the top right corner."
+        }
+      },
+      {
+        "case_name": "cooked-at-home",
+        "values": {
+          "MAIN_TEXT": "\"COOKED AT HOME\" and \"2026\"",
+          "SUBJECT": "A white chef hat, a tomato red apron over a white top, black shoes. The person stands upright, holding a small black frying pan.",
+          "SUBJECT_ACTION": "it is walking while hugging a wobbling tower of takeaway boxes and food containers, a delivery bag hanging from one hand, sweat drops flying, clearly the same chef hat.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises behind them and fills the upper three quarters, the tower bleeding off the top edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes to the right half, the tower bleeding off the top edge; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "saved-money",
+        "values": {
+          "MAIN_TEXT": "\"SAVED MONEY\" and \"2026\"",
+          "SUBJECT": "A black bob, a tomato red buttoned coat, black shoes. The person stands upright, hugging a small pink piggy bank.",
+          "SUBJECT_ACTION": "it is striding along with both arms raised high, each hand holding a bunch of shopping bags, clearly the same bob.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises behind them and fills the canvas, bleeding off the top and right edges; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the centre and right, arms spread wide, bleeding off the top edge; label in the top right corner."
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
     "style_name": "Salvage Body Editorial",
     "style_slug": "salvage-body-editorial",
     "style_summary": "Speculative industrial fashion editorials: altered human silhouettes, oversized worn mechanical body interfaces, painterly abrasion, black clothing and signal-orange hardware isolated on white.",
@@ -45682,6 +46451,135 @@
           "MAIN_TEXT": "AIR TIME",
           "SECONDARY_TEXT": "LET THE BODY SPEAK",
           "DESIGN_DIRECTION": "Treat the spaces between huge black letters as air corridors crossed by the airborne dancer. Use a small cluster of narrow vertical scan slices trailing the red fabric and shadow, preserving the actual limb silhouette. Keep a light-dominant field and a large scale contrast between a full body and monumental type. Portrait: a diagonal leap bridges offset upper and lower title words with considerable empty air. Landscape: stretch the leap horizontally through the open interval between widely separated headline words, letting vertical slices fall below the trailing fabric like a measured duration."
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "2.2",
+    "style_version": "1.0.0",
+    "style_name": "Small Comforts",
+    "style_slug": "small-comforts",
+    "style_summary": "Warm, cute everyday-life risograph posters about winter comforts: one ordinary person at normal size does a small cosy thing while exactly one winter object is absurdly oversized (a scarf, a quilt, a mandarin, a sock). Three inks on cream paper (warm orange, olive green, near-black details), brown only where orange overprints olive, and one tiny two-line black label.",
+    "category": "Type Posters",
+    "environment_variables": {
+      "ASPECT_RATIO": "9:16 or 16:9",
+      "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+      "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+      "MAIN_TEXT": "Exact tiny label in two lines: a 3-word winter phrase",
+      "SUBJECT": "The ordinary person: hair, orange and olive wardrobe, and the small cosy action",
+      "SUBJECT_ACTION": "The one absurdly oversized winter object, its ink colours and how the person touches it",
+      "DESIGN_DIRECTION": "Person position, how the giant object crosses or bleeds off the canvas, label corner and ratio adaptation"
+    },
+    "style_fidelity_anchors": [
+      "[CORE] One idea per image: an ordinary person at normal size does a small cosy winter thing, and exactly one winter object is absurdly oversized.",
+      "[CORE] Strict three-ink risograph on cream paper #F4EBDD: warm orange #FF6C2F and olive green #5E6B3A as broad masses, near-black #1E1E1E only for hair, tiny eyes, shoes and the label. Brown appears only where orange overprints olive.",
+      "[CORE] It must look physically printed: slight misregistration between ink layers, fine grain with patchy coverage, coarse halftone or stipple for every shade, translucent overprint. No smooth digital gradient, airbrush, 3D or glow.",
+      "[CORE] The series character: rounded blocky body, soft thick limbs, small head, big soft hands, skin as pale orange halftone, minimal face with closed curved eyes and a gentle smile. Relaxed and content.",
+      "[CORE] The oversized object keeps its real texture at giant scale (knit stitches, quilt seams, citrus pores) and the person's hands visibly touch it.",
+      "[CORE] Exactly one tiny bold black sans-serif uppercase label of 3 words in a free top corner, set in two lines. No headline and no other wording.",
+      "[CORE] Open cream paper with a soft stipple ground shadow; only the furniture the action needs.",
+      "[FLEX] The winter object changes per case: scarf, quilt, mandarin, sock. It may bleed off one or two edges.",
+      "[FLEX] Pose changes per case (standing, sleeping, sitting cross-legged, sitting on a stool); which garments take orange or olive may swap.",
+      "[FLEX] Small normal-scale props are allowed when they explain the action: an alarm clock, peel scraps, a second normal sock, a stool."
+    ],
+    "source_content_to_avoid": [
+      "Any colour outside orange, olive, near-black and overprint brown: no pink, blue, cobalt, purple, yellow or grey wash.",
+      "More than one oversized object, a giant head or giant hands.",
+      "Smooth airbrush gradients, 3D, glossy light, glow or photorealism.",
+      "Surreal transformations or dreamlike concepts; the moment stays a plain daily routine.",
+      "Brands, logos, extra captions, signatures, watermarks, platform marks."
+    ],
+    "visual_deconstruction": {
+      "fusion": {
+        "note": "No new reference images. The series applies the house style Everyday Riso to winter comforts.",
+        "mechanism": "One thing out of scale: the comfort is as big as it feels.",
+        "print_language": "Three-ink risograph with orange-over-olive brown overprint, rounded blocky everyday character and tiny corner label, as in Everyday Riso."
+      },
+      "energy": {
+        "density": "About 60 to 80 percent active, the rest calm cream paper",
+        "layering": "Paper, one giant textured object in orange and olive, the normal-size person touching it, one tiny label",
+        "disorder": "Print grain, halftone, misregistration and overprint; shapes stay soft and clean",
+        "tension": "Scale contrast between a calm normal-size person and one enormous cosy object"
+      },
+      "signature": {
+        "three_second_test": "Cover the label and it still reads: a person doing something ordinary with one absurdly huge winter thing.",
+        "label_logic": "The label is a small instruction people give themselves in winter (ONE MORE LAYER, WARM SOCKS FIRST)."
+      },
+      "series_constants": "Cream paper, warm orange and olive green with brown overprint, normal-size rounded person, one giant winter object, one tiny black two-line label."
+    },
+    "composition": {
+      "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+      "structure": "9:16 lets the object tower, pile or snake vertically above or beside the person. 16:9 lays the same object out across the width with the person to one side.",
+      "contact": "Only one object is enlarged; its contact with the person's hands stays visible. The person's face and hands are never cropped."
+    },
+    "typography": {
+      "families": "Bold black grotesk sans-serif capitals",
+      "rules": "Exactly one label of 3 words in two flush lines, very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once, no punctuation."
+    },
+    "color_palette": {
+      "cream_paper": "#F4EBDD",
+      "warm_orange": "#FF6C2F",
+      "olive_green": "#5E6B3A",
+      "near_black": "#1E1E1E",
+      "overprint_brown": "orange over olive only"
+    },
+    "image_treatment": "Three-colour risograph: visible registration offset, fine ink grain, patchy matte coverage on fibrous cream paper, coarse halftone and stipple shading, soft stipple ground shadows. Skin is pale orange halftone. No smooth tonal gradients.",
+    "design_rules": [
+      "Enlarge exactly one object; the person and every other prop stay at normal proportions.",
+      "The object is a small winter comfort, and the action is something people really do.",
+      "Use only orange, olive and near-black ink, with brown only as overprint.",
+      "Make the print texture obvious at full view.",
+      "A set of four never repeats an object or a posture."
+    ],
+    "do": [
+      "Keep the person relaxed, eyes closed or soft, gently smiling.",
+      "Give the giant object real knit, quilt or peel texture.",
+      "Check the label spelling at full resolution."
+    ],
+    "avoid": [
+      "A second oversized object, a giant head or giant hands.",
+      "Pink, blue or any fourth ink.",
+      "Smooth gradients, 3D or photographic rendering.",
+      "A big headline or extra words."
+    ],
+    "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm cute everyday winter life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F4EBDD: warm orange #FF6C2F, olive green #5E6B3A, near-black #1E1E1E for hair, tiny eyes, shoes and the label only. Brown is ONLY translucent orange-over-olive overprint. Slight misregistration, fine ink grain with patchy coverage, coarse halftone dot shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one ordinary person at normal size with a rounded blocky body, soft thick limbs, small head, big soft hands, skin as pale orange halftone, closed curved eyes and a gentle smile. {SUBJECT} THE ONE OVERSIZED OBJECT: {SUBJECT_ACTION} Only this one object is enlarged; the person and every other item stay at normal proportions. LAYOUT: {DESIGN_DIRECTION} Open cream paper, a soft stipple ground shadow, no room. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines reading {MAIN_TEXT}, very small, in a free top corner. No other text, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+    "negative_prompt": "pink, magenta, blue, cobalt, purple, yellow ink, grey wash, fourth ink colour, smooth airbrush gradient, digital flat fill without grain, 3D render, glossy highlights, glow, photorealism, surreal transformation, more than one oversized object, giant head, gigantic hands, extra limbs, second person, large headline, extra words, misspelled label, punctuation in label, logo, brand, watermark, signature, border, mockup frame, busy background",
+    "examples": [
+      {
+        "case_name": "one-more-layer",
+        "values": {
+          "MAIN_TEXT": "\"ONE MORE\" and \"LAYER\"",
+          "SUBJECT": "Curly black hair, an olive jacket and orange trousers, black shoes. The person stands with eyes closed, hugging the scarf wrapped thickly around their neck and chin.",
+          "SUBJECT_ACTION": "ONE absurdly long knitted scarf in orange with olive stripes and a fringed end, normal in width but endless in length, wrapped around the person's neck and winding away in big loops.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre; the scarf snakes upward in wide S-curves and bleeds off the top edge, its fringed end hanging at the right; label in the top left corner. In 16:9: the person at the left; the scarf winds across the whole width in big loops and bleeds off the top and right edges, its fringed end on the ground beside them; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "under-the-blanket",
+        "values": {
+          "MAIN_TEXT": "\"UNDER THE\" and \"BLANKET\"",
+          "SUBJECT": "Messy black hair, an orange pyjama top. The person sleeps on their side in a small olive bed, cheek on a pillow, smiling, with a small olive alarm clock on the floor beside the bed.",
+          "SUBJECT_ACTION": "ONE enormous puffy quilt in orange with olive polka dots, piled up like a mountain range of soft quilted mounds, its near edge tucked over the sleeping person.",
+          "DESIGN_DIRECTION": "In 9:16: the bed at the bottom left; the quilt piles up above and to the right, fills most of the canvas and bleeds off the left and right edges; label in the top right corner. In 16:9: the bed at the bottom centre; the quilt rolls across the full width like hills and bleeds off both side edges; label in the top right corner."
+        }
+      },
+      {
+        "case_name": "peel-one-more",
+        "values": {
+          "MAIN_TEXT": "\"PEEL ONE\" and \"MORE\"",
+          "SUBJECT": "A black bob, an olive sweater and orange trousers, black shoes. The person sits cross-legged on the ground with eyes closed, peeling a long strip of peel, a few peel scraps beside them.",
+          "SUBJECT_ACTION": "ONE gigantic mandarin, taller than the person, in orange with an olive leaf and stem, half peeled so the pale segments and white pith show, one long ribbon of peel running down into the person's hands.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom left; the mandarin fills the right and centre and bleeds off the right edge, the leaf near the top; label in the top left corner. In 16:9: the person at the bottom, left of centre; the mandarin fills the right half and bleeds off the right edge; label in the top left corner."
+        }
+      },
+      {
+        "case_name": "warm-socks-first",
+        "values": {
+          "MAIN_TEXT": "\"WARM SOCKS\" and \"FIRST\"",
+          "SUBJECT": "A black ponytail, an orange sweater and olive trousers, barefoot, black shoes set aside. The person sits on a small olive stool with eyes closed, pulling a sock on with both hands.",
+          "SUBJECT_ACTION": "ONE gigantic knitted sock in olive with orange stripes, heel and toe, far bigger than the person, its cuff in the person's hands; one normal-size matching sock lies on the floor.",
+          "DESIGN_DIRECTION": "In 9:16: the person at the bottom right; the giant sock comes down from the top left, fills the left and centre and bleeds off the top edge; label in the top right corner. In 16:9: the person at the right; the giant sock stretches from the top left corner across the width to their hands and bleeds off the top and left edges; label in the top right corner."
         }
       }
     ]
