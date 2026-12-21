@@ -6,11 +6,11 @@
   },
   "upstream": {
     "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
-    "fetchedAt": "2026-12-14T09:31:36.759Z",
-    "candidates": 351,
+    "fetchedAt": "2026-12-21T00:23:56.381Z",
+    "candidates": 359,
     "skipped": 16
   },
-  "updatedAt": "2026-12-14T09:31:36.759Z",
+  "updatedAt": "2026-12-21T00:23:56.381Z",
   "recipes": [
     {
       "id": "vz-acid-burst-motion-type",
@@ -8200,6 +8200,73 @@
       "createdAt": 1796006000000
     },
     {
+      "id": "vz-cold-hands",
+      "title": {
+        "en": "Cold Hands"
+      },
+      "summary": {
+        "en": "Use case: stylized-concept. Create one finished 9:16 editorial character poster in the Chromatic Gesture Characters visual system; if 16:9, compose it natively as a wide landscape. Standalone raster a"
+      },
+      "category": "editorial",
+      "tags": [
+        "type-posters",
+        "cold",
+        "hands",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "A small adult with a tiny hot-pink face, closed crescent eyes and short near-black hair, wearing a cobalt jumper, with two enormous simplified hot-pink hands, and one tiny emerald cup with a thin curl of steam."
+        },
+        {
+          "name": "subject_action",
+          "label": {
+            "en": "subject action"
+          },
+          "default": "The two gigantic hands wrap around the tiny cup from both sides in an ordinary warming grip: palms facing each other, four fingers of each hand curled around the back of the cup, both thumbs resting on the rim. The small face leans in close above the cup, content."
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "The two huge hands are the poster; the tiny cup between them is the joke. The hands must read at once as hands: clear wrists, palms and separate fingers. No room, no furniture, no street. In 9:16: The two giant hands fill the middle and upper two thirds, meeting at the center around the tiny cup. The small head peeks over the hands at the top center,"
+        },
+        {
+          "name": "color_roles",
+          "label": {
+            "en": "color roles"
+          },
+          "default": "Hot-pink hands and face warmed with coral at the knuckles; cobalt jumper as a small body below; tiny emerald cup; near-black hair and facial marks."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "HOLD THE CUP"
+        }
+      ],
+      "prompt": "Use case: stylized-concept. Create one finished 9:16 editorial character poster in the Chromatic Gesture Characters visual system; if 16:9, compose it natively as a wide landscape. Standalone raster artwork, edge-to-edge off-white paper, no surrounding mockup. SUBJECT: {{subject}} ACTION AND EMOTION: {{subject_action}} DESIGN INTENTION: {{design_direction}} COLOR ROLES: {{color_roles}} TEXT: Render exactly \"{{main_text}}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline, in a meaningful empty pocket. No other text or logo. PRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, most visible inside saturated and black shapes, very faint in the off-white background. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms. Every hand has one thumb and four fingers, with a clear wrist and palm. Style anchors: [CORE] Build a monumental, asymmetric character silhouette from few interlocking circles, flattened capsules, wedges, tapered limbs and large flowing contour cuts; enlarge anatomy according to the emotional gesture. [CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing. [CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground. [CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic. [CORE] Let the character-object interaction carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space. [FLEX] Change pose, gaze, crop, size relationships and title location to make the action legible; a full body, profile crop, enclosing gesture or reclining arrangement are equally valid. [FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement. [CORE] The oversized part is always a hand, a forearm or a sleeve, and it must read at once: clear wrist, palm, one thumb and four separate fingers. [FLEX] One small warm object (a cup, a pocket, a breath cloud) may sit inside the big gesture. Exclude: Real people, brands, logos or existing characters.; Rooms, furniture, streets or any dense background.; Hands that read as blobs, mittens or balloons; extra fingers or limbs.; Outlined cartoon drawing, realistic skin, 3D plastic rendering.; Headlines, slogans, speech bubbles, signatures, watermarks.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/cold-hands",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cold-hands/preview-16x9.jpg",
+      "createdAt": 1796006060000
+    },
+    {
       "id": "vz-color-pop-interlocked-marker-type",
       "title": {
         "en": "Color Pop Interlocked Marker Type"
@@ -8279,7 +8346,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/color-pop-interlocked-marker-type/preview-16x9.jpg",
-      "createdAt": 1796006060000
+      "createdAt": 1796006120000
     },
     {
       "id": "vz-coral-window-megatype-motion-pos-1unt66",
@@ -8368,7 +8435,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/coral-window-megatype-motion-poster-style/preview-16x9.jpg",
-      "createdAt": 1796006120000
+      "createdAt": 1796006180000
     },
     {
       "id": "vz-cozy-bedroom-doodle-companion-sn-1tyfjf",
@@ -8457,7 +8524,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cozy-bedroom-doodle-companion-snapshot-style/preview-16x9.jpg",
-      "createdAt": 1796006240000
+      "createdAt": 1796006300000
     },
     {
       "id": "vz-cream-curve-editorial",
@@ -8532,7 +8599,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cream-curve-editorial/preview-16x9.jpg",
-      "createdAt": 1796006360000
+      "createdAt": 1796006420000
     },
     {
       "id": "vz-cream-curve-editorial-set-02",
@@ -8607,7 +8674,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cream-curve-editorial-set-02/preview-16x9.jpg",
-      "createdAt": 1796006420000
+      "createdAt": 1796006480000
     },
     {
       "id": "vz-cream-megatype-impact-editorial",
@@ -8682,7 +8749,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cream-megatype-impact-editorial/preview-16x9.jpg",
-      "createdAt": 1796006480000
+      "createdAt": 1796006540000
     },
     {
       "id": "vz-cream-smoke-city-manga-poster-style",
@@ -8771,7 +8838,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cream-smoke-city-manga-poster-style/preview-16x9.jpg",
-      "createdAt": 1796006540000
+      "createdAt": 1796006600000
     },
     {
       "id": "vz-crimson-grid-gloss-macro-tech-po-2152gb",
@@ -8860,7 +8927,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/crimson-grid-gloss-macro-tech-poster-style/preview-16x9.jpg",
-      "createdAt": 1796006600000
+      "createdAt": 1796006660000
     },
     {
       "id": "vz-crimson-ink-manga-dossier",
@@ -8949,7 +9016,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/crimson-ink-manga-dossier/preview-16x9.jpg",
-      "createdAt": 1796006660000
+      "createdAt": 1796006720000
     },
     {
       "id": "vz-crimson-vanishing-point-editorial",
@@ -9046,7 +9113,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/crimson-vanishing-point-editorial/preview-16x9.jpg",
-      "createdAt": 1796006780000
+      "createdAt": 1796006840000
     },
     {
       "id": "vz-cute-pet-pool-party-3d-poster-style",
@@ -9135,7 +9202,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cute-pet-pool-party-3d-poster-style/preview-16x9.jpg",
-      "createdAt": 1796006840000
+      "createdAt": 1796006900000
     },
     {
       "id": "vz-cyan-cream-barcode-sport-editorial",
@@ -9224,7 +9291,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cyan-cream-barcode-sport-editorial/preview-16x9.jpg",
-      "createdAt": 1796006900000
+      "createdAt": 1796006960000
     },
     {
       "id": "vz-cyan-grain-macro-megatype-poster-style",
@@ -9313,7 +9380,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cyan-grain-macro-megatype-poster-style/preview-16x9.jpg",
-      "createdAt": 1796006960000
+      "createdAt": 1796007020000
     },
     {
       "id": "vz-cyan-halftone-street-action",
@@ -9388,7 +9455,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cyan-halftone-street-action/preview-16x9.jpg",
-      "createdAt": 1796007020000
+      "createdAt": 1796007080000
     },
     {
       "id": "vz-cyan-motion-echo-type-poster-style",
@@ -9477,7 +9544,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cyan-motion-echo-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007080000
+      "createdAt": 1796007140000
     },
     {
       "id": "vz-cyan-red-shockwave-type-poster-style",
@@ -9566,7 +9633,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/cyan-red-shockwave-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007140000
+      "createdAt": 1796007200000
     },
     {
       "id": "vz-dark-polaroid-social-card-collage-style",
@@ -9655,7 +9722,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/dark-polaroid-social-card-collage-style/preview-16x9.jpg",
-      "createdAt": 1796007200000
+      "createdAt": 1796007260000
     },
     {
       "id": "vz-december-moods",
@@ -9715,7 +9782,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/december-moods/preview-16x9.jpg",
-      "createdAt": 1796007260000
+      "createdAt": 1796007320000
     },
     {
       "id": "vz-december-oversized",
@@ -9775,7 +9842,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/december-oversized/preview-16x9.jpg",
-      "createdAt": 1796007320000
+      "createdAt": 1796007380000
     },
     {
       "id": "vz-december-oversized-2",
@@ -9835,7 +9902,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/december-oversized-2/preview-16x9.jpg",
-      "createdAt": 1796007380000
+      "createdAt": 1796007440000
     },
     {
       "id": "vz-duotone-step-window-editorial",
@@ -9924,7 +9991,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/duotone-step-window-editorial/preview-16x9.jpg",
-      "createdAt": 1796007440000
+      "createdAt": 1796007500000
     },
     {
       "id": "vz-dusk-cyan-layered-type-poster-style",
@@ -10013,7 +10080,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/dusk-cyan-layered-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007500000
+      "createdAt": 1796007560000
     },
     {
       "id": "vz-editorial-national-team-matchday-collage",
@@ -10102,7 +10169,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/editorial-national-team-matchday-collage/preview-16x9.jpg",
-      "createdAt": 1796007560000
+      "createdAt": 1796007620000
     },
     {
       "id": "vz-editorial-photo-mask-wordstack",
@@ -10191,7 +10258,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/editorial-photo-mask-wordstack/preview-16x9.jpg",
-      "createdAt": 1796007620000
+      "createdAt": 1796007680000
     },
     {
       "id": "vz-elastic-type-aperture",
@@ -10259,7 +10326,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/elastic-type-aperture/preview-16x9.jpg",
-      "createdAt": 1796007680000
+      "createdAt": 1796007740000
     },
     {
       "id": "vz-electric-blue-arcade-screenprint-3tlw4i",
@@ -10348,7 +10415,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-blue-arcade-screenprint-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007740000
+      "createdAt": 1796007800000
     },
     {
       "id": "vz-electric-blue-cutout-manga-poster-style",
@@ -10437,7 +10504,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-blue-cutout-manga-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007800000
+      "createdAt": 1796007860000
     },
     {
       "id": "vz-electric-blue-liquid-frame-produ-37grhr",
@@ -10526,7 +10593,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-blue-liquid-frame-product-poster-style/preview-16x9.jpg",
-      "createdAt": 1796007860000
+      "createdAt": 1796007920000
     },
     {
       "id": "vz-electric-blue-selection-fashion--pjg8v",
@@ -10615,7 +10682,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-blue-selection-fashion-editorial/preview-16x9.jpg",
-      "createdAt": 1796007920000
+      "createdAt": 1796007980000
     },
     {
       "id": "vz-electric-blue-silhouette-product-32s47r",
@@ -10704,7 +10771,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-blue-silhouette-product-launch-style/preview-16x9.jpg",
-      "createdAt": 1796007980000
+      "createdAt": 1796008040000
     },
     {
       "id": "vz-electric-cobalt-motion-type-poster-style",
@@ -10793,7 +10860,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-cobalt-motion-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008040000
+      "createdAt": 1796008100000
     },
     {
       "id": "vz-electric-gradient-lowpoly-editor-1jzod4",
@@ -10882,7 +10949,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-gradient-lowpoly-editorial-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008100000
+      "createdAt": 1796008160000
     },
     {
       "id": "vz-electric-yellow-cutout-megatype--43c8xw",
@@ -10971,7 +11038,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/electric-yellow-cutout-megatype-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008160000
+      "createdAt": 1796008220000
     },
     {
       "id": "vz-emerald-splash-blockbuster-ad-po-3ko1sq",
@@ -11060,7 +11127,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/emerald-splash-blockbuster-ad-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008220000
+      "createdAt": 1796008280000
     },
     {
       "id": "vz-everyday-riso",
@@ -11148,7 +11215,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/everyday-riso/preview-16x9.jpg",
-      "createdAt": 1796008280000
+      "createdAt": 1796008340000
     },
     {
       "id": "vz-everyday-riso-part-02",
@@ -11237,7 +11304,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/everyday-riso-part-02/preview-16x9.jpg",
-      "createdAt": 1796008340000
+      "createdAt": 1796008400000
     },
     {
       "id": "vz-everyday-riso-part-03",
@@ -11326,7 +11393,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/everyday-riso-part-03/preview-16x9.jpg",
-      "createdAt": 1796008400000
+      "createdAt": 1796008460000
     },
     {
       "id": "vz-everyday-riso-part-04",
@@ -11415,7 +11482,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/everyday-riso-part-04/preview-16x9.jpg",
-      "createdAt": 1796008460000
+      "createdAt": 1796008520000
     },
     {
       "id": "vz-fantasy-scribble-mascot-poster-style",
@@ -11504,7 +11571,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/fantasy-scribble-mascot-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008520000
+      "createdAt": 1796008580000
     },
     {
       "id": "vz-felt-motion-brand-campaign",
@@ -11579,7 +11646,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/felt-motion-brand-campaign/preview-16x9.jpg",
-      "createdAt": 1796008580000
+      "createdAt": 1796008640000
     },
     {
       "id": "vz-folded-diamond-perspective-type--1rtimv",
@@ -11668,7 +11735,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/folded-diamond-perspective-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796008760000
+      "createdAt": 1796008820000
     },
     {
       "id": "vz-folded-newspaper-product-ad-style",
@@ -11757,7 +11824,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/folded-newspaper-product-ad-style/preview-16x9.jpg",
-      "createdAt": 1796008820000
+      "createdAt": 1796008880000
     },
     {
       "id": "vz-foreshortened-gradient-impact-ad-style",
@@ -11846,7 +11913,67 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/foreshortened-gradient-impact-ad-style/preview-16x9.jpg",
-      "createdAt": 1796008880000
+      "createdAt": 1796008940000
+    },
+    {
+      "id": "vz-giant-visitors",
+      "title": {
+        "en": "Giant Visitors"
+      },
+      "summary": {
+        "en": "Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge f"
+      },
+      "category": "photo",
+      "tags": [
+        "photo-doodle",
+        "giant",
+        "visitors",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "a snowy city intersection at blue dusk in winter, real people in dark coats crossing with umbrellas, a real tram and wet tram tracks, glowing shop windows with blank unreadable signs, falling snow, cold blue light."
+        },
+        {
+          "name": "subject_action",
+          "label": {
+            "en": "subject action"
+          },
+          "default": "ONE gigantic hand-drawn cat, five storeys tall, curled up asleep across the whole street and wrapped around the tram, flat hot pink, closed eyes and whiskers."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "STAY IN"
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "The cat's ear overlaps in front of the letters so the type sits behind it. In 16:9: the capitals run in one or two lines across the upper part of the frame. In 9:16: the street runs away in depth, the animal towers upward and the capitals are stacked in two lines across the upper third."
+        }
+      ],
+      "prompt": "Advertising poster, 9:16. Base image: a real documentary photograph, shot on a 35mm lens, natural grain: {{subject}} Into this real photo intrudes {{subject_action}} The creature is drawn as a completely flat single-colour shape with a thick rough black marker outline, no shading, no fur texture, no 3D, simple face, like a marker drawing pasted into the photograph. The real people carry on around it as if it were normal, real snow has settled on its back, and it casts a soft real shadow. Huge fluorescent yellow condensed capitals read: {{main_text}}. {{design_direction}} High contrast, slightly gritty magazine ad look. No readable shop signs, no brand names, no logos, no other text. Style anchors: [CORE] The base is a real documentary photograph of a winter city scene with people, shot on a 35mm lens with natural grain. [CORE] Exactly ONE gigantic hand-drawn animal, several storeys tall, as a completely flat single-colour shape with a thick rough black marker outline and a simple sleepy face: no shading, no fur texture, no 3D. [CORE] The animal belongs to the scene: real snow has settled on its back, it casts a soft real shadow, and the real people carry on around it as if it were normal. [CORE] Huge fluorescent yellow condensed capitals across the upper part of the frame, with part of the animal overlapping in front so the type sits behind it. [CORE] One saturated colour per animal: hot pink, cobalt blue, emerald green or bright orange. [FLEX] A small white line of text in a bottom corner for a series mark. [FLEX] The animal may wrap around a tram, a building or a platform. Exclude: Real brands, logos, readable shop signs, transit system names or recognisable existing characters.; Recognisable real individuals; the people are anonymous passers-by.; A shaded, furry or 3D animal, or more than one drawn creature.; An illustrated or painted background instead of a photograph.; Extra slogans, speech bubbles, signatures, watermarks.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/giant-visitors",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/giant-visitors/preview-16x9.jpg",
+      "createdAt": 1796009000000
     },
     {
       "id": "vz-gilded-extrusion-athlete-type",
@@ -11914,7 +12041,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/gilded-extrusion-athlete-type/preview-16x9.jpg",
-      "createdAt": 1796008940000
+      "createdAt": 1796009060000
     },
     {
       "id": "vz-glossy-retro-terminal-toy-3d-style",
@@ -12003,7 +12130,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/glossy-retro-terminal-toy-3d-style/preview-16x9.jpg",
-      "createdAt": 1796009000000
+      "createdAt": 1796009120000
     },
     {
       "id": "vz-gothic-cat-doodle-photo-collage-style",
@@ -12092,7 +12219,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/gothic-cat-doodle-photo-collage-style/preview-16x9.jpg",
-      "createdAt": 1796009060000
+      "createdAt": 1796009180000
     },
     {
       "id": "vz-grainy-envelope-flyer-collage",
@@ -12174,7 +12301,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/grainy-envelope-flyer-collage/preview-16x9.jpg",
-      "createdAt": 1796009120000
+      "createdAt": 1796009240000
     },
     {
       "id": "vz-grainy-ui-polaroid-lookbook-style",
@@ -12263,7 +12390,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/grainy-ui-polaroid-lookbook-style/preview-16x9.jpg",
-      "createdAt": 1796009180000
+      "createdAt": 1796009300000
     },
     {
       "id": "vz-gritty-mint-fisheye-newsstand-editorial",
@@ -12352,7 +12479,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/gritty-mint-fisheye-newsstand-editorial/preview-16x9.jpg",
-      "createdAt": 1796009240000
+      "createdAt": 1796009360000
     },
     {
       "id": "vz-halftone-assemblage-metaphor-psa-2nzdlr",
@@ -12441,7 +12568,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/halftone-assemblage-metaphor-psa-poster-style/preview-16x9.jpg",
-      "createdAt": 1796009300000
+      "createdAt": 1796009420000
     },
     {
       "id": "vz-halftone-chroma-fragment-editorial",
@@ -12530,7 +12657,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/halftone-chroma-fragment-editorial/preview-16x9.jpg",
-      "createdAt": 1796009360000
+      "createdAt": 1796009480000
     },
     {
       "id": "vz-high-end-beverage-torn-paper-col-2akw1",
@@ -12619,7 +12746,60 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/high-end-beverage-torn-paper-collage-style/preview-16x9.jpg",
-      "createdAt": 1796009420000
+      "createdAt": 1796009540000
+    },
+    {
+      "id": "vz-honest-samplers",
+      "title": {
+        "en": "Honest Samplers"
+      },
+      "summary": {
+        "en": "Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capit"
+      },
+      "category": "editorial",
+      "tags": [
+        "type-posters",
+        "honest",
+        "samplers",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "a pair of running shoes standing side by side, a small spider web stitched between them."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "I'LL START / IN JANUARY. (two lines)"
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "In 9:16: motif in the centre, motto under it, tall calm linen above and below. In 16:9: the same small motif and motto in the centre with wide bare linen left and right. The cross-stitch border follows the edges in both."
+        }
+      ],
+      "prompt": "Close photograph of a hand-embroidered sampler on natural oatmeal linen, 9:16, flat lay, soft daylight, no hoop, no frame. Motif: {{subject}} Motto on two lines: {{main_text}}. Everything is stitched in thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for small dots. Visible individual stitches, thread sheen, slight puckering of the linen, cloth weave clearly visible. Thread colours only: forest green, rust, cream, charcoal. Layout: {{design_direction}} A thin stitched border of tiny rust crosses near the edges like old family sampler. The motto is stitched in neat charcoal backstitch capitals under the motif, spelled exactly as given, no other text. Style anchors: [CORE] It is a photograph of a real hand-embroidered sampler on natural oatmeal linen: flat lay, soft daylight, no hoop, no frame. [CORE] Everything is thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for dots; individual stitches, thread sheen, slight puckering and the cloth weave are visible. [CORE] Thread colours only: forest green, rust, cream, charcoal. [CORE] One small motif in the centre with a large calm area of bare linen around it. [CORE] The motto is stitched in neat charcoal backstitch capitals under the motif, two lines, spelled exactly. [FLEX] A thin stitched border of tiny rust crosses near the edges. [FLEX] One small secondary detail inside the motif (a spider web, a sleeping cat, a sprig). Exclude: Real brands, logos or readable screens on stitched devices.; Printed or digital-looking lettering; any text besides the motto.; An embroidery hoop, a frame, hands, needles or a styled tabletop.; More than four thread colours, gradients, glossy or 3D rendering.; A motif so large that the linen stops being the calm ground.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/honest-samplers",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/honest-samplers/preview-16x9.jpg",
+      "createdAt": 1796009600000
     },
     {
       "id": "vz-honest-shadows",
@@ -12679,7 +12859,75 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/honest-shadows/preview-16x9.jpg",
-      "createdAt": 1796009480000
+      "createdAt": 1796009660000
+    },
+    {
+      "id": "vz-hot-cold-figure-ground",
+      "title": {
+        "en": "Hot Cold Figure-Ground"
+      },
+      "summary": {
+        "en": "One warm everyday object drawn as a flat orange-red silhouette; the pale background left inside or between its parts reads as a second, cold object. Two colours, one contradiction, nothing else."
+      },
+      "category": "editorial",
+      "tags": [
+        "editorial-minimal",
+        "hot",
+        "cold",
+        "figure",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "positive_object",
+          "label": {
+            "en": "positive object"
+          },
+          "default": "A cast-iron column radiator with six rounded columns, two short feet, a valve and a pipe running down off the bottom edge."
+        },
+        {
+          "name": "negative_object",
+          "label": {
+            "en": "negative object"
+          },
+          "default": "Five icicles of different lengths hanging from the top, with one drop falling from the longest."
+        },
+        {
+          "name": "shared_contour",
+          "label": {
+            "en": "shared contour"
+          },
+          "default": "The slots between neighbouring columns taper downward to points, so each gap is an icicle."
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "Radiator centred slightly above middle, about 60 percent of frame width; pipe bleeds off the bottom right."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "WINTER"
+        }
+      ],
+      "prompt": "Design a minimalist figure-ground reversal poster, aspect ratio 9:16, flat vector graphic in the spirit of mid-century Japanese poster design.\n[CORE] Exactly two objects share one contour: a warm everyday object as a solid flat silhouette, and a second object that exists only as untouched background showing through or between its parts. [CORE] The negative object is never outlined, filled with a third colour or drawn separately; it is the same colour as the background and is read only because of the positive shape around it. [CORE] Two colours only: warm orange-red #E5411C for the positive object and very pale cool grey-blue #E4ECF1 for both background and negative object. Colour carries the meaning: warm ink, cold paper. [CORE] Flat geometric vector construction from rectangles, circles, rounded ends and a few straight or smooth curves; no gradients, shadows, texture, grain or perspective. [CORE] One hot/cold contradiction per image and nothing decorative: no snowflakes, steam, faces, sparkles, patterns for their own sake or secondary props. [FLEX] A few thin lines in the positive colour may cross the negative shape when the second object cannot be read without them (igloo bricks, wafer cone lattice), kept to the minimum that makes it legible. [FLEX] The positive object may bleed off one edge of the frame; scale it large, roughly 55 to 75 percent of the frame height, with generous empty paper. [FLEX] One small bold uppercase grotesk label in dark navy #16202A at the lower left; it names the season or theme, never explains the trick.\nPositive object (solid flat orange-red #E5411C silhouette): {{positive_object}}\nNegative object (not drawn, only the pale background showing through): {{negative_object}}\nShared contour: {{shared_contour}}\nComposition: {{design_direction}}\nBackground and negative object are the same very pale cool grey-blue #E4ECF1. Exactly two colours plus one small dark navy uppercase label reading exactly: {{main_text}}, lower left. Simple geometric shapes, crisp edges, large empty paper. No gradients, shadows, texture, outlines or decoration. Exclude: Shigeo Fukuda's own images and subjects (legs, shoes, cannon and shell, piano keys, Victory 1945); Seasonal stock motifs: snowman, Christmas tree, snowflake, heart, reindeer; Rubin vase, faces in profile and other textbook figure-ground examples; Any existing logo that uses a negative-space arrow or animal.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/hot-cold-figure-ground",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/hot-cold-figure-ground/preview-16x9.jpg",
+      "createdAt": 1796009720000
     },
     {
       "id": "vz-hot-ink-comic-poster",
@@ -12768,7 +13016,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/hot-ink-comic-poster/preview-16x9.jpg",
-      "createdAt": 1796009540000
+      "createdAt": 1796009780000
     },
     {
       "id": "vz-hot-orange-doodle-type-poster-style",
@@ -12857,7 +13105,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/hot-orange-doodle-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796009600000
+      "createdAt": 1796009840000
     },
     {
       "id": "vz-hot-pink-manga-panel-action-cover-style",
@@ -12946,7 +13194,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/hot-pink-manga-panel-action-cover-style/preview-16x9.jpg",
-      "createdAt": 1796009660000
+      "createdAt": 1796009900000
     },
     {
       "id": "vz-ice-cyan-megatype-action-poster-style",
@@ -13035,7 +13283,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/ice-cyan-megatype-action-poster-style/preview-16x9.jpg",
-      "createdAt": 1796009720000
+      "createdAt": 1796009960000
     },
     {
       "id": "vz-impact-burst-halftone-comic-poster-style",
@@ -13124,7 +13372,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/impact-burst-halftone-comic-poster-style/preview-16x9.jpg",
-      "createdAt": 1796009780000
+      "createdAt": 1796010020000
     },
     {
       "id": "vz-ink-body-manifesto",
@@ -13192,7 +13440,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/ink-body-manifesto/preview-16x9.jpg",
-      "createdAt": 1796009840000
+      "createdAt": 1796010080000
     },
     {
       "id": "vz-ink-orbit-club",
@@ -13260,7 +13508,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/ink-orbit-club/preview-16x9.jpg",
-      "createdAt": 1796009900000
+      "createdAt": 1796010140000
     },
     {
       "id": "vz-jade-glyph-grocer-collage-poster-style",
@@ -13349,7 +13597,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/jade-glyph-grocer-collage-poster-style/preview-16x9.jpg",
-      "createdAt": 1796009960000
+      "createdAt": 1796010200000
     },
     {
       "id": "vz-jade-scarlet-panel-press",
@@ -13417,7 +13665,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/jade-scarlet-panel-press/preview-16x9.jpg",
-      "createdAt": 1796010020000
+      "createdAt": 1796010260000
     },
     {
       "id": "vz-jagged-red-street-photo-event-po-32yvsf",
@@ -13506,7 +13754,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/jagged-red-street-photo-event-poster-style/preview-16x9.jpg",
-      "createdAt": 1796010080000
+      "createdAt": 1796010320000
     },
     {
       "id": "vz-k-pop-apocalypse-ransom-zine-style",
@@ -13595,7 +13843,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/k-pop-apocalypse-ransom-zine-style/preview-16x9.jpg",
-      "createdAt": 1796010140000
+      "createdAt": 1796010380000
     },
     {
       "id": "vz-kinetic-editorial-photo-collage-style",
@@ -13684,7 +13932,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-editorial-photo-collage-style/preview-16x9.jpg",
-      "createdAt": 1796010200000
+      "createdAt": 1796010440000
     },
     {
       "id": "vz-kinetic-footwear-process",
@@ -13745,7 +13993,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-footwear-process/preview-16x9.jpg",
-      "createdAt": 1796010260000
+      "createdAt": 1796010500000
     },
     {
       "id": "vz-kinetic-geometric-doodle-cutouts",
@@ -13834,7 +14082,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-geometric-doodle-cutouts/preview-16x9.jpg",
-      "createdAt": 1796010320000
+      "createdAt": 1796010560000
     },
     {
       "id": "vz-kinetic-luxury-street-fashion-co-3psh0x",
@@ -13923,7 +14171,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-luxury-street-fashion-cover-style/preview-16x9.jpg",
-      "createdAt": 1796010380000
+      "createdAt": 1796010620000
     },
     {
       "id": "vz-kinetic-ribbon-megatype",
@@ -13984,7 +14232,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-ribbon-megatype/preview-16x9.jpg",
-      "createdAt": 1796010440000
+      "createdAt": 1796010680000
     },
     {
       "id": "vz-kinetic-slice",
@@ -14044,7 +14292,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kinetic-slice/preview-16x9.jpg",
-      "createdAt": 1796010500000
+      "createdAt": 1796010740000
     },
     {
       "id": "vz-kraft-interior-perspective-type",
@@ -14112,7 +14360,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/kraft-interior-perspective-type/preview-16x9.jpg",
-      "createdAt": 1796010560000
+      "createdAt": 1796010800000
     },
     {
       "id": "vz-lime-blob-doodle-poster-style",
@@ -14201,7 +14449,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/lime-blob-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796010620000
+      "createdAt": 1796010860000
     },
     {
       "id": "vz-lime-loop-megatype-action-poster-style",
@@ -14290,7 +14538,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/lime-loop-megatype-action-poster-style/preview-16x9.jpg",
-      "createdAt": 1796010680000
+      "createdAt": 1796010920000
     },
     {
       "id": "vz-liquid-chrome-clearance-poster-style",
@@ -14379,7 +14627,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/liquid-chrome-clearance-poster-style/preview-16x9.jpg",
-      "createdAt": 1796010740000
+      "createdAt": 1796010980000
     },
     {
       "id": "vz-loose-scribble-riso-print-style",
@@ -14468,7 +14716,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/loose-scribble-riso-print-style/preview-16x9.jpg",
-      "createdAt": 1796010800000
+      "createdAt": 1796011040000
     },
     {
       "id": "vz-loudmouth-gig-ink-h3",
@@ -14522,7 +14770,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/loudmouth-gig-ink-h3/preview-16x9.jpg",
-      "createdAt": 1796010860000
+      "createdAt": 1796011100000
     },
     {
       "id": "vz-luminous-atlas-bureau",
@@ -14611,7 +14859,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/luminous-atlas-bureau/preview-16x9.jpg",
-      "createdAt": 1796010920000
+      "createdAt": 1796011160000
     },
     {
       "id": "vz-luxury-perspective-checkerboard--3eif0d",
@@ -14700,7 +14948,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/luxury-perspective-checkerboard-editorial/preview-16x9.jpg",
-      "createdAt": 1796010980000
+      "createdAt": 1796011220000
     },
     {
       "id": "vz-market-brush-produce-poster-style",
@@ -14789,7 +15037,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/market-brush-produce-poster-style/preview-16x9.jpg",
-      "createdAt": 1796011100000
+      "createdAt": 1796011340000
     },
     {
       "id": "vz-memory-fragment-portrait",
@@ -14857,7 +15105,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/memory-fragment-portrait/preview-16x9.jpg",
-      "createdAt": 1796011160000
+      "createdAt": 1796011400000
     },
     {
       "id": "vz-metro-doodle-snapshot-diary-style",
@@ -14946,7 +15194,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/metro-doodle-snapshot-diary-style/preview-16x9.jpg",
-      "createdAt": 1796011220000
+      "createdAt": 1796011460000
     },
     {
       "id": "vz-minimal-grain-speedline-sports-poster",
@@ -15035,7 +15283,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/minimal-grain-speedline-sports-poster/preview-16x9.jpg",
-      "createdAt": 1796011280000
+      "createdAt": 1796011520000
     },
     {
       "id": "vz-mint-bold-line-doodle-poster-style",
@@ -15124,7 +15372,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mint-bold-line-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796011340000
+      "createdAt": 1796011580000
     },
     {
       "id": "vz-mint-cyber-gadget-festival-poster-style",
@@ -15213,7 +15461,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mint-cyber-gadget-festival-poster-style/preview-16x9.jpg",
-      "createdAt": 1796011400000
+      "createdAt": 1796011640000
     },
     {
       "id": "vz-mint-low-angle-editorial",
@@ -15302,7 +15550,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mint-low-angle-editorial/preview-16x9.jpg",
-      "createdAt": 1796011460000
+      "createdAt": 1796011700000
     },
     {
       "id": "vz-modular-current-print",
@@ -15370,7 +15618,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/modular-current-print/preview-16x9.jpg",
-      "createdAt": 1796011520000
+      "createdAt": 1796011760000
     },
     {
       "id": "vz-mono-noir-type-portrait-poster-style",
@@ -15459,7 +15707,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mono-noir-type-portrait-poster-style/preview-16x9.jpg",
-      "createdAt": 1796011580000
+      "createdAt": 1796011820000
     },
     {
       "id": "vz-mono-red-cutout-type-poster",
@@ -15548,7 +15796,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mono-red-cutout-type-poster/preview-16x9.jpg",
-      "createdAt": 1796011640000
+      "createdAt": 1796011880000
     },
     {
       "id": "vz-monochrome-tech-grid-editorial",
@@ -15637,7 +15885,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monochrome-tech-grid-editorial/preview-16x9.jpg",
-      "createdAt": 1796011760000
+      "createdAt": 1796012000000
     },
     {
       "id": "vz-monochrome-xerox-sports-dossier",
@@ -15726,7 +15974,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monochrome-xerox-sports-dossier/preview-16x9.jpg",
-      "createdAt": 1796011820000
+      "createdAt": 1796012060000
     },
     {
       "id": "vz-monumental-cutout-travel-editorial",
@@ -15815,7 +16063,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monumental-cutout-travel-editorial/preview-16x9.jpg",
-      "createdAt": 1796011880000
+      "createdAt": 1796012120000
     },
     {
       "id": "vz-monumental-editorial-set-02",
@@ -15883,7 +16131,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monumental-editorial-set-02/preview-16x9.jpg",
-      "createdAt": 1796011940000
+      "createdAt": 1796012180000
     },
     {
       "id": "vz-monumental-editorial-set-03",
@@ -15951,7 +16199,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monumental-editorial-set-03/preview-16x9.jpg",
-      "createdAt": 1796012000000
+      "createdAt": 1796012240000
     },
     {
       "id": "vz-monumental-sport-editorial",
@@ -16019,7 +16267,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/monumental-sport-editorial/preview-16x9.jpg",
-      "createdAt": 1796012060000
+      "createdAt": 1796012300000
     },
     {
       "id": "vz-mountain-trail-monster-doodle-po-3iuufq",
@@ -16108,7 +16356,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/mountain-trail-monster-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012180000
+      "createdAt": 1796012420000
     },
     {
       "id": "vz-multi-color-beverage-splash-ad-s-1fj6pl",
@@ -16197,7 +16445,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/multi-color-beverage-splash-ad-system-style/preview-16x9.jpg",
-      "createdAt": 1796012240000
+      "createdAt": 1796012480000
     },
     {
       "id": "vz-naive-marker-psa-poster-style",
@@ -16286,7 +16534,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/naive-marker-psa-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012300000
+      "createdAt": 1796012540000
     },
     {
       "id": "vz-naive-marker-quote-card-style",
@@ -16375,7 +16623,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/naive-marker-quote-card-style/preview-16x9.jpg",
-      "createdAt": 1796012360000
+      "createdAt": 1796012600000
     },
     {
       "id": "vz-navy-crimson-halftone-character--1f58zm",
@@ -16464,7 +16712,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/navy-crimson-halftone-character-dossier-style/preview-16x9.jpg",
-      "createdAt": 1796012420000
+      "createdAt": 1796012660000
     },
     {
       "id": "vz-neon-cutout-type-clash-poster-style",
@@ -16553,7 +16801,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-cutout-type-clash-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012480000
+      "createdAt": 1796012720000
     },
     {
       "id": "vz-neon-doodle-gallery-snapshot-style",
@@ -16642,7 +16890,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-doodle-gallery-snapshot-style/preview-16x9.jpg",
-      "createdAt": 1796012540000
+      "createdAt": 1796012780000
     },
     {
       "id": "vz-neon-fluid-cyber-diagnostic-poster-style",
@@ -16731,7 +16979,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-fluid-cyber-diagnostic-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012600000
+      "createdAt": 1796012840000
     },
     {
       "id": "vz-neon-kinetic-typographic-poster-style",
@@ -16820,7 +17068,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-kinetic-typographic-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012660000
+      "createdAt": 1796012900000
     },
     {
       "id": "vz-neon-lime-doodle-photo-collage-p-2c3nq1",
@@ -16909,7 +17157,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-lime-doodle-photo-collage-poster-style/preview-16x9.jpg",
-      "createdAt": 1796012720000
+      "createdAt": 1796012960000
     },
     {
       "id": "vz-neon-liquid-interface-dossier-style",
@@ -16998,7 +17246,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-liquid-interface-dossier-style/preview-16x9.jpg",
-      "createdAt": 1796012780000
+      "createdAt": 1796013020000
     },
     {
       "id": "vz-neon-outdoor-diary-longform-coll-kzayb",
@@ -17087,7 +17335,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-outdoor-diary-longform-collage-style/preview-16x9.jpg",
-      "createdAt": 1796012840000
+      "createdAt": 1796013080000
     },
     {
       "id": "vz-neon-plush-gadget-pop-3d-style",
@@ -17176,7 +17424,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-plush-gadget-pop-3d-style/preview-16x9.jpg",
-      "createdAt": 1796012900000
+      "createdAt": 1796013140000
     },
     {
       "id": "vz-neon-scribble-editorial-poster",
@@ -17265,7 +17513,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-scribble-editorial-poster/preview-16x9.jpg",
-      "createdAt": 1796012960000
+      "createdAt": 1796013200000
     },
     {
       "id": "vz-neon-sky-fisheye-type-poster",
@@ -17354,7 +17602,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-sky-fisheye-type-poster/preview-16x9.jpg",
-      "createdAt": 1796013020000
+      "createdAt": 1796013260000
     },
     {
       "id": "vz-neon-stadium-3d-hero-type-poster-style",
@@ -17443,7 +17691,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-stadium-3d-hero-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796013080000
+      "createdAt": 1796013320000
     },
     {
       "id": "vz-neon-strip-low-angle-campaign",
@@ -17525,7 +17773,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-strip-low-angle-campaign/preview-16x9.jpg",
-      "createdAt": 1796013140000
+      "createdAt": 1796013380000
     },
     {
       "id": "vz-neon-teal-crimson-manga-slice-poster",
@@ -17614,7 +17862,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-teal-crimson-manga-slice-poster/preview-16x9.jpg",
-      "createdAt": 1796013200000
+      "createdAt": 1796013440000
     },
     {
       "id": "vz-neon-type-photo-scribble-poster",
@@ -17703,7 +17951,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-type-photo-scribble-poster/preview-16x9.jpg",
-      "createdAt": 1796013260000
+      "createdAt": 1796013500000
     },
     {
       "id": "vz-neon-yellow-doodle-market-banner-style",
@@ -17792,7 +18040,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/neon-yellow-doodle-market-banner-style/preview-16x9.jpg",
-      "createdAt": 1796013320000
+      "createdAt": 1796013560000
     },
     {
       "id": "vz-nocturne-luminous-folded-forms",
@@ -17881,7 +18129,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/nocturne-luminous-folded-forms/preview-16x9.jpg",
-      "createdAt": 1796013380000
+      "createdAt": 1796013620000
     },
     {
       "id": "vz-nocturne-orbit-manga",
@@ -17942,7 +18190,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/nocturne-orbit-manga/preview-16x9.jpg",
-      "createdAt": 1796013440000
+      "createdAt": 1796013680000
     },
     {
       "id": "vz-noir-engraved-allegory-world-style",
@@ -18031,7 +18279,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/noir-engraved-allegory-world-style/preview-16x9.jpg",
-      "createdAt": 1796013500000
+      "createdAt": 1796013740000
     },
     {
       "id": "vz-noir-type-wall-statue-collage-style",
@@ -18120,7 +18368,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/noir-type-wall-statue-collage-style/preview-16x9.jpg",
-      "createdAt": 1796013560000
+      "createdAt": 1796013800000
     },
     {
       "id": "vz-oblique-interval",
@@ -18187,7 +18435,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/oblique-interval/preview-16x9.jpg",
-      "createdAt": 1796013620000
+      "createdAt": 1796013860000
     },
     {
       "id": "vz-obsidian-signal-motion",
@@ -18255,7 +18503,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/obsidian-signal-motion/preview-16x9.jpg",
-      "createdAt": 1796013680000
+      "createdAt": 1796013920000
     },
     {
       "id": "vz-olive-scribble-sports-poster-style",
@@ -18344,7 +18592,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/olive-scribble-sports-poster-style/preview-16x9.jpg",
-      "createdAt": 1796013740000
+      "createdAt": 1796013980000
     },
     {
       "id": "vz-on-my-way",
@@ -18403,7 +18651,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/on-my-way/preview-16x9.jpg",
-      "createdAt": 1796013800000
+      "createdAt": 1796014040000
     },
     {
       "id": "vz-op-stripe-card-editorial",
@@ -18492,7 +18740,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/op-stripe-card-editorial/preview-16x9.jpg",
-      "createdAt": 1796013860000
+      "createdAt": 1796014100000
     },
     {
       "id": "vz-orange-brush-mascot-action-poster-style",
@@ -18589,7 +18837,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/orange-brush-mascot-action-poster-style/preview-16x9.jpg",
-      "createdAt": 1796013920000
+      "createdAt": 1796014160000
     },
     {
       "id": "vz-orange-type-street-editorial",
@@ -18678,7 +18926,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/orange-type-street-editorial/preview-16x9.jpg",
-      "createdAt": 1796013980000
+      "createdAt": 1796014220000
     },
     {
       "id": "vz-oxblood-halftone-manifesto",
@@ -18746,7 +18994,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/oxblood-halftone-manifesto/preview-16x9.jpg",
-      "createdAt": 1796014040000
+      "createdAt": 1796014280000
     },
     {
       "id": "vz-paper-premiere",
@@ -18806,7 +19054,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/paper-premiere/preview-16x9.jpg",
-      "createdAt": 1796014160000
+      "createdAt": 1796014400000
     },
     {
       "id": "vz-pastel-pulp-triptych-action-poster-style",
@@ -18895,7 +19143,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pastel-pulp-triptych-action-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014220000
+      "createdAt": 1796014460000
     },
     {
       "id": "vz-photo-illustration-overlay-poster-style",
@@ -18984,7 +19232,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/photo-illustration-overlay-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014280000
+      "createdAt": 1796014520000
     },
     {
       "id": "vz-pink-anime-f1-driver-dossier-style",
@@ -19073,7 +19321,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pink-anime-f1-driver-dossier-style/preview-16x9.jpg",
-      "createdAt": 1796014340000
+      "createdAt": 1796014580000
     },
     {
       "id": "vz-pink-anime-motorcycle-spec-poster-style",
@@ -19162,7 +19410,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pink-anime-motorcycle-spec-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014400000
+      "createdAt": 1796014640000
     },
     {
       "id": "vz-pink-anime-performance-car-spec--12c4yp",
@@ -19251,7 +19499,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pink-anime-performance-car-spec-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014460000
+      "createdAt": 1796014700000
     },
     {
       "id": "vz-pixel-select-editorial-cover",
@@ -19340,7 +19588,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pixel-select-editorial-cover/preview-16x9.jpg",
-      "createdAt": 1796014520000
+      "createdAt": 1796014760000
     },
     {
       "id": "vz-pixel-weave-editorial",
@@ -19401,7 +19649,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pixel-weave-editorial/preview-16x9.jpg",
-      "createdAt": 1796014580000
+      "createdAt": 1796014820000
     },
     {
       "id": "vz-playful-3d-city-service-banner-style",
@@ -19490,7 +19738,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/playful-3d-city-service-banner-style/preview-16x9.jpg",
-      "createdAt": 1796014640000
+      "createdAt": 1796014880000
     },
     {
       "id": "vz-playful-marker-grounding-poster-style",
@@ -19579,7 +19827,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/playful-marker-grounding-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014700000
+      "createdAt": 1796014940000
     },
     {
       "id": "vz-playful-mascot-doodle-snapshot-style",
@@ -19668,7 +19916,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/playful-mascot-doodle-snapshot-style/preview-16x9.jpg",
-      "createdAt": 1796014760000
+      "createdAt": 1796015000000
     },
     {
       "id": "vz-plush-city-festival-mobile-poster-style",
@@ -19757,7 +20005,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/plush-city-festival-mobile-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014820000
+      "createdAt": 1796015060000
     },
     {
       "id": "vz-plush-comic-toy-product-poster-style",
@@ -19846,7 +20094,67 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/plush-comic-toy-product-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014880000
+      "createdAt": 1796015120000
+    },
+    {
+      "id": "vz-pocket-worlds",
+      "title": {
+        "en": "Pocket Worlds"
+      },
+      "summary": {
+        "en": "Warm, witty everyday-life risograph posters: one ordinary container (fridge, bag, drawer, pocket) drawn huge and plain in a single flat teal ink is open, and inside it, instead of its usual contents,"
+      },
+      "category": "editorial",
+      "tags": [
+        "type-posters",
+        "pocket",
+        "worlds",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "An ordinary household fridge seen from the front with its door wide open"
+        },
+        {
+          "name": "subject_action",
+          "label": {
+            "en": "subject action"
+          },
+          "default": "a snowy mountain range at sunrise with a coral sky, a marigold sun and dark pine trees, and one tiny skier going down the slope"
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "In 9:16: the fridge fills the canvas from top to bottom with the open door on the right; marigold light spills onto the floor below; label in the top left corner. In 16:9: the fridge stands right of centre with its door open to the right, about nine tenths of the canvas height; the left third is calm paper; light spills onto the floor; label in the top left corner."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "\"FRIDGE\"and\"11:48 PM\""
+        }
+      ],
+      "prompt": "A finished 9:16 risograph illustration poster, warm and witty everyday life. Print: strictly three inks on cream paper #F3EADB: deep teal #0E6B63, marigold yellow #F4B21B and coral red #F2644E, with near-black #1E1E1E only for tiny details and the label. Slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow effects, no photorealism. Idea: {{subject}}, drawn huge, flat and plain as one solid deep teal shape with almost no detail, filling most of the canvas. It is open. Inside, instead of its usual contents, it holds {{subject_action}} in miniature with real depth and a horizon, and one tiny person in coral. The edge of the opening frames the landscape like window. Marigold light spills out of the opening as coarse halftone dots. {{design_direction}} Outside the container everything is calm, empty cream paper. All the detail and colour live inside. Label: exactly one tiny bold black uppercase sans-serif label in the top left corner, set in two lines: {{main_text}}. No other text, no logos. Style anchors: [CORE] One idea per image: the outside is ordinary, the inside is somewhere else. The container never shows its usual contents. [CORE] Strict three-ink risograph on cream paper #F3EADB: deep teal #0E6B63, marigold yellow #F4B21B, coral red #F2644E; near-black #1E1E1E only for tiny details and the label. [CORE] The container is drawn huge, flat and plain as one solid deep teal shape with almost no detail, filling most of the canvas, often cropped by the edges. [CORE] All colour and detail live inside the opening: a miniature landscape with real depth and a horizon, with exactly one tiny person in coral doing something restful. [CORE] The edge of the opening frames the landscape like window; marigold light spills out of the opening as coarse halftone dots. [CORE] It must look physically printed: slight misregistration, ink grain with patchy coverage, coarse halftone shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. [CORE] Exactly one tiny bold black uppercase sans-serif label in the top left corner, two lines: the container, then a time or a day. No headline, no other wording. [CORE] Outside the container: calm empty cream paper, at most one thin stipple floor line. [FLEX] Container, opening type (door, top, drawer, pocket pulled by a coral hand) and viewing angle change per case. [FLEX] Landscape and time of day change per case (snow mountains at sunrise, beach cove at noon, forest lake at sunset, desert at night); a night sky may be solid teal with marigold stars. Exclude: Real brands, logos or product names on the container.; The container's real contents (food, laptop, stationery, keys).; More than one person inside; children; faces in close-up.; Extra text, captions, borders or a fourth colour.; Smooth gradients, 3D rendering, glow effects, photorealism.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/pocket-worlds",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pocket-worlds/preview-16x9.jpg",
+      "createdAt": 1796015180000
     },
     {
       "id": "vz-pop-bubble-letter-photo-poster-style",
@@ -19935,7 +20243,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/pop-bubble-letter-photo-poster-style/preview-16x9.jpg",
-      "createdAt": 1796014940000
+      "createdAt": 1796015240000
     },
     {
       "id": "vz-portrait-as-terrain",
@@ -20009,7 +20317,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/portrait-as-terrain/preview-16x9.jpg",
-      "createdAt": 1796015000000
+      "createdAt": 1796015300000
     },
     {
       "id": "vz-primary-block-isometric-editoria-37piq8",
@@ -20098,7 +20406,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/primary-block-isometric-editorial-poster-style/preview-16x9.jpg",
-      "createdAt": 1796015060000
+      "createdAt": 1796015360000
     },
     {
       "id": "vz-prismatic-glass-animal-weekend-editorial",
@@ -20187,7 +20495,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/prismatic-glass-animal-weekend-editorial/preview-16x9.jpg",
-      "createdAt": 1796015120000
+      "createdAt": 1796015420000
     },
     {
       "id": "vz-quiet-luxury-furniture-nameplate-2afw6v",
@@ -20276,7 +20584,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/quiet-luxury-furniture-nameplate-poster-style/preview-16x9.jpg",
-      "createdAt": 1796015180000
+      "createdAt": 1796015480000
     },
     {
       "id": "vz-red-black-manga-tabloid-poster-style",
@@ -20365,7 +20673,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-black-manga-tabloid-poster-style/preview-16x9.jpg",
-      "createdAt": 1796015300000
+      "createdAt": 1796015600000
     },
     {
       "id": "vz-red-monochrome-editorial-grid",
@@ -20454,7 +20762,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-monochrome-editorial-grid/preview-16x9.jpg",
-      "createdAt": 1796015360000
+      "createdAt": 1796015660000
     },
     {
       "id": "vz-red-perspective-type-canyon-style",
@@ -20543,7 +20851,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-perspective-type-canyon-style/preview-16x9.jpg",
-      "createdAt": 1796015420000
+      "createdAt": 1796015720000
     },
     {
       "id": "vz-red-studio-sneaker-nameplate-editorial",
@@ -20632,7 +20940,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-studio-sneaker-nameplate-editorial/preview-16x9.jpg",
-      "createdAt": 1796015480000
+      "createdAt": 1796015780000
     },
     {
       "id": "vz-red-yellow-grunge-skate-cover-style",
@@ -20721,7 +21029,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-yellow-grunge-skate-cover-style/preview-16x9.jpg",
-      "createdAt": 1796015540000
+      "createdAt": 1796015840000
     },
     {
       "id": "vz-red-yellow-product-trophy-collage-style",
@@ -20810,7 +21118,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/red-yellow-product-trophy-collage-style/preview-16x9.jpg",
-      "createdAt": 1796015600000
+      "createdAt": 1796015900000
     },
     {
       "id": "vz-retro-future-chrome-portrait-dossier",
@@ -20899,7 +21207,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/retro-future-chrome-portrait-dossier/preview-16x9.jpg",
-      "createdAt": 1796015660000
+      "createdAt": 1796015960000
     },
     {
       "id": "vz-retro-grossout-pop-cartoon",
@@ -20988,7 +21296,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/retro-grossout-pop-cartoon/preview-16x9.jpg",
-      "createdAt": 1796015720000
+      "createdAt": 1796016020000
     },
     {
       "id": "vz-retro-pop-sticker-cutout",
@@ -21077,7 +21385,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/retro-pop-sticker-cutout/preview-16x9.jpg",
-      "createdAt": 1796015780000
+      "createdAt": 1796016080000
     },
     {
       "id": "vz-riot-ink-screenprint-collage",
@@ -21166,7 +21474,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/riot-ink-screenprint-collage/preview-16x9.jpg",
-      "createdAt": 1796015840000
+      "createdAt": 1796016140000
     },
     {
       "id": "vz-rough-animation-pet-sketch-story-3vnb2s",
@@ -21255,7 +21563,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/rough-animation-pet-sketch-storyboard-style/preview-16x9.jpg",
-      "createdAt": 1796015900000
+      "createdAt": 1796016200000
     },
     {
       "id": "vz-rough-ink-music-doodle-poster-style",
@@ -21344,7 +21652,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/rough-ink-music-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796015960000
+      "createdAt": 1796016260000
     },
     {
       "id": "vz-rough-marker-monster-poster-style",
@@ -21433,7 +21741,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/rough-marker-monster-poster-style/preview-16x9.jpg",
-      "createdAt": 1796016020000
+      "createdAt": 1796016320000
     },
     {
       "id": "vz-roughhouse-pop-h3",
@@ -21486,7 +21794,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/roughhouse-pop-h3/preview-16x9.jpg",
-      "createdAt": 1796016080000
+      "createdAt": 1796016380000
     },
     {
       "id": "vz-said-vs-did",
@@ -21546,7 +21854,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/said-vs-did/preview-16x9.jpg",
-      "createdAt": 1796016140000
+      "createdAt": 1796016440000
     },
     {
       "id": "vz-salvage-body-editorial",
@@ -21614,7 +21922,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/salvage-body-editorial/preview-16x9.jpg",
-      "createdAt": 1796016200000
+      "createdAt": 1796016500000
     },
     {
       "id": "vz-salvage-signal-editorial",
@@ -21682,7 +21990,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/salvage-signal-editorial/preview-16x9.jpg",
-      "createdAt": 1796016260000
+      "createdAt": 1796016560000
     },
     {
       "id": "vz-saturated-diagonal-poster",
@@ -21770,7 +22078,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/saturated-diagonal-poster/preview-16x9.jpg",
-      "createdAt": 1796016320000
+      "createdAt": 1796016620000
     },
     {
       "id": "vz-scarlet-block-cutout-doodle-book-270el7",
@@ -21859,7 +22167,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-block-cutout-doodle-book-cover-style/preview-16x9.jpg",
-      "createdAt": 1796016380000
+      "createdAt": 1796016680000
     },
     {
       "id": "vz-scarlet-cloth-marker-flyer-style",
@@ -21948,7 +22256,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-cloth-marker-flyer-style/preview-16x9.jpg",
-      "createdAt": 1796016440000
+      "createdAt": 1796016740000
     },
     {
       "id": "vz-scarlet-court-photo-type-poster-style",
@@ -22037,7 +22345,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-court-photo-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796016500000
+      "createdAt": 1796016800000
     },
     {
       "id": "vz-scarlet-diagonal-character",
@@ -22091,7 +22399,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-diagonal-character/preview-16x9.jpg",
-      "createdAt": 1796016560000
+      "createdAt": 1796016860000
     },
     {
       "id": "vz-scarlet-megatype-action-collage-style",
@@ -22180,7 +22488,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-megatype-action-collage-style/preview-16x9.jpg",
-      "createdAt": 1796016680000
+      "createdAt": 1796016980000
     },
     {
       "id": "vz-scarlet-outline-monument",
@@ -22255,7 +22563,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-outline-monument/preview-16x9.jpg",
-      "createdAt": 1796016740000
+      "createdAt": 1796017040000
     },
     {
       "id": "vz-scarlet-pixel-megatype-product-p-1r1g8c",
@@ -22344,7 +22652,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-pixel-megatype-product-poster-style/preview-16x9.jpg",
-      "createdAt": 1796016800000
+      "createdAt": 1796017100000
     },
     {
       "id": "vz-scarlet-shard-photo-type-poster-style",
@@ -22433,7 +22741,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/scarlet-shard-photo-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796016860000
+      "createdAt": 1796017160000
     },
     {
       "id": "vz-school-grid-paper-cutout-poster",
@@ -22522,7 +22830,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/school-grid-paper-cutout-poster/preview-16x9.jpg",
-      "createdAt": 1796016920000
+      "createdAt": 1796017220000
     },
     {
       "id": "vz-sensory-footwear-lab",
@@ -22583,7 +22891,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sensory-footwear-lab/preview-16x9.jpg",
-      "createdAt": 1796016980000
+      "createdAt": 1796017280000
     },
     {
       "id": "vz-shaggy-burst-ransom-collage-style",
@@ -22672,7 +22980,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/shaggy-burst-ransom-collage-style/preview-16x9.jpg",
-      "createdAt": 1796017040000
+      "createdAt": 1796017340000
     },
     {
       "id": "vz-signal-red-contour-poster",
@@ -22761,7 +23069,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/signal-red-contour-poster/preview-16x9.jpg",
-      "createdAt": 1796017100000
+      "createdAt": 1796017400000
     },
     {
       "id": "vz-signal-red-petal-profile-editorial-cover",
@@ -22850,7 +23158,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/signal-red-petal-profile-editorial-cover/preview-16x9.jpg",
-      "createdAt": 1796017160000
+      "createdAt": 1796017460000
     },
     {
       "id": "vz-sky-blue-home-life-doodle-poster-style",
@@ -22939,7 +23247,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sky-blue-home-life-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796017280000
+      "createdAt": 1796017580000
     },
     {
       "id": "vz-sky-blue-lucky-tag-doodle-poster-style",
@@ -23028,7 +23336,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sky-blue-lucky-tag-doodle-poster-style/preview-16x9.jpg",
-      "createdAt": 1796017340000
+      "createdAt": 1796017640000
     },
     {
       "id": "vz-skyborne-woven-megasculpt-playgr-21ec1r",
@@ -23117,7 +23425,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/skyborne-woven-megasculpt-playground-style/preview-16x9.jpg",
-      "createdAt": 1796017400000
+      "createdAt": 1796017700000
     },
     {
       "id": "vz-skyward-condensed-action",
@@ -23192,7 +23500,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/skyward-condensed-action/preview-16x9.jpg",
-      "createdAt": 1796017460000
+      "createdAt": 1796017760000
     },
     {
       "id": "vz-slice-signal-editorial",
@@ -23260,7 +23568,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/slice-signal-editorial/preview-16x9.jpg",
-      "createdAt": 1796017520000
+      "createdAt": 1796017820000
     },
     {
       "id": "vz-slice-signal-editorial-set-02",
@@ -23335,7 +23643,67 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/slice-signal-editorial-set-02/preview-16x9.jpg",
-      "createdAt": 1796017580000
+      "createdAt": 1796017880000
+    },
+    {
+      "id": "vz-small-avoidances",
+      "title": {
+        "en": "I'll Reply Later"
+      },
+      "summary": {
+        "en": "Warm, funny everyday-life risograph posters about small avoidances: one small deadpan person busies themselves with anything else while the thing they are avoiding (an unanswered chat bubble, a ringin"
+      },
+      "category": "editorial",
+      "tags": [
+        "type-posters",
+        "reply",
+        "later",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "Short black hair, a tomato red sweatshirt and red trousers. The person sits cross-legged on the ground, staring down at a small black phone held in both hands, thumbs hovering."
+        },
+        {
+          "name": "subject_action",
+          "label": {
+            "en": "subject action"
+          },
+          "default": "chat bubble with three round typing dots, hanging overhead with its tail pointing down at the person"
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the bubble fills the upper two thirds and bleeds off the top, left and right edges; label in the bottom left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the bubble fills the middle and right and bleeds off the top and right edges,"
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "\"TYPING\"and\"23 MIN\""
+        }
+      ],
+      "prompt": "ONE finished 9:16 risograph illustration poster, warm and funny everyday life. Print: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. Slight misregistration, ink grain with patchy coverage, coarse halftone dots, matte ink on fibrous paper. No gradients, no 3D, no glow, no photo. Character: one small ordinary adult, rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {{subject}} The thing they are avoiding: ONE gigantic flat solid cobalt blue {{subject_action}}, filling most of the poster and bleeding off the edges, its inner details left as bare cream paper. {{design_direction}} Open cream paper, no room, no furniture, one thin stipple ground line. Text: exactly one tiny bold black sans-serif uppercase label in a corner, in two lines: {{main_text}}. No other text, no logo, no border. Style anchors: [CORE] Start from a feeling people recognise in themselves (not replying, pretending to be busy, putting it off), then find the picture. [CORE] One idea per image: the person stays tiny and occupied with something else; the avoided thing is huge, blue and impossible to miss. [CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the avoided thing, tomato red #EF4A2B for the person's clothes or blanket, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label. [CORE] The series character: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone; about one fifth of the canvas height in 9:16, one third in 16:9. [CORE] The avoided thing is ONE gigantic flat solid cobalt shape filling most of the canvas and bleeding off edges; its inner details (dots, handset icon, lines, paper sheets) are left as bare cream paper. No readable words inside it. [CORE] Printed look: slight misregistration, ink grain with patchy coverage, coarse halftone, matte ink on fibrous paper. No gradients, no 3D, no glow, no photorealism. [CORE] Exactly one tiny bold black uppercase sans-serif label in a free corner, two lines: the excuse or status stated as a fact, then a time. The label is the punchline. [CORE] Open cream paper, no room, only the furniture the action needs, one thin stipple ground line. [FLEX] The avoided thing changes per case: typing-indicator bubble, ringing phone monolith, paper wave, cobwebbed message bubble. [FLEX] The person's displacement activity, hair or hat and position change per case; 16:9 versions are recomposed natively with the person to one side. Exclude: Real apps, brands, logos, UI screenshots or readable message text.; Children; the person is always an ordinary adult.; A cast shadow as the main device (that is the Honest Shadows series).; Extra text, captions, borders, a fourth colour, gradients, 3D, photorealism.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/small-avoidances",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/small-avoidances/preview-16x9.jpg",
+      "createdAt": 1796017940000
     },
     {
       "id": "vz-small-comforts",
@@ -23395,7 +23763,67 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/small-comforts/preview-16x9.jpg",
-      "createdAt": 1796017640000
+      "createdAt": 1796018000000
+    },
+    {
+      "id": "vz-small-heat",
+      "title": {
+        "en": "Small Heat"
+      },
+      "summary": {
+        "en": "Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a"
+      },
+      "category": "editorial",
+      "tags": [
+        "editorial-minimal",
+        "small",
+        "heat",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "a person in a big coat and scarf standing on a cold street at dusk, holding a hot roasted sweet potato in both bare hands close to the face, eyes closed, steam rising."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "BOTH HANDS"
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "In 9:16: full figure, the person fills about half the height, caption on the bottom row of tiles. In 16:9: a wide panel, the person slightly off centre, the snowy scene stretching sideways, caption centred on the bottom row."
+        },
+        {
+          "name": "warm_accent",
+          "label": {
+            "en": "warm accent"
+          },
+          "default": "the sweet potato"
+        }
+      ],
+      "prompt": "Photograph of a panel of hand-painted glazed ceramic tiles, 9:16, a grid of square tiles with thin grout lines. One small winter moment: {{subject}} Caption: {{main_text}}. Layout: {{design_direction}} Painted in cobalt blue brushwork on white glaze like old blue-and-white tiles, with one small accent of orange glaze ONLY for {{warm_accent}}. Visible brush strokes, pooled glaze, tiny crackle in the glaze, soft reflections of daylight on the glossy surface, the drawing continues across the grout lines. The caption is painted in blue capitals on the bottom row of tiles, with a small blue star ornament on each side, spelled exactly as given, no other text. Style anchors: [CORE] It is a photograph of a panel of hand-painted glazed ceramic tiles: a grid of square tiles with thin grout lines, the drawing continuing across the grout. [CORE] Cobalt blue brushwork on white glaze like old blue-and-white tiles, with visible brush strokes and pooled glaze. [CORE] Exactly one small accent of orange glaze, only on the warm thing. [CORE] One person, full figure, doing one small thing to get warm, with snowy details around. [CORE] The caption is painted in blue capitals on the bottom row of tiles with a small blue star ornament on each side. [FLEX] Tiny crackle in the glaze and soft reflections of daylight on the glossy surface. [FLEX] Street or interior details may fill the scene as long as they stay blue. Exclude: Real brands, logos, readable shop signs or existing characters.; A second warm colour or orange anywhere except the warm thing.; Printed or digital-looking lettering; any text besides the caption.; Flat illustration without tile grid, grout and glaze.; Named traditional tile patterns copied as borders.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/small-heat",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/small-heat/preview-16x9.jpg",
+      "createdAt": 1796018060000
     },
     {
       "id": "vz-soft-analog-future-editorial-pos-2b1chl",
@@ -23484,7 +23912,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/soft-analog-future-editorial-poster-style/preview-16x9.jpg",
-      "createdAt": 1796017700000
+      "createdAt": 1796018120000
     },
     {
       "id": "vz-soft-giants",
@@ -23544,7 +23972,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/soft-giants/preview-16x9.jpg",
-      "createdAt": 1796017760000
+      "createdAt": 1796018180000
     },
     {
       "id": "vz-split-ink-monumental-editorial",
@@ -23633,7 +24061,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/split-ink-monumental-editorial/preview-16x9.jpg",
-      "createdAt": 1796017820000
+      "createdAt": 1796018240000
     },
     {
       "id": "vz-split-scan-editorial",
@@ -23715,7 +24143,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/split-scan-editorial/preview-16x9.jpg",
-      "createdAt": 1796017880000
+      "createdAt": 1796018300000
     },
     {
       "id": "vz-split-scorched-editorial-poster",
@@ -23804,7 +24232,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/split-scorched-editorial-poster/preview-16x9.jpg",
-      "createdAt": 1796017940000
+      "createdAt": 1796018360000
     },
     {
       "id": "vz-subway-doodle-photo-hybrid-style",
@@ -23893,7 +24321,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/subway-doodle-photo-hybrid-style/preview-16x9.jpg",
-      "createdAt": 1796018000000
+      "createdAt": 1796018420000
     },
     {
       "id": "vz-sulphur-shift",
@@ -23953,7 +24381,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sulphur-shift/preview-16x9.jpg",
-      "createdAt": 1796018060000
+      "createdAt": 1796018480000
     },
     {
       "id": "vz-sun-faded-scenic-editorial-poster",
@@ -24042,7 +24470,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sun-faded-scenic-editorial-poster/preview-16x9.jpg",
-      "createdAt": 1796018120000
+      "createdAt": 1796018540000
     },
     {
       "id": "vz-sunburst-fisheye-bubble-type-pos-40d2io",
@@ -24131,7 +24559,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunburst-fisheye-bubble-type-poster-style/preview-16x9.jpg",
-      "createdAt": 1796018180000
+      "createdAt": 1796018600000
     },
     {
       "id": "vz-sunlit-architectural-fashion-editorial",
@@ -24220,7 +24648,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunlit-architectural-fashion-editorial/preview-16x9.jpg",
-      "createdAt": 1796018240000
+      "createdAt": 1796018660000
     },
     {
       "id": "vz-sunlit-coastal-product-blitz",
@@ -24309,7 +24737,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunlit-coastal-product-blitz/preview-16x9.jpg",
-      "createdAt": 1796018300000
+      "createdAt": 1796018720000
     },
     {
       "id": "vz-sunlit-kinetic-block-type-photo--1fh63y",
@@ -24398,7 +24826,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunlit-kinetic-block-type-photo-poster-style/preview-16x9.jpg",
-      "createdAt": 1796018360000
+      "createdAt": 1796018780000
     },
     {
       "id": "vz-sunlit-supermodel-nameplate-editorial",
@@ -24487,7 +24915,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunlit-supermodel-nameplate-editorial/preview-16x9.jpg",
-      "createdAt": 1796018420000
+      "createdAt": 1796018840000
     },
     {
       "id": "vz-sunny-3d-avatar-campaign-style",
@@ -24576,7 +25004,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunny-3d-avatar-campaign-style/preview-16x9.jpg",
-      "createdAt": 1796018480000
+      "createdAt": 1796018900000
     },
     {
       "id": "vz-sunny-toy-splash-social-poster-style",
@@ -24665,7 +25093,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/sunny-toy-splash-social-poster-style/preview-16x9.jpg",
-      "createdAt": 1796018540000
+      "createdAt": 1796018960000
     },
     {
       "id": "vz-surreal-fish-doodle-landmark-pho-42416a",
@@ -24754,7 +25182,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/surreal-fish-doodle-landmark-photo-collage-style/preview-16x9.jpg",
-      "createdAt": 1796018600000
+      "createdAt": 1796019020000
     },
     {
       "id": "vz-surreal-megatype-dossier-collage",
@@ -24843,7 +25271,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/surreal-megatype-dossier-collage/preview-16x9.jpg",
-      "createdAt": 1796018660000
+      "createdAt": 1796019080000
     },
     {
       "id": "vz-tangerine-type-helix-fisheye",
@@ -24933,7 +25361,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/tangerine-type-helix-fisheye/preview-16x9.jpg",
-      "createdAt": 1796018720000
+      "createdAt": 1796019140000
     },
     {
       "id": "vz-teenage-skate-scribble-screenpri-4emol0",
@@ -25022,7 +25450,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/teenage-skate-scribble-screenprint-poster-style/preview-16x9.jpg",
-      "createdAt": 1796018780000
+      "createdAt": 1796019200000
     },
     {
       "id": "vz-thread-bloom",
@@ -25075,7 +25503,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/thread-bloom/preview-16x9.jpg",
-      "createdAt": 1796018840000
+      "createdAt": 1796019260000
     },
     {
       "id": "vz-tokyo-kawaii-travel-collage-poster-style",
@@ -25164,7 +25592,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/tokyo-kawaii-travel-collage-poster-style/preview-16x9.jpg",
-      "createdAt": 1796018900000
+      "createdAt": 1796019320000
     },
     {
       "id": "vz-toner-riot",
@@ -25217,7 +25645,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/toner-riot/preview-16x9.jpg",
-      "createdAt": 1796018960000
+      "createdAt": 1796019380000
     },
     {
       "id": "vz-tri-color-hardcut-portrait-poster-style",
@@ -25306,7 +25734,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/tri-color-hardcut-portrait-poster-style/preview-16x9.jpg",
-      "createdAt": 1796019080000
+      "createdAt": 1796019500000
     },
     {
       "id": "vz-turquoise-red-techno-manga-poster-style",
@@ -25395,7 +25823,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/turquoise-red-techno-manga-poster-style/preview-16x9.jpg",
-      "createdAt": 1796019140000
+      "createdAt": 1796019560000
     },
     {
       "id": "vz-urban-photo-ink-beast-collage-style",
@@ -25484,7 +25912,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/urban-photo-ink-beast-collage-style/preview-16x9.jpg",
-      "createdAt": 1796019200000
+      "createdAt": 1796019620000
     },
     {
       "id": "vz-urban-transit-doodle-diary-style",
@@ -25573,7 +26001,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/urban-transit-doodle-diary-style/preview-16x9.jpg",
-      "createdAt": 1796019260000
+      "createdAt": 1796019680000
     },
     {
       "id": "vz-vector-atelier",
@@ -25641,7 +26069,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vector-atelier/preview-16x9.jpg",
-      "createdAt": 1796019320000
+      "createdAt": 1796019740000
     },
     {
       "id": "vz-vector-process-study",
@@ -25710,7 +26138,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vector-process-study/preview-16x9.jpg",
-      "createdAt": 1796019380000
+      "createdAt": 1796019800000
     },
     {
       "id": "vz-velocity-type-sport",
@@ -25792,7 +26220,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport/preview-16x9.jpg",
-      "createdAt": 1796019440000
+      "createdAt": 1796019860000
     },
     {
       "id": "vz-velocity-type-sport-part-02",
@@ -25874,7 +26302,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-02/preview-16x9.jpg",
-      "createdAt": 1796019500000
+      "createdAt": 1796019920000
     },
     {
       "id": "vz-velocity-type-sport-part-03",
@@ -25956,7 +26384,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-03/preview-16x9.jpg",
-      "createdAt": 1796019560000
+      "createdAt": 1796019980000
     },
     {
       "id": "vz-velocity-type-sport-part-04",
@@ -26038,7 +26466,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-04/preview-16x9.jpg",
-      "createdAt": 1796019620000
+      "createdAt": 1796020040000
     },
     {
       "id": "vz-velocity-type-sport-part-05",
@@ -26120,7 +26548,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-05/preview-16x9.jpg",
-      "createdAt": 1796019680000
+      "createdAt": 1796020100000
     },
     {
       "id": "vz-velocity-type-sport-part-06",
@@ -26202,7 +26630,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-06/preview-16x9.jpg",
-      "createdAt": 1796019740000
+      "createdAt": 1796020160000
     },
     {
       "id": "vz-velocity-type-sport-part-07",
@@ -26284,7 +26712,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-07/preview-16x9.jpg",
-      "createdAt": 1796019800000
+      "createdAt": 1796020220000
     },
     {
       "id": "vz-velocity-type-sport-part-08",
@@ -26366,7 +26794,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-08/preview-16x9.jpg",
-      "createdAt": 1796019860000
+      "createdAt": 1796020280000
     },
     {
       "id": "vz-velocity-type-sport-part-09",
@@ -26448,7 +26876,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-09/preview-16x9.jpg",
-      "createdAt": 1796019920000
+      "createdAt": 1796020340000
     },
     {
       "id": "vz-velocity-type-sport-part-10",
@@ -26530,7 +26958,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-10/preview-16x9.jpg",
-      "createdAt": 1796019980000
+      "createdAt": 1796020400000
     },
     {
       "id": "vz-velocity-type-sport-part-11",
@@ -26612,7 +27040,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/velocity-type-sport-part-11/preview-16x9.jpg",
-      "createdAt": 1796020040000
+      "createdAt": 1796020460000
     },
     {
       "id": "vz-vermilion-folk-screenprint-chara-np1iy",
@@ -26701,7 +27129,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vermilion-folk-screenprint-character-poster/preview-16x9.jpg",
-      "createdAt": 1796020100000
+      "createdAt": 1796020520000
     },
     {
       "id": "vz-vermilion-jade-halftone",
@@ -26755,7 +27183,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vermilion-jade-halftone/preview-16x9.jpg",
-      "createdAt": 1796020160000
+      "createdAt": 1796020580000
     },
     {
       "id": "vz-vermilion-marker-folk",
@@ -26837,7 +27265,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vermilion-marker-folk/preview-16x9.jpg",
-      "createdAt": 1796020220000
+      "createdAt": 1796020640000
     },
     {
       "id": "vz-vermilion-marker-folk-part-02",
@@ -26919,7 +27347,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vermilion-marker-folk-part-02/preview-16x9.jpg",
-      "createdAt": 1796020280000
+      "createdAt": 1796020700000
     },
     {
       "id": "vz-vermilion-photocopy-tension-editorial",
@@ -27008,7 +27436,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/vermilion-photocopy-tension-editorial/preview-16x9.jpg",
-      "createdAt": 1796020340000
+      "createdAt": 1796020760000
     },
     {
       "id": "vz-violet-manga-character-dossier",
@@ -27097,7 +27525,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/violet-manga-character-dossier/preview-16x9.jpg",
-      "createdAt": 1796020400000
+      "createdAt": 1796020820000
     },
     {
       "id": "vz-warm-fisheye-product-impact-ad-style",
@@ -27194,7 +27622,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/warm-fisheye-product-impact-ad-style/preview-16x9.jpg",
-      "createdAt": 1796020460000
+      "createdAt": 1796020880000
     },
     {
       "id": "vz-white-halftone-megatype-fashion--14nkov",
@@ -27283,7 +27711,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/white-halftone-megatype-fashion-poster-style/preview-16x9.jpg",
-      "createdAt": 1796020520000
+      "createdAt": 1796020940000
     },
     {
       "id": "vz-white-space-plush-interface-poster-style",
@@ -27372,7 +27800,67 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/white-space-plush-interface-poster-style/preview-16x9.jpg",
-      "createdAt": 1796020580000
+      "createdAt": 1796021000000
+    },
+    {
+      "id": "vz-winter-mornings",
+      "title": {
+        "en": "Winter Mornings"
+      },
+      "summary": {
+        "en": "Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-li"
+      },
+      "category": "editorial",
+      "tags": [
+        "type-posters",
+        "winter",
+        "mornings",
+        "poster"
+      ],
+      "inputs": [],
+      "slots": [
+        {
+          "name": "subject",
+          "label": {
+            "en": "subject"
+          },
+          "default": "The person lies in a small tomato-red bed at the bottom of the poster, eyes shut, only the head and one arm out of the duvet. The arm stretches straight up and one flat hand presses the big button on top of the clock."
+        },
+        {
+          "name": "subject_action",
+          "label": {
+            "en": "subject action"
+          },
+          "default": "one gigantic flat solid cobalt blue classic twin-bell alarm clock standing right behind the bed, filling most of the poster, its two bells and little hammer near the top edge, its round face left as bare cream paper with two simple black hands and small tick marks, a few short tomato-red ringing lines beside the bells. The clock looms over the tiny bed."
+        },
+        {
+          "name": "design_direction",
+          "label": {
+            "en": "design direction"
+          },
+          "default": "In 9:16: the person at the bottom, the giant object fills most of the page above and behind them. In 16:9: the giant object fills most of the height and may bleed off an edge, the person stays next to it with open cream paper on one side. Label in the top right corner."
+        },
+        {
+          "name": "main_text",
+          "label": {
+            "en": "main text"
+          },
+          "default": "SNOOZE AGAIN / 6:40 AM (two lines, no slash in the image)"
+        }
+      ],
+      "prompt": "Create ONE finished 9:16 risograph illustration poster, warm and funny everyday winter life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. Skin is pale red halftone. Slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for all shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, deadpan sleepy face with tiny dot eyes, short messy black hair, dressed in tomato red, about one fifth of the poster height. ACTION: {{subject}} THE ONE OVERSIZED OBJECT: {{subject_action}} Only this one object is oversized. LAYOUT: {{design_direction}} Open cream paper, no room, no walls, one thin stipple ground line. One person only. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines: {{main_text}}. No other text, no headline, no logo, no border. Style anchors: [CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the giant object, tomato red #EF4A2B for the person, near-black #1E1E1E for tiny details and the label only. [CORE] Exactly one object is oversized; the person, about one fifth of the poster height, and everything else stay at normal size. [CORE] It must look physically printed: slight misregistration, fine ink grain with patchy coverage, coarse halftone dots for all shading, matte ink on fibrous paper. [CORE] One small ordinary adult with a rounded blocky body, soft thick limbs, small head, deadpan sleepy face with tiny dot eyes, skin as pale red halftone. [CORE] Open cream paper, no room, no walls, one thin stipple ground line. [FLEX] Inner details of the giant object are left as bare cream paper; a few small cobalt or red marks (stars, ringing lines, drips) may sit around it. [FLEX] The object may bleed off one or two edges. Exclude: Real people, brands, logos or existing characters; children.; A second oversized object, or a person drawn large.; Rooms, walls, furniture beyond what the action needs.; Any fourth colour, smooth gradients, 3D, glow, photorealism.; Headlines, slogans, speech bubbles, signatures, watermarks.",
+      "params": {
+        "size": "1024x1536"
+      },
+      "source": {
+        "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/tree/main/styles/winter-mornings",
+        "license": "MIT",
+        "author": "VigoZhao"
+      },
+      "author": "github:VigoZhao",
+      "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/winter-mornings/preview-16x9.jpg",
+      "createdAt": 1796021060000
     },
     {
       "id": "vz-y2k-fisheye-ui-scribble-collage-style",
@@ -27461,7 +27949,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/y2k-fisheye-ui-scribble-collage-style/preview-16x9.jpg",
-      "createdAt": 1796020700000
+      "createdAt": 1796021180000
     },
     {
       "id": "vz-y2k-grunge-hiphop-cutout-poster-style",
@@ -27550,7 +28038,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/y2k-grunge-hiphop-cutout-poster-style/preview-16x9.jpg",
-      "createdAt": 1796020760000
+      "createdAt": 1796021240000
     },
     {
       "id": "vz-y2k-mirror-ui-scribble-collage-style",
@@ -27639,7 +28127,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/y2k-mirror-ui-scribble-collage-style/preview-16x9.jpg",
-      "createdAt": 1796020820000
+      "createdAt": 1796021300000
     },
     {
       "id": "vz-y2k-streetwear-sticker-collage-style",
@@ -27728,7 +28216,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/y2k-streetwear-sticker-collage-style/preview-16x9.jpg",
-      "createdAt": 1796020880000
+      "createdAt": 1796021360000
     },
     {
       "id": "vz-yellow-black-manga-food-zine-ad-style",
@@ -27825,7 +28313,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/yellow-black-manga-food-zine-ad-style/preview-16x9.jpg",
-      "createdAt": 1796020940000
+      "createdAt": 1796021420000
     },
     {
       "id": "vz-yellow-graffiti-fisheye-manga-st-1eg6xz",
@@ -27914,7 +28402,7 @@
       },
       "author": "github:VigoZhao",
       "cover": "https://raw.githubusercontent.com/VigoZhao/AI-Visual-Prompt-Cookbook/main/styles/yellow-graffiti-fisheye-manga-street-poster-style/preview-16x9.jpg",
-      "createdAt": 1796021000000
+      "createdAt": 1796021480000
     }
   ]
 }

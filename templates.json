@@ -6,12 +6,12 @@
   },
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "be4b47c4fb7d6b4bdabfe6e45592588e427ed91c",
+    "commit": "1622bb6547f7044acfcc7391af548e72d1b47029",
     "cases": 546,
-    "fetchedAt": "2026-12-14T09:31:34.707Z",
+    "fetchedAt": "2026-12-21T00:23:54.390Z",
     "skipped": 69
   },
-  "updatedAt": "2026-12-14T09:31:34.707Z",
+  "updatedAt": "2026-12-21T00:23:54.390Z",
   "recipes": [
     {
       "id": "tpl-poster-hero",

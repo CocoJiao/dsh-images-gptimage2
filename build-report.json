@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-14T09:31:40.122Z",
+  "at": "2026-12-21T00:23:59.581Z",
   "upstream": {
     "repo": "freestylefly/awesome-gpt-image-2",
-    "commit": "be4b47c4fb7d6b4bdabfe6e45592588e427ed91c",
+    "commit": "1622bb6547f7044acfcc7391af548e72d1b47029",
     "cases": 546,
-    "fetchedAt": "2026-12-14T09:31:34.707Z",
+    "fetchedAt": "2026-12-21T00:23:54.390Z",
     "skipped": 69
   },
   "index": {
@@ -1223,20 +1223,20 @@
     "cookbook": {
       "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
       "file": "cookbook.json",
-      "recipes": 335,
+      "recipes": 343,
       "stats": {
-        "recipes": 335,
-        "normalized": 335,
-        "bytes": 1959423,
-        "mb": 1.87,
-        "withCover": 335,
+        "recipes": 343,
+        "normalized": 343,
+        "bytes": 1991760,
+        "mb": 1.9,
+        "withCover": 343,
         "withInputs": 8,
-        "withSlots": 335,
+        "withSlots": 343,
         "categories": {
-          "editorial": 221,
+          "editorial": 228,
           "illustration": 31,
           "product": 48,
-          "photo": 35
+          "photo": 36
         },
         "duplicatePrompts": 0
       },
@@ -1692,6 +1692,9 @@
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-cold-hands": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-color-pop-interlocked-marker-type": [
           "baked 3 variables so the template fits 8 blanks"
         ],
@@ -1840,6 +1843,9 @@
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-giant-visitors": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-gilded-extrusion-athlete-type": [
           "baked 3 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
@@ -1872,7 +1878,14 @@
           "baked 4 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-honest-samplers": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
         "vz-honest-shadows": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
+        "vz-hot-cold-figure-ground": [
           "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-hot-ink-comic-poster": [
@@ -2185,6 +2198,10 @@
         "vz-plush-comic-toy-product-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
         ],
+        "vz-pocket-worlds": [
+          "baked 3 variables so the template fits 8 blanks",
+          "brand names became neutral descriptions"
+        ],
         "vz-pop-bubble-letter-photo-poster-style": [
           "baked 2 variables so the template fits 8 blanks"
         ],
@@ -2339,9 +2356,15 @@
           "baked 3 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
         ],
+        "vz-small-avoidances": [
+          "baked 3 variables so the template fits 8 blanks"
+        ],
         "vz-small-comforts": [
           "baked 3 variables so the template fits 8 blanks",
           "brand names became neutral descriptions"
+        ],
+        "vz-small-heat": [
+          "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-soft-analog-future-editorial-pos-2b1chl": [
           "baked 2 variables so the template fits 8 blanks"
@@ -2510,6 +2533,9 @@
         ],
         "vz-white-space-plush-interface-poster-style": [
           "baked 4 variables so the template fits 8 blanks"
+        ],
+        "vz-winter-mornings": [
+          "baked 3 variables so the template fits 8 blanks"
         ],
         "vz-y2k-fisheye-ui-scribble-collage-style": [
           "baked 4 variables so the template fits 8 blanks",
